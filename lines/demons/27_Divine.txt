@@ -1,0 +1,298 @@
+# 天使 (Divine) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 254 ソロネ (Throne) ==
+[ja]
+find    車輪が止まりました…… / この場所に、意味があるということです
+get     神の道に落ちていたのです / 貴方の手に渡ることも、定めでしょう
+encount 車輪の前に立つとは、愚かな！ / 炎の轍となりなさい！
+after   少々、軸がぶれましたな…… / いえ、もう回っております。ご心配なく
+skip    止まらず進むのですね / 車輪としては、大変好ましい
+rail    線路というのは、曲がれないのですか？ / ……私の方が、少し優秀なようです
+bye     私は龍穴へ転がって戻ります / 玉座の座り心地に、ご要望があれば早めに
+[en]
+find    My wheel has come to a stop... / This place must hold some meaning.
+get     It lay upon the road of God. / That it falls to you must also be ordained.
+encount To stand before my wheels! Foolish! / Become the ruts of my flame!
+after   My axle wobbled a little... / No, it is turning again. Do not worry.
+skip    You press on without stopping. / As a wheel, I heartily approve.
+rail    Can a rail not turn where it likes? / ...It seems I am slightly superior.
+bye     I shall roll back to the leyline fount. / Any wishes for your throne? Tell me early.
+[ko]
+find    바퀴가 멈추었습니다…… / 이 장소에 의미가 있다는 뜻입니다
+get     신의 길에 떨어져 있었던 것입니다 / 당신 손에 넘어가는 것도 정해진 일이겠지요
+encount 바퀴 앞을 가로막다니 어리석은! / 불꽃의 바큇자국이 되십시오!
+after   축이 조금 흔들렸군요…… / 아니, 이미 돌고 있습니다. 걱정 마십시오
+skip    멈추지 않고 나아가시는군요 / 바퀴로서는 매우 바람직합니다
+rail    선로라는 것은 꺾지 못하는 것입니까? / ……제가 조금 더 우수한 모양이군요
+bye     저는 용혈로 굴러서 돌아가겠습니다 / 옥좌의 착석감에 요망이 있으면 미리 말씀을
+[zh-Hans]
+find    车轮停下了…… / 说明此处自有其意义。
+get     它落在了神的道路上。 / 交到您的手中，也是注定的吧。
+encount 竟敢挡在车轮之前，愚蠢！ / 化作火焰的车辙吧！
+after   轮轴稍微有些偏了…… / 不，已经在转了，请别担心。
+skip    不停下脚步，继续前进呢。 / 作为车轮，我十分赞赏。
+rail    轨道是不能转弯的吗？ / ……看来还是我更优秀一些。
+bye     我就滚回龙穴去了。 / 对宝座的舒适度若有要求，请尽早提出。
+[zh-Hant]
+find    車輪停下了…… / 說明此處自有其意義。
+get     它落在了神的道路上。 / 交到您的手中，也是注定的吧。
+encount 竟敢擋在車輪之前，愚蠢！ / 化作火焰的車轍吧！
+after   輪軸稍微有些偏了…… / 不，已經在轉了，請別擔心。
+skip    不停下腳步，繼續前進呢。 / 作為車輪，我十分讚賞。
+rail    軌道是不能轉彎的嗎？ / ……看來還是我更優秀一些。
+bye     我就滾回龍穴去了。 / 對寶座的舒適度若有要求，請儘早提出。
+
+== 255 ドミニオン (Dominion) ==
+[ja]
+find    未登録の品が放置されていますね / 統治の乱れです。直ちに確認を！
+get     よろしい、貴方の管轄と認めます / 後で報告書を……いえ、今回は免除しましょう
+encount 神の法に従わぬ者ですか / ……久々の現場だ！　踏みにじってやる！
+after   失礼、取り乱しました / 違反者の処理は、完了です
+skip    見送り、と。記録しました / 判断の速い上司は、部下に好かれますよ
+rail    整然と敷かれた軌道！　美しい！ / 魔界もすべて、こうあるべきです！
+bye     私は龍穴で、書類を片付けてきます / 部下が揉めたら、遠慮なく相談に来なさい
+[en]
+find    Unregistered goods, left lying about. / A lapse in governance. Inspect at once!
+get     Very good. It is under your jurisdiction. / The report... No, I shall waive it this time.
+encount One who defies God's law? / ...Fieldwork, at last! I'll trample you flat!
+after   Pardon me, I lost my composure. / The offenders have been processed.
+skip    "Passed over." Duly recorded. / A quick decision-maker is well liked.
+rail    Such orderly tracks! Beautiful! / The entire netherworld ought to be like this!
+bye     I have paperwork to do at the fount. / If your allies quarrel, do come consult me.
+[ko]
+find    미등록 물품이 방치되어 있군요 / 통치의 문란입니다. 즉시 확인을!
+get     좋습니다, 당신의 관할로 인정하지요 / 나중에 보고서를…… 아니, 이번엔 면제하지요
+encount 신의 법을 따르지 않는 자입니까 / ……오랜만의 현장이다! 짓밟아 주마!
+after   실례, 흥분했습니다 / 위반자 처리는 완료되었습니다
+skip    보류. 기록했습니다 / 판단이 빠른 상사는 부하에게 사랑받지요
+rail    질서정연하게 깔린 궤도! 아름답군요! / 마계도 전부 이래야 합니다!
+bye     저는 용혈에서 서류를 정리하고 오겠습니다 / 부하들이 다투면 주저 말고 상담하러 오십시오
+[zh-Hans]
+find    有未登记的物品被弃置于此。 / 这是统治的疏漏，请立即确认！
+get     很好，认定为您的管辖物。 / 之后请交报告……不，这次就免了吧。
+encount 是不服从神之律法者吗。 / ……好久没到现场了！看我踩扁你！
+after   失礼，我失态了。 / 违规者已处理完毕。
+skip    「略过」，记录完毕。 / 决断迅速的上司，会受部下爱戴。
+rail    铺设得井然有序的轨道！真美！ / 整个魔界都该如此！
+bye     我要去龙穴处理文件。 / 部下起纠纷的话，请尽管来找我商量。
+[zh-Hant]
+find    有未登記的物品被棄置於此。 / 這是統治的疏漏，請立即確認！
+get     很好，認定為您的管轄物。 / 之後請交報告……不，這次就免了吧。
+encount 是不服從神之律法者嗎。 / ……好久沒到現場了！看我踩扁你！
+after   失禮，我失態了。 / 違規者已處理完畢。
+skip    「略過」，記錄完畢。 / 決斷迅速的上司，會受部下愛戴。
+rail    鋪設得井然有序的軌道！真美！ / 整個魔界都該如此！
+bye     我要去龍穴處理文件。 / 部下起糾紛的話，請儘管來找我商量。
+
+== 256 パワー (Power) ==
+[ja]
+find    前方に異状あり！ / 偵察の必要があります。ご指示を！
+get     確保しました！ / 補給は、前線の命綱ですからね
+encount 敵の侵入を確認！ / ここが最前線です。一歩も通しません！
+after   戦線を維持しました！ / ……誘惑などされていませんよ？　大丈夫です！
+skip    撤収ですね、了解しました / 罠を疑うのは、兵の基本です
+rail    高所を確保できるのは大きい！ / 天への侵入路も、よく見張れます
+bye     私は龍穴の守備に就きます！ / 次の前線でも、必ず貴方の隣に！
+[en]
+find    Irregularity ahead! / It calls for scouting. Your orders!
+get     Secured! / Supplies are the lifeline of the front.
+encount Enemy incursion confirmed! / This is the front line. None shall pass!
+after   The line has held! / ...No, I was not tempted. I am fine!
+skip    Withdrawing. Understood! / Suspecting a trap is basic soldiering.
+rail    Holding the high ground is a great boon! / I can watch the paths to Heaven from here.
+bye     I shall man the defenses at the fount! / On the next front, I'll be at your side!
+[ko]
+find    전방에 이상 있음! / 정찰이 필요합니다. 지시를!
+get     확보했습니다! / 보급은 전선의 생명줄이니까요
+encount 적의 침입을 확인! / 이곳이 최전선입니다. 한 발짝도 못 지나갑니다!
+after   전선을 유지했습니다! / ……유혹당하지 않았습니다? 괜찮습니다!
+skip    철수군요, 알겠습니다 / 함정을 의심하는 것은 병사의 기본입니다
+rail    고지를 확보할 수 있는 건 큽니다! / 하늘로 가는 침입로도 잘 감시할 수 있겠군요
+bye     저는 용혈의 수비를 맡겠습니다! / 다음 전선에서도 반드시 당신 곁에!
+[zh-Hans]
+find    前方有异状！ / 有必要进行侦察，请指示！
+get     已确保！ / 补给可是前线的生命线。
+encount 确认敌人入侵！ / 这里就是最前线，一步也不让！
+after   战线守住了！ / ……我可没被诱惑哦？没问题的！
+skip    要撤收吗，明白了。 / 怀疑陷阱是士兵的基本功。
+rail    能占据高地，意义重大！ / 通往天界的入侵路线也能看得很清楚。
+bye     我去龙穴负责守备！ / 下一处前线，我也必定在您身旁！
+[zh-Hant]
+find    前方有異狀！ / 有必要進行偵察，請指示！
+get     已確保！ / 補給可是前線的生命線。
+encount 確認敵人入侵！ / 這裡就是最前線，一步也不讓！
+after   戰線守住了！ / ……我可沒被誘惑喔？沒問題的！
+skip    要撤收嗎，明白了。 / 懷疑陷阱是士兵的基本功。
+rail    能佔據高地，意義重大！ / 通往天界的入侵路線也能看得很清楚。
+bye     我去龍穴負責守備！ / 下一處前線，我也必定在您身旁！
+
+== 257 プリンシパリティ (Principality) ==
+[ja]
+find    おや、指導者ならば気付くべき所ですよ / ……そう、足元です
+get     まあ、及第点ですな / 富は、民のために使うのですよ
+encount 貴方がた一行の守護者は、この私です！ / 落ち着いて、指揮を執りなさい！
+after   伏兵への備えが甘い。減点です / ……ですが、誰も欠けなかった。加点しましょう
+skip    捨てる決断もまた、指導者の資質です / よく覚えておくように
+rail    文明の跡が、一望できますな…… / 栄えた姿を、私は覚えていますよ
+bye     私は龍穴へ戻ります / 見ていないと思って、怠けないように
+[en]
+find    Oh? A true leader would notice this. / ...Yes, right by your feet.
+get     Well, a passing mark. / Use wealth for the sake of your people.
+encount I am guardian to you and your party! / Keep calm, and take command!
+after   Unready for an ambush. Points deducted. / ...But no one was lost. Points added.
+skip    Knowing what to forgo befits a leader. / Do remember that well.
+rail    The traces of civilization, all in view... / I remember how it flourished.
+bye     I return to the leyline fount. / Do not slack off, thinking I cannot see.
+[ko]
+find    이런, 지도자라면 알아차려야 할 곳입니다 / ……그래요, 발밑입니다
+get     뭐, 합격점이군요 / 부는 백성을 위해 쓰는 것입니다
+encount 당신들 일행의 수호자는 바로 저입니다! / 침착하게 지휘하십시오!
+after   복병에 대한 대비가 허술합니다. 감점입니다 / ……하지만 아무도 잃지 않았군요. 가산하지요
+skip    버리는 결단 또한 지도자의 자질입니다 / 잘 기억해 두십시오
+rail    문명의 흔적이 한눈에 보이는군요…… / 번영하던 모습을 저는 기억하고 있습니다
+bye     저는 용혈로 돌아가겠습니다 / 안 본다고 생각해서 게으름 피우지 마십시오
+[zh-Hans]
+find    哎呀，身为领导者，应当察觉此处。 / ……没错，就在脚下。
+get     嗯，算是及格吧。 / 财富要用于人民哦。
+encount 守护您一行人的，正是我！ / 请冷静下来，指挥战斗！
+after   对伏兵的防备不足，扣分。 / ……不过无人掉队，加分吧。
+skip    舍弃的决断，也是领导者的资质。 / 请牢牢记住。
+rail    文明的遗迹一览无遗呢…… / 我还记得它繁荣时的模样。
+bye     我要回龙穴了。 / 别以为我看不见，就偷懒哦。
+[zh-Hant]
+find    哎呀，身為領導者，應當察覺此處。 / ……沒錯，就在腳下。
+get     嗯，算是及格吧。 / 財富要用於人民喔。
+encount 守護您一行人的，正是我！ / 請冷靜下來，指揮戰鬥！
+after   對伏兵的防備不足，扣分。 / ……不過無人掉隊，加分吧。
+skip    捨棄的決斷，也是領導者的資質。 / 請牢牢記住。
+rail    文明的遺跡一覽無遺呢…… / 我還記得它繁榮時的模樣。
+bye     我要回龍穴了。 / 別以為我看不見，就偷懶喔。
+
+== 258 アークエンジェル (Archangel) ==
+[ja]
+find    お伝えしたいことがあります！ / ここに何かある……とのお告げです！
+get     おお、お告げは正しかった！ / 久々に、伝令の務めを果たせました
+encount 闇の軍勢め！ / 天の剣を受けてみよ！
+after   悪は退けました！ / 貴方の戦いぶりも、天に報告しておきます
+skip    承知しました / 「異状なし」と、お伝えしておきましょう
+rail    空だ！　翼が疼きます！ / ですが今日は、貴方と並んで行きましょう
+bye     伝令です。私はここまで……とのこと / 龍穴にて、出撃の時を待っています！
+[en]
+find    I have a message for you! / It says... there is something here!
+get     Ah, the message was true! / I have not served as herald in so long.
+encount Army of darkness! / Taste the sword of Heaven!
+after   Evil has been repelled! / I shall report your valor to Heaven.
+skip    Understood. / I shall report that all is well.
+rail    The sky! My wings are itching! / But today, let us travel side by side.
+bye     A message: "This is as far as I go." / I await our next sortie at the fount!
+[ko]
+find    전해 드릴 말씀이 있습니다! / 이곳에 뭔가 있다…… 는 계시입니다!
+get     오오, 계시는 옳았습니다! / 오랜만에 전령의 임무를 다했군요
+encount 어둠의 군세 녀석! / 하늘의 검을 받아라!
+after   악은 물리쳤습니다! / 당신의 활약도 하늘에 보고해 두겠습니다
+skip    알겠습니다 / 「이상 없음」이라고 전해 두지요
+rail    하늘이다! 날개가 근질거립니다! / 하지만 오늘은 당신과 나란히 가겠습니다
+bye     전령입니다. 저는 여기까지…… 라고 합니다 / 용혈에서 출격할 때를 기다리겠습니다!
+[zh-Hans]
+find    我有话要传达！ / 神谕说……这里有东西！
+get     哦哦，神谕没有错！ / 许久没有履行传令的职责了。
+encount 黑暗大军！ / 尝尝天之剑吧！
+after   邪恶已被击退！ / 您的英姿，我也会向上天禀报。
+skip    明白了。 / 我会禀报「一切正常」。
+rail    是天空！我的翅膀跃跃欲试！ / 不过今天，就与您并肩同行吧。
+bye     传令：「我就到此为止」。 / 我在龙穴等待出击之时！
+[zh-Hant]
+find    我有話要傳達！ / 神諭說……這裡有東西！
+get     喔喔，神諭沒有錯！ / 許久沒有履行傳令的職責了。
+encount 黑暗大軍！ / 嚐嚐天之劍吧！
+after   邪惡已被擊退！ / 您的英姿，我也會向上天稟報。
+skip    明白了。 / 我會稟報「一切正常」。
+rail    是天空！我的翅膀躍躍欲試！ / 不過今天，就與您並肩同行吧。
+bye     傳令：「我就到此為止」。 / 我在龍穴等待出擊之時！
+
+== 259 エンジェル (Angel) ==
+[ja]
+find    あの、お耳を拝借…… / こちらに、何かがあるようですよ
+get     善き行いには、善き報いがあるのです / 本当に、良かったですね！
+encount 悪しき誘惑者です！ / 耳を貸してはなりませんよ！
+after   お怪我はありませんか？ / 守護の務め、もっと精進いたします……
+skip    よくぞ、誘惑を退けました！ / そのお姿、確かに見届けましたよ
+rail    翼がなくとも空を行けるとは…… / ふふ、ご一緒できて嬉しいです
+bye     お側を離れるのは、心配ですが…… / 寝る前のお祈り、忘れないでくださいね
+[en]
+find    Um, may I whisper in your ear...? / There seems to be something over here.
+get     Good deeds bring good rewards. / I'm so very happy for you!
+encount A wicked tempter! / You must not listen to a word it says!
+after   Are you hurt at all? / I must work harder as your guardian...
+skip    You resisted temptation so well! / I witnessed it with my own eyes.
+rail    To cross the sky without wings... / Heh, I'm glad we can do it together.
+bye     I do worry about leaving your side... / Please don't forget your bedtime prayers.
+[ko]
+find    저, 잠시 귀 좀 빌려주세요…… / 이쪽에 무언가 있는 것 같습니다
+get     선한 행동에는 선한 보답이 있습니다 / 정말 잘됐네요!
+encount 사악한 유혹자입니다! / 귀를 기울이시면 안 됩니다!
+after   다치신 곳은 없습니까? / 수호의 임무에 더욱 정진하겠습니다……
+skip    유혹을 잘 물리치셨습니다! / 그 모습, 분명히 지켜보았습니다
+rail    날개가 없어도 하늘을 갈 수 있다니…… / 후훗, 함께할 수 있어 기쁩니다
+bye     곁을 떠나는 것은 걱정입니다만…… / 자기 전의 기도, 잊지 말아 주세요
+[zh-Hans]
+find    那个，请借耳朵一用…… / 这边好像有什么东西。
+get     善行必有善报。 / 真是太好了呢！
+encount 是邪恶的诱惑者！ / 您千万不可听信它的话！
+after   您有没有受伤？ / 我会更加努力地守护您的……
+skip    您成功抵挡了诱惑！ / 我确实见证了您的风姿。
+rail    没有翅膀也能在空中前进…… / 呵呵，能与您同行真高兴。
+bye     离开您身边，我很担心…… / 请别忘了睡前的祈祷哦。
+[zh-Hant]
+find    那個，請借耳朵一用…… / 這邊好像有什麼東西。
+get     善行必有善報。 / 真是太好了呢！
+encount 是邪惡的誘惑者！ / 您千萬不可聽信牠的話！
+after   您有沒有受傷？ / 我會更加努力地守護您的……
+skip    您成功抵擋了誘惑！ / 我確實見證了您的風姿。
+rail    沒有翅膀也能在空中前進…… / 呵呵，能與您同行真高興。
+bye     離開您身邊，我很擔心…… / 請別忘了睡前的禱告喔。
+
+== 260 ケルプ (Cherub) ==
+[ja]
+find    止まれ / 門番の眼は、隠されしものを見落とさぬ
+get     通行を許す / それを携え、先へ進むがよい
+encount 炎の剣が見えぬか！ / この先へは、何人たりとも通さぬ！
+after   他愛もなき侵入者よ / 門は、いまだ破られておらぬ
+skip    手を伸ばさぬか / かの人間も、そうであればよかったものを
+rail    御座を運ばず飛ぶのは久方ぶりよ…… / いささか、背が軽すぎるな
+bye     我は龍穴の門に立つ / 汝の通行は、いつでも許可しよう
+[en]
+find    Halt. / A gatekeeper's eye misses nothing hidden.
+get     You may pass. / Take it, and go forward.
+encount Do you not see my sword of flame!? / None may go beyond this point!
+after   A trifling intruder. / The gate remains unbroken.
+skip    You do not reach for it. / Would that those two had done the same.
+rail    It is long since I flew without the throne... / My back feels rather too light.
+bye     I shall stand at the gate of the fount. / You may always pass.
+[ko]
+find    멈춰라 / 문지기의 눈은 감춰진 것을 놓치지 않는다
+get     통행을 허락한다 / 그것을 지니고 앞으로 나아가라
+encount 불꽃의 검이 보이지 않느냐! / 이 앞으로는 누구도 지나갈 수 없다!
+after   하찮은 침입자였다 / 문은 아직 뚫리지 않았다
+skip    손을 뻗지 않는가 / 그 인간도 그랬다면 좋았을 것을
+rail    어좌를 나르지 않고 나는 것은 오랜만이군…… / 등이 조금 지나치게 가볍다
+bye     나는 용혈의 문에 서겠다 / 그대의 통행은 언제든 허가하마
+[zh-Hans]
+find    止步。 / 看门者之眼，不会看漏隐藏之物。
+get     准许通行。 / 带上它，继续前进吧。
+encount 看不见这火焰之剑吗！ / 任何人都休想通过此处！
+after   不值一提的入侵者。 / 大门仍未被攻破。
+skip    不伸出手吗。 / 当初那两个人类若能如此就好了。
+rail    许久未曾不载御座而飞…… / 背上未免太轻了。
+bye     吾将立于龙穴之门。 / 汝随时可以通行。
+[zh-Hant]
+find    止步。 / 看門者之眼，不會看漏隱藏之物。
+get     准許通行。 / 帶上它，繼續前進吧。
+encount 看不見這火焰之劍嗎！ / 任何人都休想通過此處！
+after   不值一提的入侵者。 / 大門仍未被攻破。
+skip    不伸出手嗎。 / 當初那兩個人類若能如此就好了。
+rail    許久未曾不載御座而飛…… / 背上未免太輕了。
+bye     吾將立於龍穴之門。 / 汝隨時可以通行。

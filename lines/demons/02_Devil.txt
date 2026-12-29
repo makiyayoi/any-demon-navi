@@ -1,0 +1,46 @@
+# 大魔王 (Devil) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 2 ルシファー (Lucifer) ==
+[ja]
+find    闇の中に、光るものがある / さあ、心の欲するままに手を伸ばせ
+get     それは汝が選び、得たものだ / 何人の許しも要らぬ
+encount フッ……悪魔が牙を剥くか / 汝の自由を、力で証明せよ
+after   闘争もまた、混沌の実り / 汝は一歩、己に近づいた
+skip    捨て置くのも、汝の意志だ / 我はそれを咎めはせぬ
+rail    マガツロか…… / 閉ざされし世界にも、抜け道はある
+bye     我は闇へと戻ろう / 思うがままに歩むがよい、人の子よ
+[en]
+find    Something gleams within the dark. / Reach out, as your heart desires.
+get     You chose it, and so it is yours. / You need no one's leave.
+encount Heh... A demon bares its fangs. / Prove your freedom with your power.
+after   Strife, too, is a fruit of chaos. / You are one step closer to yourself.
+skip    To leave it is also your will. / I shall not reproach you.
+rail    A Magatsu Rail... / Even a sealed world has its loopholes.
+bye     I shall return to the darkness. / Walk as you please, child of man.
+[ko]
+find    어둠 속에 빛나는 것이 있다 / 자, 마음이 원하는 대로 손을 뻗어라
+get     그것은 그대가 선택하여 얻은 것이다 / 누구의 허락도 필요 없다
+encount 훗…… 악마가 이를 드러내는가 / 그대의 자유를 힘으로 증명하라
+after   투쟁 또한 혼돈의 결실 / 그대는 자신에게 한 걸음 다가섰다
+skip    내버려 두는 것도 그대의 의지다 / 나는 그것을 탓하지 않겠다
+rail    마가츠로인가…… / 닫힌 세계에도 샛길은 있는 법이지
+bye     나는 어둠으로 돌아가겠다 / 마음 가는 대로 걸어가거라, 인간의 아이여
+[zh-Hans]
+find    黑暗之中，有物在发光。 / 来吧，随心所欲地伸出手。
+get     那是你亲自选择并得到的。 / 无需任何人的许可。
+encount 呵……恶魔要露出獠牙吗。 / 用力量证明你的自由吧。
+after   斗争亦是混沌的果实。 / 你又离自己近了一步。
+skip    置之不理也是你的意志。 / 我不会责怪你。
+rail    祸径吗…… / 即使是封闭的世界，也会有漏洞。
+bye     我将回归黑暗。 / 随心而行吧，人类之子。
+[zh-Hant]
+find    黑暗之中，有物在發光。 / 來吧，隨心所欲地伸出手。
+get     那是汝親自選擇並得到的。 / 無需任何人的許可。
+encount 呵……惡魔要露出獠牙嗎。 / 用力量證明汝的自由吧。
+after   鬥爭亦是混沌的果實。 / 汝又離自己近了一步。
+skip    置之不理也是汝的意志。 / 吾不會責怪汝。
+rail    禍路嗎…… / 即使是封閉的世界，也會有漏洞。
+bye     吾將回歸黑暗。 / 隨心而行吧，人類之子。

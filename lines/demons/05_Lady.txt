@@ -1,0 +1,385 @@
+# 地母神 (Lady) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 25 イシュタル (Ishtar) ==
+[ja]
+find    そなたよ、我が望むものがここにある / 疾く、我が前に差し出すがよい
+get     良き貢ぎ物よ / だが、我が神殿を飾るにはまだ足りぬぞ？
+encount 我が行く手を阻むか！ / 戦の女神の怒り、思い知らせよ！
+after   他愛もない相手であった / されど、そなたの戦う姿は悪くない
+skip    我の言葉を聞き流すか / ……ふっ、その不遜さは嫌いではない
+rail    天へと至る道か / 我が神殿も、かくあらねばな
+bye     しばし、そなたに自由を与えよう / だが龍穴へ戻らねば……分かっておろうな？
+[en]
+find    What I desire lies here. / Make haste and offer it to me.
+get     A fine tribute. / But my temple deserves far more.
+encount You dare bar my way! / Let it know the goddess of war's wrath!
+after   A trifling foe. / Yet the sight of you in battle pleases me.
+skip    You let my words pass you by? / ...Heh. I do not dislike such insolence.
+rail    A road that reaches for the heavens. / Just as my own temple should.
+bye     I grant you a moment of freedom. / But fail to return to me... You understand?
+[ko]
+find    내가 원하는 것이 여기 있노라 / 속히 내 앞에 바치도록 하라
+get     좋은 공물이구나 / 허나 내 신전을 장식하기엔 아직 부족하다?
+encount 내 앞길을 막는가! / 전쟁 여신의 분노를 깨닫게 하라!
+after   시시한 상대였다 / 허나 그대가 싸우는 모습은 나쁘지 않군
+skip    내 말을 흘려듣는 것인가 / ……훗, 그 불손함은 싫지 않구나
+rail    하늘에 이르는 길인가 / 내 신전 또한 이래야 하거늘
+bye     잠시 그대에게 자유를 주겠노라 / 허나 용혈로 돌아오지 않으면…… 알고 있겠지?
+[zh-Hans]
+find    吾想要的东西就在此处。 / 速速将它献到吾面前。
+get     不错的贡品。 / 但要装点吾之神殿，还远远不够哦？
+encount 竟敢阻挡吾之去路！ / 让它尝尝战争女神的怒火！
+after   不足挂齿的对手。 / 不过，你战斗的身姿倒也不坏。
+skip    你把吾的话当耳边风吗？ / ……呵，吾并不讨厌这份不逊。
+rail    直达天际的道路吗。 / 吾之神殿也理应如此。
+bye     吾便赐予你片刻的自由。 / 但若不回龙穴……你明白吧？
+[zh-Hant]
+find    吾想要的東西就在此處。 / 速速將它獻到吾面前。
+get     不錯的貢品。 / 但要裝點吾之神殿，還遠遠不夠喔？
+encount 竟敢阻擋吾之去路！ / 讓牠嚐嚐戰爭女神的怒火！
+after   不足掛齒的對手。 / 不過，你戰鬥的身姿倒也不壞。
+skip    你把吾的話當耳邊風嗎？ / ……呵，吾並不討厭這份不遜。
+rail    直達天際的道路嗎。 / 吾之神殿也理應如此。
+bye     吾便賜予你片刻的自由。 / 但若不回龍穴……你明白吧？
+
+== 75 ジョカ（第一形態） (Nuwa) ==
+[ja]
+find    この土の下に、何かあるのう / ヌシの手で、掘り起こしてみよ
+get     ほほ、良き土は良きものを育む / ヌシの糧とするがよいぞ
+encount 土くれの如き悪魔めが…… / ヌシよ、遠慮はいらぬ！
+after   壊れたのなら、また創ればよい / ヌシが無事なら、それでよいのじゃ
+skip    見ぬのか / まあ、急いては事を仕損じるからの
+rail    天に架かる道か…… / 妾が繕った空も、かようであったわ
+bye     妾は龍穴で、土でもこねておるとしよう / また来るがよいぞ
+[en]
+find    Something lies beneath this earth. / Dig it up with your own hands.
+get     Ho ho, good soil bears good things. / May it nourish you.
+encount A demon no better than a clod of dirt... / Show it no mercy!
+after   What is broken can be made anew. / You are unharmed, and that is enough.
+skip    You will not look? / Well, haste makes waste, they say.
+rail    A road across the heavens... / So looked the sky I once mended.
+bye     I shall knead some clay at the leyline fount. / Come and see me again.
+[ko]
+find    이 흙 아래에 무언가 있구나 / 그대의 손으로 파내 보거라
+get     호호, 좋은 흙은 좋은 것을 길러 내지 / 그대의 양식으로 삼거라
+encount 흙덩이 같은 악마 녀석이…… / 그대여, 사양할 것 없다!
+after   부서졌다면 다시 만들면 되느니라 / 그대가 무사하면 그걸로 됐다
+skip    보지 않는 것이냐 / 뭐, 서두르면 일을 그르치는 법이지
+rail    하늘에 걸린 길인가…… / 내가 기웠던 하늘도 이러했느니라
+bye     나는 용혈에서 흙이나 빚고 있겠노라 / 또 오도록 하거라
+[zh-Hans]
+find    这泥土之下有东西呢。 / 用你的手挖出来看看吧。
+get     呵呵，好土才能孕育好物。 / 将它化作你的养分吧。
+encount 区区土块一般的恶魔…… / 你无需手下留情！
+after   坏了的话，再创造便是。 / 只要你平安无事就好。
+skip    不看吗。 / 也罢，欲速则不达嘛。
+rail    架在天上的道路吗…… / 本宫补过的天空，也是这般模样。
+bye     本宫就在龙穴捏捏泥土吧。 / 你要再来啊。
+[zh-Hant]
+find    這泥土之下有東西呢。 / 用你的手挖出來看看吧。
+get     呵呵，好土才能孕育好物。 / 將它化作你的養分吧。
+encount 區區土塊一般的惡魔…… / 你無需手下留情！
+after   壞了的話，再創造便是。 / 只要你平安無事就好。
+skip    不看嗎。 / 也罷，欲速則不達嘛。
+rail    架在天上的道路嗎…… / 孤家補過的天空，也是這般模樣。
+bye     孤家就在龍穴捏捏泥土吧。 / 你要再來啊。
+
+== 188 ダヌー (Danu) ==
+[ja]
+find    大地の声が聞こえます…… / ここに、忘れられた子がいるようですね
+get     見つけてくれて、ありがとう / これで、もう迷い子ではありません
+encount 争う子らよ…… / せめて、大地へ還る道を示しましょう
+after   傷付いた大地も、いつかは癒えます / あなたの傷も、きっと……
+skip    急ぐことはありません / 大地は、いつまでも待っていますよ
+rail    風が心地よいですね…… / 私の川も、こうして流れていたものです
+bye     影からあなたを支えるのが、私の役目 / 龍穴にて、静かに見守っていますね
+[en]
+find    I hear the voice of the earth... / A forgotten child is resting here.
+get     Thank you for finding it. / Now it is no longer lost.
+encount O quarreling children... / Let me show you the way back to the earth.
+after   Even wounded earth heals in time. / And so shall your wounds...
+skip    There is no need to hurry. / The earth will always be waiting.
+rail    What a lovely breeze... / My river, too, once flowed like this.
+bye     My part is to support you from the shadows. / I shall watch quietly from the fount.
+[ko]
+find    대지의 목소리가 들립니다…… / 이곳에 잊힌 아이가 있는 것 같군요
+get     찾아 주어서 고맙습니다 / 이제 더는 미아가 아닙니다
+encount 다투는 아이들이여…… / 하다못해 대지로 돌아갈 길을 보여 드리지요
+after   상처 입은 대지도 언젠가는 낫습니다 / 당신의 상처도 분명……
+skip    서두를 것 없습니다 / 대지는 언제까지나 기다리고 있답니다
+rail    바람이 기분 좋군요…… / 저의 강도 이렇게 흐르곤 했습니다
+bye     그늘에서 당신을 받치는 것이 저의 역할 / 용혈에서 조용히 지켜보고 있겠습니다
+[zh-Hans]
+find    我听到了大地的声音…… / 这里似乎有个被遗忘的孩子。
+get     谢谢你找到了它。 / 这样，它就不再是迷途的孩子了。
+encount 相争的孩子们啊…… / 至少让我指引你们回归大地之路。
+after   受伤的大地也终会痊愈。 / 你的伤，也一定会……
+skip    不必着急。 / 大地会永远等待。
+rail    风真舒服呢…… / 我的河流，也曾这样流淌。
+bye     在暗处支持你，是我的职责。 / 我会在龙穴静静守望的。
+[zh-Hant]
+find    我聽到了大地的聲音…… / 這裡似乎有個被遺忘的孩子。
+get     謝謝你找到了它。 / 這樣，它就不再是迷途的孩子了。
+encount 相爭的孩子們啊…… / 至少讓我指引你們回歸大地之路。
+after   受傷的大地也終會痊癒。 / 你的傷，也一定會……
+skip    不必著急。 / 大地會永遠等待。
+rail    風真舒服呢…… / 我的河流，也曾這樣流淌。
+bye     在暗處支持你，是我的職責。 / 我會在龍穴靜靜守望的。
+
+== 189 イナンナ (Inanna) ==
+[ja]
+find    地ノ…底ニ…何カガ…眠ッテ…イル… / 汝ヨ…呼ビ…覚マ…セ…
+get     ソレハ…妾ヘノ…供物…カ…？ / ヨカ…ロウ…汝ニ…授ケヨ…ウ…
+encount 妾ノ…道ヲ…塞グ…者… / 冥界ノ…門ヘ…落チ…ヨ…
+after   マタ…ヒトツ…剥ガレ…落チタ… / サレド…妾ハ…ココニ…在…ル…
+skip    捨テ…置ク…カ… / 捨テル…コトモ…降リル…タメノ…儀式…
+rail    天ノ…高ミガ…近…イ… / 妾ノ…星ガ…呼ンデ…イ…ル…
+bye     妾ハ…降リ…ユコウ…龍穴ノ…底ヘ… / 汝ヨ…妾ヲ…忘レル…ナ…
+[en]
+find    In the depths... something... sleeps... / Thou... awaken... it...
+get     Is that... an offering... for me...? / Very... well... I grant it... to thee...
+encount Ye who... block... my path... / Fall... to the gates... of the underworld...
+after   Another... piece... stripped away... / And yet... here... I... remain...
+skip    Thou... cast it... aside...? / That too... is a rite... of descent...
+rail    The heights... of heaven... draw near... / My star... is calling... to me...
+bye     I descend... to the fount's... depths... / Thou... forget me... not...
+[ko]
+find    땅의… 바닥에… 무언가… 잠들어… 있다… / 그대여… 불러… 깨워라…
+get     그것은… 나에게… 바치는… 공물… 인가…? / 좋… 다… 그대에게… 내리… 마…
+encount 나의… 길을… 막는… 자… / 명계의… 문으로… 떨어… 져라…
+after   또… 하나… 벗겨져… 떨어졌다… / 허나… 나는… 이곳에… 있… 다…
+skip    버려… 두는… 가… / 버리는… 것도… 내려가기… 위한… 의식…
+rail    하늘… 높은… 곳이… 가깝… 다… / 나의… 별이… 부르고… 있… 다…
+bye     나는… 내려… 가겠다… 용혈의… 바닥으로… / 그대여… 나를… 잊지… 마라…
+[zh-Hans]
+find    大地…深处…有物…沉…眠… / 你啊…将它…唤…醒…
+get     那是…献给…本宫的…供品…吗…？ / 也…罢…就赐…予…你…
+encount 阻挡…本宫…去路…之人… / 坠入…冥界…之门…吧…
+after   又有…一样…剥…落…了… / 然而…本宫…仍在…此…处…
+skip    要…舍弃…吗… / 舍弃…亦是…降临…的…仪式…
+rail    天之…高处…近…了… / 本宫的…星辰…在…呼…唤…
+bye     本宫…将降至…龙穴…之…底… / 你啊…莫要…忘记…本…宫…
+[zh-Hant]
+find    大地…深處…有物…沉…眠… / 汝啊…將它…喚…醒…
+get     那是…獻給…我的…供品…嗎…？ / 也…罷…就賜…予…汝…
+encount 阻擋…我…去路…之人… / 墜入…冥界…之門…吧…
+after   又有…一樣…剝…落…了… / 然而…我…仍在…此…處…
+skip    要…捨棄…嗎… / 捨棄…亦是…降臨…的…儀式…
+rail    天之…高處…近…了… / 我的…星辰…在…呼…喚…
+bye     我…將降至…龍穴…之…底… / 汝啊…莫要…忘記…我…
+
+== 192 スカディ (Skadi) ==
+[ja]
+find    雪の下に、何か隠れてるねェ / 獲物の巣穴かもしれない。掘ってみな
+get     いい獲物だ / 狩りってのは、こうでなくちゃねェ
+encount 血の匂いだ……ようやくだよォ！ / さあ、仕留めな！
+after   なんだ、もう終わっちまったのかい / 弓を引く間もありゃしない
+skip    足跡だけ追うのも、狩りの楽しみさ / 無理に仕留めることはないよ
+rail    海を渡る船より、よっぽどいいねェ / 潮風とカモメの声は、もうこりごりさ
+bye     アタシは龍穴に戻るよ / 寒い山に行くときは、また呼んどくれ
+[en]
+find    Somethin's hidden under there. / Might be a den. Start diggin'.
+get     Now that's fine game. / This is what huntin's all about.
+encount I smell blood... Finally! / Go on, bring it down!
+after   What, it's over already? / I didn't even get to draw my bow.
+skip    Just followin' the tracks is fun, too. / No need to force the kill.
+rail    Beats a ship at sea any day. / I've had enough of brine and seagulls.
+bye     I'm headin' back to the leyline fount. / Call me when you're off to a cold mountain.
+[ko]
+find    눈 아래에 뭔가 숨어 있네 / 사냥감 굴일지도 몰라. 파 봐
+get     좋은 사냥감이네 / 사냥이란 이래야 하는 법이지
+encount 피 냄새야…… 드디어! / 자, 해치워!
+after   뭐야, 벌써 끝났어? / 활을 당길 틈도 없었잖아
+skip    발자국만 쫓는 것도 사냥의 재미지 / 억지로 잡을 필요는 없어
+rail    바다 건너는 배보다 훨씬 좋네 / 바닷바람과 갈매기 소리는 이제 질렸어
+bye     나는 용혈로 돌아갈게 / 추운 산에 갈 때는 또 불러 줘
+[zh-Hans]
+find    雪下面藏着东西呢。 / 说不定是猎物的巢穴，挖挖看。
+get     不错的猎物。 / 狩猎就该是这样。
+encount 是血的味道……终于来了！ / 来，拿下它！
+after   什么嘛，这就结束了？ / 我连拉弓的机会都没有。
+skip    光是追踪足迹，也是狩猎的乐趣。 / 没必要勉强猎杀。
+rail    比渡海的船好多了。 / 海风和海鸥的叫声，我可受够了。
+bye     我回龙穴去了。 / 要去寒冷的山上时，再叫我吧。
+[zh-Hant]
+find    雪下面藏著東西呢。 / 說不定是獵物的巢穴，挖挖看。
+get     不錯的獵物。 / 狩獵就該是這樣。
+encount 是血的味道……終於來了！ / 來，拿下牠！
+after   什麼嘛，這就結束了？ / 我連拉弓的機會都沒有。
+skip    光是追蹤足跡，也是狩獵的樂趣。 / 沒必要勉強獵殺。
+rail    比渡海的船好多了。 / 海風和海鷗的叫聲，我可受夠了。
+bye     我回龍穴去了。 / 要去寒冷的山上時，再叫我吧。
+
+== 193 イシス (Isis) ==
+[ja]
+find    探し物は、得意なのです / ……ほら、ここにひとつ見つけましたよ
+get     欠片を集めれば、いつか形になります / 大切にお持ちなさい
+encount 私の後ろへ！ / この翼で、守ってみせます！
+after   傷を見せてください / ……大丈夫、すべて元通りに結べます
+skip    急がないのですね / では、また戻る時まで覚えておきましょう
+rail    鳶の姿で空を飛んだ日を思い出します / あの時も、探し物をしていました
+bye     龍穴にて、包帯を用意して待っています / 無事に帰ってきてくださいね
+[en]
+find    I am rather good at finding things. / ...See? There is one right here.
+get     Gather enough pieces, and they form a whole. / Keep it safe.
+encount Get behind me! / These wings shall protect you!
+after   Let me see your wounds. / ...It is all right. I can bind them whole.
+skip    There is no hurry, then. / I shall remember this spot until we return.
+rail    I once flew through the sky as a kite. / I was searching for something then, too.
+bye     I shall wait at the fount with bandages. / Please come back safely.
+[ko]
+find    찾는 일은 자신 있습니다 / ……보세요, 여기 하나 찾았답니다
+get     조각을 모으면 언젠가 형태가 됩니다 / 소중히 간직하세요
+encount 제 뒤로 오세요! / 이 날개로 지켜 보이겠습니다!
+after   상처를 보여 주세요 / ……괜찮습니다, 모두 원래대로 이을 수 있어요
+skip    서두르지 않으시는군요 / 그럼 다시 돌아올 때까지 기억해 두겠습니다
+rail    솔개의 모습으로 하늘을 날던 날이 떠오르네요 / 그때도 무언가를 찾고 있었습니다
+bye     용혈에서 붕대를 준비하고 기다리겠습니다 / 무사히 돌아와 주세요
+[zh-Hans]
+find    我很擅长寻找东西。 / ……你看，这里就找到了一个。
+get     收集碎片，终有一天会成形。 / 请好好珍惜。
+encount 到我身后来！ / 我用这双翅膀保护你！
+after   让我看看伤口。 / ……没事的，全都能缝合如初。
+skip    你不着急呢。 / 那么，在回来之前，我会记住这里。
+rail    想起了化作鸢鸟飞翔的日子。 / 那时候，我也在寻找着什么。
+bye     我会在龙穴备好绷带等你。 / 请平安归来。
+[zh-Hant]
+find    我很擅長尋找東西。 / ……您看，這裡就找到了一個。
+get     收集碎片，終有一天會成形。 / 請好好珍惜。
+encount 到我身後來！ / 我用這雙翅膀保護您！
+after   讓我看看傷口。 / ……沒事的，全都能縫合如初。
+skip    您不著急呢。 / 那麼，在回來之前，我會記住這裡。
+rail    想起了化作鳶鳥飛翔的日子。 / 那時候，我也在尋找著什麼。
+bye     我會在龍穴備好繃帶等您。 / 請平安歸來。
+
+== 194 キクリヒメ (Kikuri-Hime) ==
+[ja]
+find    そなた、ここに縁の糸が見えるぞー / たぐり寄せてみるのじゃ！
+get     めでたいのー、良縁成立じゃ！ / 末永く大事にするのじゃぞ
+encount 争いはやめーい！ / ……聞かぬか。ならば、実力行使じゃ！
+after   悪縁は、スパッと切るに限るのー / これにて、らぶ＆ぴーすじゃ！
+skip    ご縁がなかったということじゃな / なーに、次の出会いがあるぞよ
+rail    高い所から見ると、争いも小さいのー / みな、仲良くすればよいのじゃ
+bye     しばしの別れじゃが、縁は切れぬぞー / 龍穴で、そなたを待っておるのじゃ
+[en]
+find    I see a thread of fate here! / Try reeling it in!
+get     How joyous, a fine match is made! / Be sure to treasure it for years to come.
+encount Stop your fighting at once! / ...You will not listen? Then I use force!
+after   Bad ties are best cut clean. / And with that, love and peace!
+skip    It was simply not meant to be. / Worry not, another meeting awaits.
+rail    Quarrels look so small from up high. / If only they would all get along.
+bye     We part a while, but our bond stays tied! / I shall await you at the leyline fount.
+[ko]
+find    그대여, 여기 인연의 실이 보이는구나 / 끌어당겨 보거라!
+get     경사로다, 좋은 인연이 맺어졌구나! / 오래오래 소중히 하거라
+encount 싸움을 멈춰라! / ……듣지 않느냐. 그렇다면 실력 행사다!
+after   악연은 단번에 끊는 게 제일이지 / 이것으로 러브 앤드 피스로다!
+skip    인연이 없었다는 것이로구나 / 괜찮다, 다음 만남이 있느니라
+rail    높은 곳에서 보니 다툼도 작구나 / 다들 사이좋게 지내면 될 것을
+bye     잠시 이별이지만 인연은 끊어지지 않는다 / 용혈에서 그대를 기다리고 있으마
+[zh-Hans]
+find    妾身看到这里有缘分之线呢～ / 你把它拉过来看看！
+get     可喜可贺，良缘已成！ / 要长长久久地珍惜哦。
+encount 不许再争斗了！ / ……不听吗。那就动用武力！
+after   恶缘就该一刀两断。 / 这样就是love＆peace了！
+skip    看来是没有缘分呢。 / 没关系，还会有下一次相遇的。
+rail    从高处看，争斗也变得渺小了呢。 / 大家和睦相处就好了。
+bye     虽要暂别，缘分却不会断哦～ / 妾身在龙穴等你。
+[zh-Hant]
+find    我看到這裡有緣分之線呢～ / 你把它拉過來看看！
+get     可喜可賀，良緣已成！ / 要長長久久地珍惜喔。
+encount 不許再爭鬥了！ / ……不聽嗎。那就動用武力！
+after   惡緣就該一刀兩斷。 / 這樣就是love＆peace了！
+skip    看來是沒有緣分呢。 / 沒關係，還會有下一次相遇的。
+rail    從高處看，爭鬥也變得渺小了呢。 / 大家和睦相處就好了。
+bye     雖要暫別，緣分卻不會斷喔～ / 我在龍穴等你。
+
+== 195 ハリティー (Hariti) ==
+[ja]
+find    待って、かくれんぼの気配がするわ / 見つけるのは得意なの。……ここよ
+get     よくできました！ / うちの子だったら、柘榴をあげているところね
+encount 子供を狙うなんて、許さないわ！ / ……昔の私に、言ってやりたい言葉ね
+after   ほら、泥だらけよ / 大勢育ててきたから、慣れっこだけれど
+skip    行ってしまうの？ / おもちゃは、出したら片付けるのよ
+rail    まあ、うちの子たちが喜びそう / 全員乗せるには、何往復いるかしら
+bye     私は龍穴にいるわ。子供たちが待ってるもの / あなたも、暗くなる前に帰りなさいね
+[en]
+find    Wait, someone's playing hide-and-seek. / I'm good at finding them. ...Right here.
+get     Well done! / My own children would get a pomegranate.
+encount How dare you target a child! / ...Words I'd say to my former self.
+after   Look, you're covered in mud. / I raised so many, though. I'm used to it.
+skip    Leaving already? / Toys must be put away after you play.
+rail    Oh, my children would adore this. / How many trips to carry them all?
+bye     I'll be at the fount. My children are waiting. / You get home before dark, too.
+[ko]
+find    기다려, 숨바꼭질하는 기척이 나네 / 찾는 건 자신 있어. ……여기야
+get     참 잘했어요! / 우리 아이였다면 석류를 줬을 텐데
+encount 아이를 노리다니 용서 못 해! / ……예전의 나에게 해 주고 싶은 말이네
+after   봐, 온통 흙투성이잖아 / 많이 키워 봐서 익숙하긴 하지만
+skip    가 버리는 거야? / 장난감은 꺼냈으면 치워야 한단다
+rail    어머, 우리 아이들이 좋아하겠네 / 다 태우려면 몇 번을 왕복해야 할까
+bye     나는 용혈에 있을게. 아이들이 기다리거든 / 당신도 어두워지기 전에 돌아가렴
+[zh-Hans]
+find    等等，有捉迷藏的气息呢。 / 我很会找人的。……就在这里。
+get     做得真棒！ / 要是我家的孩子，我就奖励石榴了。
+encount 竟敢对孩子下手，不可原谅！ / ……真想对从前的自己说这句话。
+after   你看，浑身都是泥。 / 不过我养过那么多孩子，早就习惯了。
+skip    要走了吗？ / 玩具拿出来之后要收好哦。
+rail    哎呀，我家孩子们一定会喜欢。 / 要全部载上，得来回多少趟呢。
+bye     我在龙穴，孩子们还等着我呢。 / 你也要在天黑之前回家哦。
+[zh-Hant]
+find    等等，有捉迷藏的氣息呢。 / 我很會找人的。……就在這裡。
+get     做得真棒！ / 要是我家的孩子，我就獎勵石榴了。
+encount 竟敢對孩子下手，不可原諒！ / ……真想對從前的自己說這句話。
+after   你看，渾身都是泥。 / 不過我養過那麼多孩子，早就習慣了。
+skip    要走了嗎？ / 玩具拿出來之後要收好喔。
+rail    哎呀，我家孩子們一定會喜歡。 / 要全部載上，得來回多少趟呢。
+bye     我在龍穴，孩子們還等著我呢。 / 你也要在天黑之前回家喔。
+
+== 197 ジョカ（第二形態） (Nuwa) ==
+same 75
+
+== 198 アリラト (Alilat) ==
+[ja]
+find    ちょいとお待ち。砂の中に何かあるよ / 砂漠の女神の目は、ごまかせないさ
+get     そいつはアタシへの供え物だねェ！ / 冗談だよ。巡礼の駄賃に取っときな
+encount 石柱に頭をぶつけに来たのかい？ / いい度胸だ。跳ね返してやりな！
+after   フン、びくともしないねェ / 石は砂嵐くらいじゃ削れないのさ
+skip    いいのかい？　後で戻っても / 砂に埋もれてるかもしれないよ
+rail    こりゃいい眺めだ！ / アタシの石柱が、どこからでも見えるだろうねェ！
+bye     アタシは龍穴に立ってるよ / どっしり動かないから、すぐ見つかるさ！
+[en]
+find    Hold on, there's somethin' in the sand. / Can't fool a desert goddess's eyes.
+get     That's an offerin' to me, I see! / Kiddin'. Keep it for your pilgrimage.
+encount Come to bash your head on my pillar? / What nerve. Bounce it right off!
+after   Hmph, not even a scratch. / No sandstorm's gonna wear down this stone.
+skip    You sure? Come back later, / and it might be buried in the sand.
+rail    Now that's a view! / Bet you can see my pillar from anywhere!
+bye     I'll be standin' at the leyline fount. / I don't budge, so you'll find me quick!
+[ko]
+find    잠깐 기다려. 모래 속에 뭔가 있네 / 사막 여신의 눈은 속일 수 없지
+get     그건 나에게 바치는 공물이구나! / 농담이야. 순례의 삯으로 챙겨 둬
+encount 돌기둥에 머리를 박으러 왔니? / 배짱 좋네. 튕겨 내 줘!
+after   흥, 꿈쩍도 안 하네 / 돌은 모래 폭풍 정도로는 안 깎이거든
+skip    괜찮겠어? 나중에 돌아와도 / 모래에 묻혀 있을지도 몰라
+rail    이거 전망 좋네! / 내 돌기둥이 어디서든 보이겠어!
+bye     나는 용혈에 서 있을게 / 듬직하게 안 움직이니까 금방 찾을 거야!
+[zh-Hans]
+find    等一下，沙子里有东西。 / 可瞒不过沙漠女神的眼睛。
+get     这是献给我的供品吧！ / 开玩笑的，就当作巡礼的酬劳收下吧。
+encount 是来用头撞石柱的吗？ / 胆子不小，把它弹回去！
+after   哼，纹丝不动呢。 / 区区沙暴可磨不掉石头。
+skip    这样好吗？等你回来时， / 说不定已经被沙子埋住了。
+rail    真是好景色！ / 我的石柱，从哪里都能看见吧！
+bye     我就立在龙穴。 / 我稳稳当当不会动，很快就能找到！
+[zh-Hant]
+find    等一下，沙子裡有東西。 / 可瞞不過沙漠女神的眼睛。
+get     這是獻給我的供品吧！ / 開玩笑的，就當作巡禮的酬勞收下吧。
+encount 是來用頭撞石柱的嗎？ / 膽子不小，把牠彈回去！
+after   哼，紋絲不動呢。 / 區區沙暴可磨不掉石頭。
+skip    這樣好嗎？等你回來時， / 說不定已經被沙子埋住了。
+rail    真是好景色！ / 我的石柱，從哪裡都能看見吧！
+bye     我就立在龍穴。 / 我穩穩當當不會動，很快就能找到！

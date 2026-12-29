@@ -1,0 +1,256 @@
+# 破壊神 (Fury) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 178 シヴァ (Shiva) ==
+[ja]
+find    滅びし地にも、残るものあり / 汝の手で掘り起こすがよい
+get     破壊の後に、恵みは生まれる / これこそ、宇宙の理なり
+encount 破壊を望む者が現れたか / よかろう、共に舞おうぞ！
+after   かの者もまた、巡りの中へ還った / 悲しむには及ばぬ
+skip    触れぬか / ならば、時がすべてを塵に還そう
+rail    天と地をつなぐ軌道か…… / 我が舞にも似た流れよ
+bye     我は龍穴にて瞑想に入る / 我が目覚めの時が、滅びとならぬようにな
+[en]
+find    Even in a ruined land, something remains. / Unearth it with your hands.
+get     After destruction, blessings are born. / Such is the law of the cosmos.
+encount One who craves destruction appears. / Very well, let us dance together!
+after   It, too, has returned to the cycle. / There is no need to grieve.
+skip    You leave it untouched? / Then time shall turn it all to dust.
+rail    A path binding heaven and earth... / It flows much like my dance.
+bye     I shall meditate at the leyline fount. / Pray my waking does not spell ruin.
+[ko]
+find    멸망한 땅에도 남는 것이 있다 / 그대의 손으로 파내도록 하라
+get     파괴 뒤에 은혜가 태어난다 / 이것이야말로 우주의 이치다
+encount 파괴를 바라는 자가 나타났는가 / 좋다, 함께 춤추자!
+after   그자 또한 순환 속으로 돌아갔다 / 슬퍼할 것 없다
+skip    손대지 않는가 / 그렇다면 시간이 모든 것을 먼지로 되돌리리라
+rail    하늘과 땅을 잇는 궤도인가…… / 내 춤과도 닮은 흐름이군
+bye     나는 용혈에서 명상에 들겠다 / 내가 깨어날 때가 멸망이 되지 않도록 하라
+[zh-Hans]
+find    毁灭之地，亦有残存之物。 / 用汝的手将其掘出吧。
+get     破坏之后，恩惠诞生。 / 这便是宇宙之理。
+encount 渴望破坏之人出现了吗。 / 好，那就共舞一曲吧！
+after   那家伙也回归了轮回。 / 无需悲伤。
+skip    不去触碰吗。 / 那么，时间会让一切归于尘土。
+rail    连接天地的轨道吗…… / 其流转与吾之舞颇为相似。
+bye     吾将在龙穴冥想。 / 但愿吾醒来之时，不会带来毁灭。
+[zh-Hant]
+find    毀滅之地，亦有殘存之物。 / 用汝的手將其掘出吧。
+get     破壞之後，恩惠誕生。 / 這便是宇宙之理。
+encount 渴望破壞之人出現了嗎。 / 好，那就共舞一曲吧！
+after   那傢伙也回歸了輪迴。 / 無需悲傷。
+skip    不去觸碰嗎。 / 那麼，時間會讓一切歸於塵土。
+rail    連接天地的軌道嗎…… / 其流轉與吾之舞頗為相似。
+bye     吾將在龍穴冥想。 / 但願吾醒來之時，不會帶來毀滅。
+
+== 179 モト (Mot) ==
+[ja]
+find    （ギィ……） / そこぢゃ、そこ。……では、閉めるぞい
+get     ほほう、良いものを掘り当てたのう / 棺桶に入れて持っていきたいくらいぢゃ
+encount （バタン！）敵ぢゃ！ / ワシが顔を出すと、もっと大変なことになるぞ！
+after   （ギィ……）……終わったかの？ / 死は、不意に顔を出すものぢゃて
+skip    うむ、墓は静かなのが一番ぢゃ / そっとしておくのが礼儀よの
+rail    棺桶ごと空を飛ぶとは、長生きはするもの…… / いや、ワシは死ぢゃった
+bye     ワシは龍穴で、蓋を閉めて寝るぞい / バアルが来たら、留守と言うとくれ（バタン）
+[en]
+find    (Creak...) / There, right there. ...Well, closing up now.
+get     Oho, you dug up something good. / I'd like to have it in my coffin.
+encount (Slam!) Enemies! / If I came out, things would only get worse!
+after   (Creak...) ...Is it over? / Death does pop up when least expected.
+skip    Mm, graves are best kept quiet. / It's good manners to leave them be.
+rail    Flying, coffin and all! It pays to live long... / Oh wait, I'm Death.
+bye     I'll shut my lid and sleep at the fount. / If Baal comes, tell him I'm out. (Slam)
+[ko]
+find    (끼익……) / 거기, 거기라네. ……그럼 닫겠네
+get     호오, 좋은 걸 파냈구먼 / 관에 넣어 가져가고 싶을 정도야
+encount (쾅!) 적이구먼! / 내가 얼굴을 내밀면 더 큰일이 난다네!
+after   (끼익……) ……끝났는가? / 죽음은 불쑥 얼굴을 내미는 법이지
+skip    음, 무덤은 조용한 게 최고라네 / 가만히 두는 게 예의지
+rail    관째로 하늘을 날다니, 오래 살고 볼 일…… / 아니, 나는 죽음이었지
+bye     나는 용혈에서 뚜껑 닫고 자겠네 / 바알이 오면 없다고 해 주게 (쾅)
+[zh-Hans]
+find    （吱呀……） / 那里，就是那里。……那老夫关上了。
+get     哦哦，挖到好东西了。 / 真想放进棺材里带走。
+encount （砰！）是敌人！ / 老夫要是露脸，事情会更糟！
+after   （吱呀……）……结束了吗？ / 死亡总是冷不防地露脸。
+skip    嗯，坟墓还是安静最好。 / 别去打扰才是礼貌。
+rail    连棺材一起飞上天，活得久真是什么都…… / 不对，老夫就是死亡。
+bye     老夫去龙穴盖上棺盖睡觉。 / 巴力要是来了，就说老夫不在。（砰）
+[zh-Hant]
+find    （嘎吱……） / 那裡，就是那裡。……那老夫關上了。
+get     喔喔，挖到好東西了。 / 真想放進棺材裡帶走。
+encount （砰！）是敵人！ / 老夫要是露臉，事情會更糟！
+after   （嘎吱……）……結束了嗎？ / 死亡總是冷不防地露臉。
+skip    嗯，墳墓還是安靜最好。 / 別去打擾才是禮貌。
+rail    連棺材一起飛上天，活得久真是什麼都…… / 不對，老夫就是死亡。
+bye     老夫去龍穴蓋上棺蓋睡覺。 / 巴力要是來了，就說老夫不在。（砰）
+
+== 180 ザオウゴンゲン (Zaou-Gongen) ==
+[ja]
+find    喝！　止まれ！ / 修行の道には、見落としてはならぬものがある！
+get     うむ！　精進の賜物である！ / 慢心せず、次へ進め！
+encount 現れたな、煩悩の化身め！ / 我が怒りをもって、打ち砕かん！
+after   まだまだ、修行が足りぬ！ / ……汝ではない。気を抜いた、我のことよ
+skip    欲を断ったか！ / 千日の修行にも値する一歩なり！
+rail    山を歩いて越えぬとは、怠慢…… / いや、これもまた文明の功徳であるか
+bye     我は龍穴の岩に坐し、瞑想に入る！ / 日々の行を、怠るでないぞ！
+[en]
+find    HALT! / There are things a seeker must not overlook!
+get     Yes! The fruit of your devotion! / Do not grow proud. Onward!
+encount There you are, worldly desire made flesh! / My wrath shall shatter you!
+after   Still in want of training! / ...Not you. I speak of my own lapse.
+skip    You have severed your greed! / A step worth a thousand days of practice!
+rail    Not to cross mountains on foot is sloth... / No, this too is a merit of civilization?
+bye     I shall sit in meditation at the fount! / Neglect not your daily discipline!
+[ko]
+find    갈! 멈춰라! / 수행의 길에는 놓쳐서는 안 될 것이 있다!
+get     음! 정진의 결실이다! / 자만하지 말고 다음으로 나아가라!
+encount 나타났구나, 번뇌의 화신이여! / 내 분노로 쳐부수리라!
+after   아직 수행이 부족하다! / ……그대가 아니다. 방심한 나를 말함이다
+skip    욕심을 끊었는가! / 천 일의 수행에도 값하는 한 걸음이다!
+rail    산을 걸어서 넘지 않다니 태만…… / 아니, 이 또한 문명의 공덕인가
+bye     나는 용혈의 바위에 앉아 명상에 들겠다! / 나날의 수행을 게을리하지 마라!
+[zh-Hans]
+find    喝！停下！ / 修行之路上，有不可看漏之物！
+get     嗯！这是精进的成果！ / 切勿自满，继续前进！
+encount 现身了，烦恼的化身！ / 吾以怒火将其粉碎！
+after   修行还不够！ / ……不是说汝，是说松懈的吾。
+skip    断绝欲望了吗！ / 此一步，堪比千日修行！
+rail    不徒步翻山，实乃怠惰…… / 不，这也是文明的功德吗。
+bye     吾将坐于龙穴岩上冥想！ / 切勿疏忽每日的修行！
+[zh-Hant]
+find    喝！停下！ / 修行之路上，有不可看漏之物！
+get     嗯！這是精進的成果！ / 切勿自滿，繼續前進！
+encount 現身了，煩惱的化身！ / 吾以怒火將其粉碎！
+after   修行還不夠！ / ……不是說汝，是說鬆懈的吾。
+skip    斷絕慾望了嗎！ / 此一步，堪比千日修行！
+rail    不徒步翻山，實乃怠惰…… / 不，這也是文明的功德嗎。
+bye     吾將坐於龍穴岩上冥想！ / 切勿疏忽每日的修行！
+
+== 181 アスラおう (Asura) ==
+[ja]
+find    我が三つの顔が、同じ場所を見た / 確かめる価値はあろう
+get     正しき者に、正しき報いあり / 我が六つの手で、拍手を送ろう
+encount 我が正義に刃向かうか！ / ならば問おう。汝らに、貫くべきものはあるか！
+after   敵にも、敵の正義があったのやもしれぬ…… / それでも、我らは進むのみ
+skip    迷いなく捨てたか / その潔さも、またひとつの正義なり
+rail    闇の道を、一筋の光が貫いてゆく…… / 我らもまた、かくありたいものよ
+bye     我は龍穴にて、苦行に励もう / 汝が掲げし正義、曇らせるでないぞ
+[en]
+find    All three of my faces look to one spot. / It must be worth your while.
+get     To the just, a just reward. / My six hands applaud you.
+encount You raise your blades against my justice!? / Then tell me, what do YOU fight for!
+after   Perhaps the foe had a justice of its own... / Even so, we can only go forward.
+skip    You cast it aside without a doubt. / Such resolve is a justice of its own.
+rail    A single light, piercing the dark road... / Would that we could be the same.
+bye     I devote myself to penance at the fount. / Let not the justice you hold grow clouded.
+[ko]
+find    나의 세 얼굴이 같은 곳을 보았다 / 확인할 가치는 있겠지
+get     올바른 자에게 올바른 보답이 있으니 / 나의 여섯 손으로 박수를 보내마
+encount 내 정의에 맞서는가! / 그렇다면 묻겠다. 너희에게 관철할 것이 있느냐!
+after   적에게도 적의 정의가 있었을지 모른다…… / 그럼에도 우리는 나아갈 뿐이다
+skip    망설임 없이 버렸는가 / 그 깨끗함 또한 하나의 정의다
+rail    어둠의 길을 한 줄기 빛이 꿰뚫고 간다…… / 우리 또한 이와 같기를 바란다
+bye     나는 용혈에서 고행에 힘쓰겠다 / 그대가 내건 정의를 흐리게 하지 마라
+[zh-Hans]
+find    吾之三张面孔，看向了同一处。 / 想必值得一探。
+get     正义之人，自有正当的回报。 / 吾以六只手为汝鼓掌。
+encount 竟敢与吾之正义为敌！ / 吾问你们，可有贯彻到底的信念！
+after   或许敌人也有敌人的正义…… / 即便如此，吾等唯有前进。
+skip    毫不犹豫地舍弃了吗。 / 这份干脆，也是一种正义。
+rail    一道光芒贯穿黑暗之路…… / 愿吾等亦能如此。
+bye     吾将在龙穴潜心苦修。 / 切勿让汝高举的正义蒙尘。
+[zh-Hant]
+find    吾之三張面孔，看向了同一處。 / 想必值得一探。
+get     正義之人，自有正當的回報。 / 吾以六隻手為汝鼓掌。
+encount 竟敢與吾之正義為敵！ / 吾問你們，可有貫徹到底的信念！
+after   或許敵人也有敵人的正義…… / 即便如此，吾等唯有前進。
+skip    毫不猶豫地捨棄了嗎。 / 這份乾脆，也是一種正義。
+rail    一道光芒貫穿黑暗之路…… / 願吾等亦能如此。
+bye     吾將在龍穴潛心苦修。 / 切勿讓汝高舉的正義蒙塵。
+
+== 182 チェルノボグ (Chernobog) ==
+[ja]
+find    夜の底に、何か沈んでおるのう / ワシには、暗い方がよう見えるんぢゃ
+get     ほっほっ、不吉な所にこそ福がある / 黒猫も、案外可愛いものぢゃろ？
+encount 呪われに来おったか、物好きぢゃのう！ / とっておきのを、くれてやるわい！
+after   ふむ、呪いが少々余ってしもうた / 誰ぞ、欲しい者はおらんかの？
+skip    通り過ぎるか。ほっほっ / ワシの忠告を聞かずとも、勘がええのう
+rail    白い雲ばかりで、目が痛いわい！ / ベロボーグの奴の顔を思い出すのう
+bye     ワシは龍穴の闇に帰るとするぞい / ワシの名は、みだりに唱えるでないぞ？
+[en]
+find    Something has sunk to the bottom of the night. / I see better in the dark, you know.
+get     Ho ho, luck hides in ill-omened places. / Black cats are rather cute, don't you think?
+encount Came to be cursed, did you? How odd! / I'll give you one of my best!
+after   Hmm, I have a few curses left over. / Does anyone want one?
+skip    Passing it by? Ho ho. / You've sharp instincts, even unwarned.
+rail    White clouds everywhere. It hurts my eyes! / Reminds me of Belobog's face.
+bye     I'm off to the darkness of the fount. / Don't go speaking my name lightly, now.
+[ko]
+find    밤의 밑바닥에 뭔가 가라앉아 있구먼 / 나는 어두운 쪽이 더 잘 보인다네
+get     허허, 불길한 곳에야말로 복이 있다네 / 검은 고양이도 의외로 귀엽지 않은가?
+encount 저주받으러 왔나, 별난 놈이구먼! / 특별한 걸로 내려 주지!
+after   흠, 저주가 조금 남아 버렸네 / 누구 갖고 싶은 사람 없는가?
+skip    지나치는가. 허허 / 내 충고를 안 들어도 감이 좋구먼
+rail    흰 구름뿐이라 눈이 아프구먼! / 벨로보그 녀석의 얼굴이 떠오르네
+bye     나는 용혈의 어둠으로 돌아가겠네 / 내 이름은 함부로 부르지 말게나?
+[zh-Hans]
+find    夜的深处沉着什么呢。 / 老夫在暗处看得更清楚。
+get     呵呵，不祥之处才有福气。 / 黑猫其实也挺可爱的吧？
+encount 特地来被诅咒吗，真是怪人！ / 老夫就赏你个最得意的！
+after   唔，诅咒剩下了一些。 / 有没有人想要啊？
+skip    要走过去吗，呵呵。 / 不用老夫提醒，你的直觉也很准嘛。
+rail    到处都是白云，眼睛好痛！ / 让老夫想起贝勒伯格那家伙的脸。
+bye     老夫要回龙穴的黑暗中了。 / 可别随便念出老夫的名字哦？
+[zh-Hant]
+find    夜的深處沉著什麼呢。 / 老夫在暗處看得更清楚。
+get     呵呵，不祥之處才有福氣。 / 黑貓其實也挺可愛的吧？
+encount 特地來被詛咒嗎，真是怪人！ / 老夫就賞你個最得意的！
+after   唔，詛咒剩下了一些。 / 有沒有人想要啊？
+skip    要走過去嗎，呵呵。 / 不用老夫提醒，你的直覺也很準嘛。
+rail    到處都是白雲，眼睛好痛！ / 讓老夫想起貝爾博格那傢伙的臉。
+bye     老夫要回龍穴的黑暗中了。 / 可別隨便唸出老夫的名字喔？
+
+== 183 ディオニュソス (Dionysus) ==
+[ja]
+find    さあ、舞台の幕が上がりますよ！ / 主役は貴方。小道具は、そこに
+get     おお、喝采が聞こえるようだ！ / アンコールは、次の宝の前で！
+encount 敵役の登場です！ / 客席まで沸かせるような、大立ち回りを！
+after   悲劇かと思いきや、喜劇でしたな！ / 無事に笑える者が、最後の勝者ですよ
+skip    幕間ですか。それも結構！ / 休憩あってこその、名舞台です
+rail    豹の引く戦車を思い出しますな！ / ああ、葡萄の蔓で飾りたい！
+bye     本日の公演は、これにて閉幕！ / 貴方が大人になったら、龍穴で乾杯しましょう
+[en]
+find    Come, the curtain is rising! / You have the lead. Your prop is over there.
+get     Ah, I can almost hear the applause! / We shall have an encore at the next treasure!
+encount Enter the villains! / Give us a fight to bring the house down!
+after   I feared a tragedy, but it was a comedy! / He who can laugh unhurt is the true victor.
+skip    An intermission? Splendid! / No great play is complete without one.
+rail    It recalls my chariot drawn by panthers! / Ah, if only I could drape it in grapevine!
+bye     Today's performance is at its close! / We shall toast at the fount when you are grown.
+[ko]
+find    자, 무대의 막이 오릅니다! / 주역은 당신입니다. 소품은 저기에
+get     오오, 갈채가 들리는 듯하군요! / 앙코르는 다음 보물 앞에서!
+encount 악역의 등장입니다! / 객석까지 들끓을 대활극을 부탁합니다!
+after   비극인가 했더니 희극이었군요! / 무사히 웃는 자가 최후의 승자입니다
+skip    막간입니까. 그것도 좋지요! / 휴식이 있어야 명무대인 법입니다
+rail    표범이 끄는 전차가 떠오르는군요! / 아아, 포도 덩굴로 장식하고 싶다!
+bye     오늘 공연은 이것으로 폐막입니다! / 당신이 어른이 되면 용혈에서 건배하지요
+[zh-Hans]
+find    来，舞台的帷幕就要升起了！ / 主角是你，道具就在那里。
+get     哦哦，仿佛听到了喝彩声！ / 返场就在下一个宝物之前！
+encount 反派登场了！ / 请来一场让全场沸腾的武戏！
+after   还以为是悲剧，原来是喜剧啊！ / 能平安欢笑的人，才是最后的赢家。
+skip    幕间休息吗，那也不错！ / 有休息才有精彩的舞台。
+rail    让我想起了豹子拉的战车！ / 啊，真想用葡萄藤装饰它！
+bye     今天的公演就此落幕！ / 等你长大成人，我们在龙穴干杯吧。
+[zh-Hant]
+find    來，舞台的帷幕就要升起了！ / 主角是您，道具就在那裡。
+get     喔喔，彷彿聽到了喝采聲！ / 安可就在下一個寶物之前！
+encount 反派登場了！ / 請來一場讓全場沸騰的武戲！
+after   還以為是悲劇，原來是喜劇啊！ / 能平安歡笑的人，才是最後的贏家。
+skip    幕間休息嗎，那也不錯！ / 有休息才有精彩的舞台。
+rail    讓我想起了豹子拉的戰車！ / 啊，真想用葡萄藤裝飾它！
+bye     今天的公演就此落幕！ / 等您長大成人，我們在龍穴乾杯吧。

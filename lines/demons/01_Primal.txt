@@ -1,0 +1,46 @@
+# 原天使 (Primal) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 1 サタン (Satan) ==
+[ja]
+find    隠されしものが、ここにある / 求めるか否か、汝が選ぶがよい
+get     与えられしものを受け取れ / されど、驕ることなかれ
+encount これもまた、試練である / 汝の力を示すがよい
+after   苦難は去った / 汝の心は、いまだ折れておらぬな
+skip    退くもまた、ひとつの答え / 我はただ、それを見ている
+rail    秘されし道が開かれた / その果てを、汝の目で見よ
+bye     我は去る / だが忘れるな……我は常に、汝を見ているぞ
+[en]
+find    That which is hidden lies here. / To seek it or not is yours to choose.
+get     Accept what has been given. / Yet do not grow proud.
+encount This, too, is a trial. / Show me your strength.
+after   The hardship has passed. / Your heart remains unbroken, I see.
+skip    To withdraw is also an answer. / I merely observe.
+rail    A hidden path has opened. / Behold its end with your own eyes.
+bye     I take my leave. / But forget not... I am always watching.
+[ko]
+find    감춰진 것이 이곳에 있다 / 구할지 말지는 그대가 선택하라
+get     주어진 것을 받아들여라 / 허나 교만하지는 말지어다
+encount 이 또한 시련이다 / 그대의 힘을 보여라
+after   고난은 지나갔다 / 그대의 마음은 아직 꺾이지 않았군
+skip    물러서는 것 또한 하나의 답 / 나는 그저 지켜볼 뿐이다
+rail    숨겨진 길이 열렸다 / 그 끝을 그대의 눈으로 보아라
+bye     나는 떠난다 / 하지만 잊지 마라…… 나는 항상 그대를 보고 있다
+[zh-Hans]
+find    隐秘之物就在此处。 / 求或不求，由汝抉择。
+get     收下被赐予之物吧。 / 但切莫因此骄傲。
+encount 这亦是试炼。 / 展现汝之力量吧。
+after   苦难已经过去。 / 汝之心尚未屈服。
+skip    退却亦是一种答案。 / 我只是注视着。
+rail    隐秘的道路已经开启。 / 用汝的双眼见证其尽头吧。
+bye     我要离去了。 / 但切勿忘记……我会一直注视着汝。
+[zh-Hant]
+find    隱秘之物就在此處。 / 求或不求，由汝抉擇。
+get     收下被賜予之物吧。 / 但切莫因此驕傲。
+encount 這亦是試煉。 / 展現汝之力量吧。
+after   苦難已經過去。 / 汝之心尚未屈服。
+skip    退卻亦是一種答案。 / 吾只是注視著。
+rail    隱秘的道路已經開啟。 / 用汝的雙眼見證其盡頭吧。
+bye     吾要離去了。 / 但切勿忘記……吾會一直注視著汝。

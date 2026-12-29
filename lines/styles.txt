@@ -1,0 +1,884 @@
+# Shared lines, for demons without lines of their own, such as those added by other mods.
+# {i} is how the demon says "I", {u} how it calls the hero (Japanese only, me / you in src/voices.lua).
+
+== noble ==
+[ja]
+find    この場所……何かが隠されているな / {u}よ、調べてみるか？
+get     ほう、悪くない / これは{u}が持つべきものだ
+encount 悪魔め、隠れていたか！ / {u}よ、その力を見せてみろ！
+after   どうやら、罠だったようだな / だが、この程度では倒れまい？
+skip    見過ごすか…… / まあ、{u}がそう決めたのならば
+rail    マガツロか…… / この先に何が待つか、見届けよう
+bye     ここで別れるとしよう / {i}の力が要るなら、龍穴へ来るがいい
+[en]
+find    This place... Something is hidden here. / Will you investigate?
+get     Hm, not bad. / This should belong to you.
+encount So a demon was hiding here! / Show me your power!
+after   It would seem that was a trap. / But this is hardly enough to fell you.
+skip    You let it pass... / Well, if that is what you've decided.
+rail    A Magatsu Rail... / Let us see what awaits beyond.
+bye     Here we part ways. / Come to the leyline fount if you need my power.
+[ko]
+find    이 장소…… 무언가가 숨겨져 있군 / 조사해 보겠느냐?
+get     호오, 나쁘지 않군 / 이것은 네가 가져야 할 물건이다
+encount 악마 녀석, 숨어 있었나! / 그 힘을 보여 봐라!
+after   아무래도 함정이었던 모양이군 / 하지만 이 정도로 쓰러지진 않겠지?
+skip    그냥 지나치는가…… / 뭐, 네가 그렇게 정했다면
+rail    마가츠로인가…… / 이 앞에 무엇이 기다리는지 지켜보마
+bye     여기서 헤어지도록 하지 / 내 힘이 필요하면 용혈로 오도록 해라
+[zh-Hans]
+find    这个地方……藏着什么东西。 / 要调查看看吗？
+get     哦，不错。 / 这应该由你来持有。
+encount 恶魔，原来藏在这里！ / 让我看看你的力量！
+after   看来是个陷阱。 / 不过，这种程度还打不倒你吧？
+skip    要放过它吗…… / 罢了，既然你这么决定。
+rail    祸径吗…… / 让我见证前方有什么在等待。
+bye     就在这里分别吧。 / 需要我的力量，就到龙穴来。
+[zh-Hant]
+find    這個地方……藏著什麼東西。 / 要調查看看嗎？
+get     哦，還不錯。 / 這應該由你來持有。
+encount 惡魔，原來躲在這裡！ / 讓我看看你的力量！
+after   看來是個陷阱。 / 不過，這種程度還打不倒你吧？
+skip    要放過它嗎…… / 罷了，既然你這麼決定。
+rail    禍路嗎…… / 讓我見證前方有什麼在等待。
+bye     就在這裡分別吧。 / 需要我的力量，就到龍穴來。
+
+== gentle ==
+[ja]
+find    おや、ここに何かあるようですね / {u}も、気になりませんか？
+get     これはこれは、良い品です / どうぞ、{u}がお使いください
+encount おっと、これはいけません！ / 悪魔が潜んでいたようです！
+after   やれやれ、とんだ失礼を…… / お怪我がなくて何よりです
+skip    おや、よろしいのですか？ / では、先を急ぐとしましょう
+rail    ほう、マガツロですか / 旅の近道には、うってつけですな
+bye     名残惜しいですが、ひとまずお別れです / 龍穴にて、{u}をお待ちしていますよ
+[en]
+find    My, there seems to be something here. / Aren't you a little curious?
+get     Well, well. A fine item indeed. / Please, it is yours to use.
+encount Oh dear, this won't do! / A demon was hiding here!
+after   Goodness, my sincerest apologies... / I'm glad you are unhurt.
+skip    Oh? Are you quite sure? / Then let us be on our way.
+rail    Ah, a Magatsu Rail. / Just the thing for a shortcut.
+bye     A pity, but we must part for now. / I shall await you at the leyline fount.
+[ko]
+find    이런, 여기에 뭔가 있는 모양이군요 / 궁금하지 않으십니까?
+get     호오, 좋은 물건이군요 / 부디 당신이 사용하시지요
+encount 이런, 큰일이군요! / 악마가 숨어 있었던 모양입니다!
+after   이거 참, 실례가 많았습니다…… / 다치지 않으셔서 다행입니다
+skip    아니, 괜찮으시겠습니까? / 그럼 길을 서두르도록 하지요
+rail    호오, 마가츠로입니까 / 지름길로는 안성맞춤이군요
+bye     아쉽지만 잠시 작별입니다 / 용혈에서 기다리고 있겠습니다
+[zh-Hans]
+find    哦？这里似乎有什么东西。 / 你不觉得好奇吗？
+get     哎呀呀，真是件好东西。 / 请你收下吧。
+encount 哎呀，这可不妙！ / 似乎有恶魔藏在这里！
+after   唉，真是失礼了…… / 你没有受伤就好。
+skip    哦？真的不看看吗？ / 那么，我们继续赶路吧。
+rail    哦，是祸径啊。 / 用来抄近路再合适不过了。
+bye     虽然不舍，但暂且就此别过。 / 我会在龙穴恭候你的。
+[zh-Hant]
+find    哎呀，這裡似乎有什麼東西呢。 / 你不覺得好奇嗎？
+get     哎呀呀，真是件好東西。 / 請你收下吧。
+encount 哎呀，這可不妙！ / 似乎有惡魔潛伏在這裡！
+after   唉，真是失禮了…… / 你沒有受傷就好。
+skip    哎呀，真的不看看嗎？ / 那麼，我們繼續趕路吧。
+rail    哦，是禍路啊。 / 用來抄捷徑再適合不過了呢。
+bye     雖然依依不捨，但暫且就此別過。 / 我會在龍穴恭候你的。
+
+== inanna ==
+[ja]
+find    コ…コニ…何カ…埋モレ…テ… / 汝ノ…目デ…確カメ…ヨ…
+get     見ツ…ケタ…ゾ… / 汝ニ…授ケ…ヨウ…
+encount 悪…魔…ノ…気配… / {i}ニ…逆ラウ…カ…！
+after   {i}ノ…目…ガ…曇ッ…タカ… / ダガ…汝ハ…生キテ…オル…
+skip    見ヌ…カ… / ソレモ…汝ノ…定メ…
+rail    マガ…ツ…ロ… / 天ヘ…続ク…道…カ…
+bye     {i}ハ…龍穴…ニテ…眠…ル… / 再ビ…{i}ヲ…喚ブ…ガ…ヨイ…
+[en]
+find    He...re... some...thing... lies... buried... / See... with... your... eyes...
+get     I have... found... it... / I... grant it... to... you...
+encount A... de...mon's... pre...sence... / You... defy... me...!
+after   My... eyes... were... clou...ded... / Yet... you... still... live...
+skip    You... will not... look...? / That too... is... your... fate...
+rail    A Maga...tsu... Rail... / A path... to... the heavens...?
+bye     I... shall sleep... at the... leyline... fount... / Call... upon me... again...
+[ko]
+find    여…기에… 무언…가… 묻혀… 있…다… / 네… 눈으로… 확인…하라…
+get     찾…았…다… / 너에게… 내려… 주마…
+encount 악…마의… 기척… / 내게… 거역…하는가…!
+after   내… 눈이… 흐려…졌는가… / 하지만… 너는… 살아… 있다…
+skip    보지… 않는…가… / 그 또한… 너의… 운명…
+rail    마가…츠…로… / 하늘로… 이어지는… 길…인가…
+bye     나는… 용혈…에서… 잠…든다… / 다시… 나를… 부르도록… 하라…
+[zh-Hans]
+find    此…处…有…什么…埋藏…着… / 用…汝的…眼睛…确认…吧…
+get     找…到…了… / 赐…予…汝…
+encount 恶…魔的…气息… / 竟敢…违逆…妾…吗…！
+after   妾的…眼睛…蒙…尘了…吗… / 但…汝…还…活着…
+skip    不…看…吗… / 那…也是…汝的…命运…
+rail    祸…径… / 是…通往…天上…的路…吗…
+bye     妾…将在…龙穴…沉…眠… / 再次…呼唤…妾…吧…
+[zh-Hant]
+find    此…處…有…什麼…埋藏…著… / 用…汝的…眼睛…確認…吧…
+get     找…到…了… / 賜…予…汝…
+encount 惡…魔的…氣息… / 竟敢…違逆…妾…嗎…！
+after   妾的…眼睛…蒙…塵了…嗎… / 但…汝…還…活著…
+skip    不…看…嗎… / 那…也是…汝的…命運…
+rail    禍…路… / 是…通往…天上…的路…嗎…
+bye     妾…將在…龍穴…沉…眠… / 再次…呼喚…妾…吧…
+
+== oldman ==
+[ja]
+find    ほれ、ここぢゃ、ここぢゃ！ / 何か埋まっとる匂いがするぞい
+get     ほっほっほ、お宝ぢゃ！ / {u}よ、年寄りの勘も侮れんぢゃろ？
+encount ぬおっ、悪魔ぢゃと！？ / {u}よ、任せたぞい！
+after   ふう、老骨にはこたえるわい…… / 次こそは当ててみせるぞ
+skip    なんぢゃ、見ていかんのか？ / 若いのに欲がないのう
+rail    ほう、マガツロぢゃな / {i}の腰にも優しい道ぢゃて
+bye     やれやれ、よう歩いたわい / {i}は龍穴で一休みしとるからの
+[en]
+find    Over here, sonny, over here! / There's somethin' buried, I can smell it.
+get     Ho ho ho, treasure! / Never doubt an old-timer's hunch, eh?
+encount Whoa there, a demon!? / I'll leave this one to ya, sonny!
+after   Phew, that's hard on these old bones... / I'll get it right next time, y'hear?
+skip    What, not gonna look? / Not a greedy bone in ya, huh?
+rail    Well now, a Magatsu Rail. / Much easier on my poor back.
+bye     Whew, that was quite the walk. / I'll be restin' up by the leyline fount.
+[ko]
+find    자, 여기일세, 여기! / 뭔가 묻혀 있는 냄새가 나는구먼
+get     허허허, 보물일세! / 늙은이의 감도 얕볼 수 없지 않은가?
+encount 으헉, 악마라고!? / 자네만 믿겠네!
+after   후우, 늙은 몸에는 버겁구먼…… / 다음에는 꼭 맞혀 보이겠네
+skip    뭔가, 안 보고 가는 겐가? / 젊은데도 욕심이 없구먼
+rail    호오, 마가츠로로군 / 내 허리에도 편한 길일세
+bye     이거 참, 많이도 걸었구먼 / 나는 용혈에서 쉬고 있겠네
+[zh-Hans]
+find    看，就是这里，这里！ / 老夫闻到有东西埋着。
+get     呵呵呵，是宝贝！ / 老人家的直觉也不容小觑吧？
+encount 哎哟，是恶魔！？ / 就交给你了！
+after   呼，老骨头可吃不消啊…… / 下次老夫一定猜中给你看。
+skip    怎么，不看看吗？ / 年纪轻轻，倒是无欲无求啊。
+rail    哦，是祸径啊。 / 这条路对老夫的腰也好。
+bye     哎呀呀，走了不少路啊。 / 老夫就在龙穴歇歇脚了。
+[zh-Hant]
+find    看，就是這裡，這裡！ / 老夫聞到有東西埋著。
+get     呵呵呵，是寶物！ / 老人家的直覺也不容小覷吧？
+encount 哎喲，是惡魔！？ / 就交給你了！
+after   呼，老骨頭可吃不消啊…… / 下次老夫一定猜中給你看。
+skip    怎麼，不看看嗎？ / 年紀輕輕，倒是無欲無求啊。
+rail    哦，是禍路啊。 / 這條路對老夫的腰也好。
+bye     哎呀呀，走了不少路啊。 / 老夫就在龍穴歇歇腳了。
+
+== heeho ==
+[ja]
+find    ヒーホー！ / ここに何かコオリついてる気がするホ！
+get     ピカピカのオタカラだホ！ / オイラのおかげだホー！
+encount ヒホッ！？ / オタカラじゃなくて悪魔だったホ！
+after   ヒヤッとしたホ…… / オイラはいつもヒエヒエだけどホ！
+skip    スルーするホ？ / キミってば、クールだホ……
+rail    マガツロだホ！ / ソリがあったらもっと楽しいホ！
+bye     もうお別れホ？ / とけずに龍穴で待ってるホー！
+[en]
+find    Hee-ho! Something's frozen / stiff right around here, ho!
+get     Treasure, ho! / And it's all thanks to me-hee!
+encount Hee-ho!? / That's no treasure, it's a demon, ho!
+after   That gave me the chills, ho... / Not that I'm ever warm, hee!
+skip    You're just gonna leave it, ho? / That's cold, even for me-hee...
+rail    It's a Magatsu Rail, ho! / It'd be even more fun with a sled, hee!
+bye     Time to go already, ho? / I'll try not to melt by the leyline fount!
+[ko]
+find    히호! / 여기 뭔가 꽁꽁 얼어 있는 것 같아호!
+get     보물 발견이다호! / 다 내 덕분이야호~!
+encount 히호!? / 보물이 아니라 악마였어호!
+after   등골이 서늘했어호…… / 난 원래 차갑지만호!
+skip    그냥 지나갈 거야호? / 너 정말 쿨하구나호……
+rail    마가츠로다호! / 썰매가 있으면 더 신날 텐데호!
+bye     벌써 헤어지는 거야호? / 안 녹고 용혈에서 기다릴게호~!
+[zh-Hans]
+find    嘻吼！ / 咱觉得这里冻着什么东西吼！
+get     发现宝贝了吼！ / 都是咱的功劳吼～！
+encount 嘻吼！？ / 不是宝贝，是恶魔吼！
+after   吓得咱浑身发冷吼…… / 虽然咱本来就冷冰冰的吼！
+skip    不看看就走吼？ / 你可真冷酷吼……
+rail    是祸径吼！ / 要是有雪橇就更好玩了吼！
+bye     这就要分开了吼？ / 咱会在龙穴等你，不会融化的吼～！
+[zh-Hant]
+find    嘻吼！ / 我覺得這裡冰著什麼東西吼！
+get     發現寶物了吼！ / 都是我的功勞吼～！
+encount 嘻吼！？ / 不是寶物，是惡魔吼！
+after   害我嚇得全身發冷吼…… / 雖然我本來就冷冰冰的吼！
+skip    你要直接走掉吼？ / 你還真冷酷吼……
+rail    是禍路吼！ / 如果有雪橇會更好玩吼！
+bye     要說再見了吼？ / 我會在龍穴等你，不會融化的吼～！
+
+== young ==
+[ja]
+find    おっ、ここ怪しいぜ！ / {u}、ちょっと掘ってみろよ！
+get     よっしゃあ、大当たり！ / {i}の勘、冴えてるだろ？
+encount げっ、悪魔かよ！ / 上等だ、ブッ飛ばしてやれ！
+after   ハズレかよ、チクショー…… / ま、いい運動になったろ？
+skip    は？　スルーかよ！ / あとで後悔しても知らねえぞ？
+rail    おい見ろよ、マガツロだぜ！ / 一気に飛ばしていこうぜ！
+bye     んじゃ、{i}はここまでだな！ / 龍穴にいるから、また呼べよ！
+[en]
+find    Whoa, this spot's fishy! / C'mon, dig it up already!
+get     Hell yeah, jackpot! / My gut's on fire today, huh?
+encount Ugh, a demon!? / Bring it on! Smash 'em!
+after   Damn, that was a dud... / Eh, good workout though, right?
+skip    Huh? You're just gonna skip it? / Don't come cryin' to me later!
+rail    Yo, check it, a Magatsu Rail! / Let's floor it!
+bye     Well, this is my stop! / I'll be at the leyline fount. Hit me up!
+[ko]
+find    오, 여기 수상한데! / 야, 한번 파 보자고!
+get     아싸, 대박이다! / 내 감이 아주 날카롭지?
+encount 윽, 악마잖아! / 좋아, 날려 버리라고!
+after   꽝이냐, 젠장…… / 뭐, 운동은 됐잖아?
+skip    뭐? 그냥 지나가냐! / 나중에 후회해도 난 몰라?
+rail    야, 봐봐, 마가츠로야! / 단숨에 날아가자고!
+bye     그럼 난 여기까지다! / 용혈에 있을 테니까 또 불러!
+[zh-Hans]
+find    哦，这里很可疑！ / 喂，挖挖看啊！
+get     好耶，中大奖了！ / 我的直觉很准吧？
+encount 呃，是恶魔啊！ / 来得正好，揍飞它！
+after   可恶，居然落空了…… / 算啦，就当活动筋骨吧？
+skip    啊？你就这么走了？ / 以后后悔我可不管！
+rail    喂，快看，是祸径！ / 咱们一口气冲过去！
+bye     那我就到这儿了！ / 我在龙穴，记得再叫我！
+[zh-Hant]
+find    喔，這裡很可疑喔！ / 喂，挖挖看啊！
+get     好耶，中大獎了！ / 我的直覺很準吧？
+encount 呃，是惡魔啊！ / 來得正好，揍飛牠！
+after   可惡，竟然落空了…… / 算了，就當活動筋骨吧？
+skip    啥？你就這樣走掉？ / 之後後悔我可不管喔！
+rail    喂，快看，是禍路！ / 我們一口氣衝過去！
+bye     那我就到這裡啦！ / 我在龍穴，記得再叫我喔！
+
+== hero ==
+[ja]
+find    待ってくれ、ここに何かある / {u}の目で確かめてみよう
+get     よし、これは役に立つぞ / {u}の戦いに活かしてくれ！
+encount 敵襲か！ / {u}、武器を構えろ！
+after   すまない、{i}の見立てが甘かった / だが、見事な戦いだったぞ
+skip    そうか、先を急ぐのだな / {u}の判断を信じよう
+rail    マガツロだ！ / この道が、我らを前へと運んでくれる
+bye     ここで一度、別れとしよう / 必要な時は龍穴へ……必ず力になる！
+[en]
+find    Wait, there is something here. / Let us see it with our own eyes.
+get     Excellent, this will be of use. / May it serve you well in battle!
+encount An ambush! / Ready your weapon!
+after   Forgive me, I misjudged it. / Still, that was a splendid fight.
+skip    I see. You wish to press on. / I trust your judgment.
+rail    A Magatsu Rail! / This path shall carry us forward.
+bye     Here we part, for now. / Call on me at the leyline fount. I will be ready!
+[ko]
+find    잠깐, 여기 뭔가 있다 / 우리 눈으로 확인해 보자
+get     좋아, 이건 도움이 되겠군 / 네 싸움에 활용해 다오!
+encount 적의 습격인가! / 무기를 들어라!
+after   미안하다, 내 판단이 안일했군 / 하지만 훌륭한 싸움이었다
+skip    그래, 서둘러 가려는 거군 / 네 판단을 믿겠다
+rail    마가츠로다! / 이 길이 우리를 앞으로 데려다줄 것이다
+bye     여기서 잠시 작별하도록 하자 / 필요할 때는 용혈로…… 반드시 힘이 되겠다!
+[zh-Hans]
+find    等等，这里有东西。 / 让我们亲眼确认一下吧。
+get     很好，这个能派上用场。 / 在你的战斗中好好使用吧！
+encount 是敌袭吗！ / 拿起武器！
+after   抱歉，是我判断有误。 / 不过，刚才那一战很精彩。
+skip    是吗，你想继续赶路啊。 / 我相信你的判断。
+rail    是祸径！ / 这条路会带我们前进。
+bye     就在这里暂别吧。 / 需要时就来龙穴……我定会助你一臂之力！
+[zh-Hant]
+find    等等，這裡有東西。 / 讓我們親眼確認一下吧。
+get     很好，這個能派上用場。 / 在你的戰鬥中好好使用吧！
+encount 是敵襲嗎！ / 拿起武器！
+after   抱歉，是我判斷失準。 / 不過，剛才那一戰相當精彩。
+skip    是嗎，你想繼續趕路啊。 / 我相信你的判斷。
+rail    是禍路！ / 這條路會帶我們前進。
+bye     就在這裡暫別吧。 / 需要時就來龍穴……我必定助你一臂之力！
+
+== beast ==
+[ja]
+find    ココ、ニオウ！　アヤシイ！ / {u}、ハヤクホレ！
+get     オタカラ、ミツケタ！ / {i}、エライ！　モットホメロ！
+encount ガルルル！　悪魔ダ！ / {u}、カミツケ！
+after   ニオイ、マチガエタ…… / {i}、チョット反省……
+skip    ホラナイノカ？ / {i}、ツマラナイ……
+rail    マガツロ！　マガツロ！ / {i}、トブノ大好キ！
+bye     {i}、龍穴デ昼寝スル！ / {u}、マタ遊ビニ来イ！
+[en]
+find    IT SMELLS HERE! SUSPICIOUS! / YOU, DIG! QUICKLY!
+get     I FOUND TREASURE! / I AM GREAT! PRAISE ME MORE!
+encount GRRRR! A DEMON! / YOU, BITE IT!
+after   I GOT THE SMELL WRONG... / I AM A LITTLE SORRY...
+skip    YOU WILL NOT DIG? / I AM BORED...
+rail    MAGATSU RAIL! MAGATSU RAIL! / I LOVE TO FLY!
+bye     I WILL NAP AT THE LEYLINE FOUNT! / COME PLAY AGAIN!
+[ko]
+find    여기, 냄새난다! 수상하다! / 너, 빨리 파라!
+get     보물 찾았다! / 이 몸, 훌륭하다! 더 칭찬해라!
+encount 크르르르! 악마다! / 너, 물어뜯어라!
+after   냄새, 틀렸다…… / 이 몸, 조금 반성……
+skip    안 파는 거냐? / 이 몸, 심심하다……
+rail    마가츠로! 마가츠로! / 이 몸, 나는 거 정말 좋다!
+bye     이 몸, 용혈에서 낮잠 잔다! / 너, 또 놀러 와라!
+[zh-Hans]
+find    这里，有味道！可疑！ / 你，快挖！
+get     宝贝，找到了！ / 老子，厉害！再多，夸夸！
+encount 嘎噜噜噜！恶魔！ / 你，咬它！
+after   味道，闻错了…… / 老子，有点，反省……
+skip    你，不挖吗？ / 老子，好无聊……
+rail    祸径！祸径！ / 老子，最喜欢，飞了！
+bye     老子，去龙穴，睡午觉！ / 你，再来玩！
+[zh-Hant]
+find    這裡有味道！很可疑！ / 你快挖！
+get     找到寶物了！ / 老子真了不起！再多誇獎一點！
+encount 嘎嚕嚕嚕！是惡魔！ / 你快咬牠！
+after   聞錯味道了…… / 老子有點反省……
+skip    你不挖嗎？ / 老子好無聊……
+rail    禍路！禍路！ / 老子最喜歡飛了！
+bye     老子要在龍穴睡午覺！ / 你要再來玩！
+
+== moon ==
+[ja]
+find    ここに何かが隠れているね / {u}の目には、どう映るかな？
+get     いいものが見つかったね / きっと、{u}に必要なものだよ
+encount 悪魔か…… / 影に潜むものもいる、気をつけて
+after   ごめんよ、見誤ったみたいだ / でも、{u}なら大丈夫だと思っていたよ
+skip    行くんだね / {i}は{u}の選択を尊重するよ
+rail    マガツロだね / 夜空を渡る月のように、進んでいこう
+bye     少しの間、お別れだね / {i}は龍穴から、{u}を見守っているよ
+[en]
+find    Something is hidden here. / How does it look to your eyes?
+get     We found something good. / I'm sure it's just what you need.
+encount A demon... / Some things lurk in the shadows. Take care.
+after   I'm sorry, I seem to have misjudged. / But I knew you would be all right.
+skip    You're moving on, then. / I respect your choice.
+rail    A Magatsu Rail. / Let us go like the moon across the night sky.
+bye     We part for a little while. / I'll watch over you from the leyline fount.
+[ko]
+find    여기 무언가 숨어 있네 / 네 눈에는 어떻게 비칠까?
+get     좋은 걸 찾았구나 / 분명 너에게 필요한 걸 거야
+encount 악마인가…… / 그림자에 숨은 것도 있으니 조심해
+after   미안, 잘못 본 모양이야 / 하지만 너라면 괜찮을 거라 생각했어
+skip    가는구나 / 난 네 선택을 존중할게
+rail    마가츠로구나 / 밤하늘을 건너는 달처럼 나아가자
+bye     잠시 작별이네 / 난 용혈에서 널 지켜보고 있을게
+[zh-Hans]
+find    这里藏着什么呢。 / 在你眼中，它是什么样子？
+get     找到好东西了呢。 / 那一定是你需要的。
+encount 是恶魔吗…… / 有些东西会潜伏在影子里，要小心。
+after   抱歉，我好像看错了。 / 不过，我就知道你不会有事。
+skip    要走了呢。 / 我尊重你的选择。
+rail    是祸径呢。 / 像横渡夜空的月亮一样前进吧。
+bye     要暂时分别了呢。 / 我会在龙穴守望着你。
+[zh-Hant]
+find    這裡藏著什麼呢。 / 在你眼中，它是什麼樣子？
+get     找到好東西了呢。 / 那一定是你需要的東西。
+encount 是惡魔嗎…… / 有些東西會潛伏在影子裡，要小心。
+after   抱歉，我好像看錯了。 / 不過，我就知道你不會有事。
+skip    要走了呢。 / 我尊重你的選擇。
+rail    是禍路呢。 / 像橫渡夜空的月亮一樣前進吧。
+bye     要暫時分別了呢。 / 我會在龍穴守望著你。
+
+== gal ==
+[ja]
+find    ねえねえ、ここヤバくない？ / ゼッタイ何かあるって！
+get     やったー、超ラッキー！ / {i}ってば、マジ天才じゃん？
+encount ちょっ、悪魔じゃん！ / {u}、早くやっつけてよー！
+after   あーもう、サイアクー…… / {i}のせいじゃないからね？
+skip    えー、見ないのー？ / {u}、ノリ悪くなーい？
+rail    うそ、マガツロじゃん！ / アレ乗ろうよ、アレ！
+bye     じゃ、{i}はここでバイバイね！ / 龍穴にいるから、また誘ってよー？
+[en]
+find    Hey, hey, isn't this spot kinda sus? / There's TOTALLY something here!
+get     Yay, so lucky! / I'm, like, a total genius, right?
+encount Ugh, a demon!? / Hurry up and beat it already!
+after   Ew, that was the worst... / That wasn't my fault, okay?
+skip    Aww, you're not gonna look? / You're such a buzzkill!
+rail    No way, a Magatsu Rail! / Ooh, let's ride it! Let's ride it!
+bye     Okay, this is bye-bye for now! / I'll be at the leyline fount, so hit me up!
+[ko]
+find    있잖아, 여기 수상하지 않아? / 분명히 뭔가 있다니까!
+get     앗싸, 완전 럭키! / 나 진짜 천재 아냐?
+encount 잠깐, 악마잖아! / 빨리 해치워 줘~!
+after   아 진짜, 최악이야…… / 내 탓 아니다?
+skip    에이, 안 봐~? / 너 진짜 분위기 깬다~
+rail    말도 안 돼, 마가츠로잖아! / 저거 타자, 저거!
+bye     그럼 난 여기서 바이바이! / 용혈에 있을 테니까 또 불러 줘~?
+[zh-Hans]
+find    喂喂，这里是不是很不妙？ / 绝对有什么东西啦！
+get     太好啦，超幸运！ / 我真是个天才吧？
+encount 等等，是恶魔啊！ / 你快把它干掉啦～！
+after   啊～真是的，糟透了…… / 这可不是我的错哦？
+skip    诶～不看吗～？ / 你好扫兴哦～
+rail    不会吧，是祸径！ / 快去坐，快去坐！
+bye     那我就在这里拜拜啦！ / 我在龙穴，记得再约我哦～？
+[zh-Hant]
+find    喂喂，這裡是不是很不妙？ / 絕對有什麼東西啦！
+get     太好啦，超幸運的！ / 我真的是天才對吧？
+encount 等一下，是惡魔耶！ / 你快點把牠幹掉啦～！
+after   啊～真是的，爛透了…… / 這可不是我的錯喔？
+skip    咦～不看嗎～？ / 你很掃興耶～
+rail    不會吧，是禍路耶！ / 去搭那個，搭那個嘛！
+bye     那我就在這裡掰掰囉！ / 我在龍穴，要再約我喔～？
+
+== lofty ==
+[ja]
+find    {u}よ、足を止めよ / この地に、何かが眠っておる
+get     見よ、隠されし物を見出したり / {u}の糧とするがよい
+encount 気を抜くでない！ / 潜みしは、悪魔であったか！
+after   敵の気配であったとは…… / {i}としたことが、見誤ったか
+skip    捨て置くか…… / それもまた、{u}の選びし道なり
+rail    これぞ秘められしマガツロ…… / 進め、新たなる地へ
+bye     {i}の導きは、ここまでとしよう / 龍穴にて、再び相見えん
+[en]
+find    Halt your steps. / Something slumbers in this place.
+get     Behold, that which was hidden is found. / Take it, and be strengthened.
+encount Be on your guard! / It was a demon that lurked here!
+after   So it was an enemy's presence... / Even I may misjudge.
+skip    You would leave it be... / That, too, is a path of your choosing.
+rail    A Magatsu Rail, long concealed... / Onward, to lands unseen.
+bye     My guidance ends here. / We shall meet again at the leyline fount.
+[ko]
+find    걸음을 멈춰라 / 이 땅에 무언가가 잠들어 있다
+get     보라, 감춰진 것을 찾아냈다 / 너의 양식으로 삼도록 하라
+encount 방심하지 마라! / 숨어 있던 것은 악마였는가!
+after   적의 기척이었을 줄이야…… / 내가 잘못 보았는가
+skip    내버려 두겠다는 것인가…… / 그 또한 네가 선택한 길이다
+rail    이것이 감춰진 마가츠로…… / 나아가라, 새로운 땅으로
+bye     나의 인도는 여기까지다 / 용혈에서 다시 만나리라
+[zh-Hans]
+find    停下脚步。 / 此地沉眠着某物。
+get     看，隐藏之物已现。 / 将其化为汝之力量吧。
+encount 切勿大意！ / 潜伏于此的竟是恶魔！
+after   没想到竟是敌人的气息…… / 吾也有看走眼的时候。
+skip    要置之不理吗…… / 这也是汝所选择的道路。
+rail    这便是隐秘的祸径…… / 前进吧，前往新的土地。
+bye     吾的指引到此为止。 / 他日龙穴再会。
+[zh-Hant]
+find    停下腳步。 / 此地沉睡著某物。
+get     看啊，隱藏之物已然現身。 / 將其化為汝之力量吧。
+encount 切勿大意！ / 潛伏於此的竟是惡魔！
+after   沒想到竟是敵人的氣息…… / 吾也有看走眼的時候。
+skip    要置之不理嗎…… / 這也是汝所選擇的道路。
+rail    這便是隱密的禍路…… / 前進吧，前往嶄新的土地。
+bye     吾的指引到此為止。 / 他日龍穴再會。
+
+== lone ==
+[ja]
+find    止まれ、ここに何かある / {u}の目で確かめてみろ
+get     悪くない収穫だ / {u}が使え
+encount チッ、悪魔か…… / 構えろ、来るぞ
+after   外れだったな / だが、腕は鈍っていないようだ
+skip    行くのか / それが{u}の意志なら、構わん
+rail    マガツロか / 立ち止まるな、先へ行くぞ
+bye     {i}はここまでだ / 用があるなら龍穴へ来い
+[en]
+find    Stop. Something's here. / See for yourself.
+get     Not a bad haul. / You use it.
+encount Tch, a demon... / Ready yourself. Here it comes.
+after   That was a miss. / But your skills haven't dulled.
+skip    Moving on? / If that's your will, so be it.
+rail    A Magatsu Rail. / Don't stop. We press on.
+bye     This is as far as I go. / Need me? Come to the leyline fount.
+[ko]
+find    멈춰라, 여기 뭔가 있다 / 네 눈으로 확인해 봐라
+get     나쁘지 않은 수확이군 / 네가 써라
+encount 쳇, 악마인가…… / 준비해라, 온다
+after   꽝이었군 / 하지만 실력은 녹슬지 않은 모양이다
+skip    가는 건가 / 그게 네 의지라면 상관없다
+rail    마가츠로인가 / 멈추지 마라, 앞으로 간다
+bye     나는 여기까지다 / 볼일이 있으면 용혈로 와라
+[zh-Hans]
+find    停下，这里有东西。 / 你自己去确认吧。
+get     收获不错。 / 你拿去用。
+encount 啧，是恶魔…… / 准备好，要来了。
+after   落空了啊。 / 不过，看来你身手没有退步。
+skip    要走了吗。 / 既然是你的意志，那就无妨。
+rail    祸径吗。 / 别停下，继续前进。
+bye     我就到此为止了。 / 有事就来龙穴。
+[zh-Hant]
+find    停下，這裡有東西。 / 你自己去確認吧。
+get     收穫不錯。 / 你拿去用。
+encount 嘖，是惡魔…… / 準備好，要來了。
+after   落空了啊。 / 不過，看來你身手沒有退步。
+skip    要走了嗎。 / 既然是你的意志，那就無妨。
+rail    禍路嗎。 / 別停下，繼續前進。
+bye     我就到此為止了。 / 有事就來龍穴。
+
+== queen ==
+[ja]
+find    {u}よ、ここに何やら隠れておるぞ / {i}の目は欺けぬ
+get     ほほ、なかなかの品じゃな / {u}に取らせよう
+encount ほう、{i}に牙を剥くか…… / 身の程を教えてやるがよい
+after   つまらぬ余興であったの / まあ、退屈しのぎにはなったか
+skip    見ずともよいのか？ / 宝を逃しても、{i}は知らぬぞ
+rail    マガツロか…… / {i}を乗せるに、ふさわしい道じゃ
+bye     ここまでじゃ、{i}は休むぞ / 会いたくば、龍穴まで参るがよい
+[en]
+find    Something hides here. / Nothing deceives my eyes.
+get     Ho ho, a rather fine piece. / You may have it.
+encount Oh? It dares bare its fangs at me... / Teach it its place.
+after   A tedious diversion. / Still, it eased my boredom.
+skip    You need not look? / Do not blame me if you lose a treasure.
+rail    A Magatsu Rail... / A road worthy of carrying me.
+bye     That is enough. I shall rest. / Come to the leyline fount if you wish to see me.
+[ko]
+find    여기 무언가 숨어 있구나 / 내 눈은 속일 수 없느니라
+get     호호, 제법 좋은 물건이로다 / 네게 주도록 하마
+encount 호오, 내게 이를 드러내는 것이냐…… / 제 분수를 가르쳐 주거라
+after   시시한 여흥이었구나 / 뭐, 심심풀이는 되었다
+skip    보지 않아도 되겠느냐? / 보물을 놓쳐도 나는 모르느니라
+rail    마가츠로인가…… / 나를 태우기에 걸맞은 길이로다
+bye     여기까지다, 나는 쉬겠노라 / 보고 싶거든 용혈로 오도록 하여라
+[zh-Hans]
+find    此处藏着什么东西。 / 休想瞒过妾身的眼睛。
+get     呵呵，倒是件不错的东西。 / 就赏给你吧。
+encount 哦？竟敢对妾身龇牙咧嘴…… / 让它知道自己有几斤几两。
+after   真是无趣的余兴。 / 罢了，也算解了些闷。
+skip    不看也无妨吗？ / 错失了宝物，妾身可不管。
+rail    祸径吗…… / 倒是配得上载妾身一程。
+bye     到此为止，妾身要歇息了。 / 想见妾身，就到龙穴来吧。
+[zh-Hant]
+find    此處藏著什麼東西。 / 休想瞞過妾身的眼睛。
+get     呵呵，倒是件不錯的東西。 / 就賞給你吧。
+encount 哦？竟敢對妾身齜牙咧嘴…… / 讓牠知道自己有幾兩重。
+after   真是無趣的餘興。 / 罷了，也算解了些悶。
+skip    不看也無妨嗎？ / 錯失了寶物，妾身可不管。
+rail    禍路嗎…… / 倒是配得上載妾身一程。
+bye     到此為止，妾身要歇息了。 / 想見妾身，就到龍穴來吧。
+
+== madame ==
+[ja]
+find    あら、ここに何かあるようです / よろしければ、見ていきませんか？
+get     まあ、良いものがありましたね / どうぞ、{u}がお持ちください
+encount まあ、大変！ / 悪魔が隠れていたようです！
+after   怖い思いをさせてしまいましたね…… / お怪我はありませんか？
+skip    ええ、それでよいのです / {u}の歩みは、{u}が決めるもの
+rail    これはマガツロですね / きっと、良い旅になりますよ
+bye     寂しいですが、しばしの別れです / 龍穴で、{u}の無事を祈っています
+[en]
+find    Oh my, there seems to be something here. / Shall we have a look, if you wish?
+get     My, what a nice find. / Please, do take it with you.
+encount Oh dear! / A demon was hiding here!
+after   I'm sorry to have frightened you... / Are you hurt anywhere?
+skip    Yes, that is quite all right. / Your path is yours to choose.
+rail    This is a Magatsu Rail. / I'm sure it will be a pleasant journey.
+bye     It saddens me, but we part for a while. / I shall pray for you at the leyline fount.
+[ko]
+find    어머, 여기 뭔가 있는 것 같습니다 / 괜찮으시다면 보고 가지 않겠어요?
+get     어머, 좋은 물건이 있었네요 / 부디 당신이 가져가세요
+encount 어머나, 큰일이에요! / 악마가 숨어 있었던 모양입니다!
+after   무서운 경험을 하게 했군요…… / 다친 곳은 없나요?
+skip    네, 그걸로 괜찮습니다 / 당신의 길은 당신이 정하는 것이니까요
+rail    이것은 마가츠로군요 / 분명 좋은 여행이 될 거예요
+bye     아쉽지만 잠시 작별이군요 / 용혈에서 당신의 무사를 기원하겠습니다
+[zh-Hans]
+find    哎呀，这里似乎有东西呢。 / 如果愿意的话，要不要看一看？
+get     哎呀，找到好东西了呢。 / 请你拿着吧。
+encount 哎呀，不好了！ / 似乎有恶魔藏在这里！
+after   让你受惊了…… / 有没有受伤？
+skip    嗯，这样就好。 / 你的道路，由你自己决定。
+rail    这是祸径呢。 / 一定会是一趟美好的旅程。
+bye     虽然不舍，但要暂别了。 / 我会在龙穴为你祈祷平安。
+[zh-Hant]
+find    哎呀，這裡似乎有東西呢。 / 如果願意的話，要不要看一看呢？
+get     哎呀，找到好東西了呢。 / 請你拿著吧。
+encount 哎呀，不好了！ / 似乎有惡魔躲在這裡！
+after   讓你受驚了…… / 有沒有受傷呢？
+skip    嗯，這樣就好。 / 你的道路，由你自己決定。
+rail    這是禍路呢。 / 一定會是一趟美好的旅程。
+bye     雖然不捨，但要暫別了。 / 我會在龍穴為你祈禱平安。
+
+== lady ==
+[ja]
+find    あら、ここに何かあるみたい / ねえ、{u}も見てみたくない？
+get     ふふ、素敵なものを見つけたわ / {u}にぴったりじゃないかしら
+encount きゃっ！ / こんな所に悪魔がいるなんて！
+after   もう、驚かせないでほしいわね…… / {u}が無事でよかったわ
+skip    いいの？ / {u}って、意外と慎重なのね
+rail    まあ、マガツロじゃない / 空から眺める景色も素敵でしょうね
+bye     楽しい時間は、あっという間ね…… / 龍穴で待っているわ。忘れないでね？
+[en]
+find    Oh? There seems to be something here. / Wouldn't you like to take a peek?
+get     Hehe, what a lovely find. / I'd say it suits you perfectly.
+encount Eek! / A demon, in a place like this!?
+after   Honestly, what a fright... / I'm only glad you're all right.
+skip    Are you sure? / You're more cautious than I thought.
+rail    My, a Magatsu Rail. / The view from above must be divine.
+bye     Pleasant times pass so quickly... / I'll be at the leyline fount. Don't forget me.
+[ko]
+find    어머, 여기 뭔가 있는 것 같아 / 있잖아, 너도 보고 싶지 않아?
+get     후후, 멋진 걸 찾았어 / 너한테 딱 어울리는 것 같은데
+encount 꺅! / 이런 곳에 악마가 있다니!
+after   정말, 놀라게 하지 말았으면…… / 다치지 않은 거지? 다행이야
+skip    괜찮겠어? / 너, 의외로 신중하구나
+rail    어머, 마가츠로잖아 / 하늘에서 보는 경치도 멋지겠지
+bye     즐거운 시간은 금방 지나가네…… / 용혈에서 기다릴게. 잊지 말아 줘?
+[zh-Hans]
+find    哎呀，这里好像有什么呢。 / 你不想看看吗？
+get     呵呵，发现好东西了。 / 不是和你很相配吗？
+encount 呀！ / 这种地方居然有恶魔！
+after   真是的，别吓我啊…… / 你没事就好。
+skip    不看看吗？ / 没想到你这么谨慎呢。
+rail    哎呀，这不是祸径吗。 / 从空中俯瞰，景色一定很美吧。
+bye     快乐的时光总是转瞬即逝呢…… / 我在龙穴等你，可别忘了我哦？
+[zh-Hant]
+find    哎呀，這裡好像有什麼呢。 / 你不想看看嗎？
+get     呵呵，發現美妙的東西了。 / 不覺得和你很相配嗎？
+encount 呀！ / 這種地方竟然有惡魔！
+after   真是的，別嚇我嘛…… / 你沒事就好。
+skip    不看看嗎？ / 沒想到你這麼謹慎呢。
+rail    哎呀，這不是禍路嗎。 / 從空中眺望，景色一定很美吧。
+bye     快樂的時光總是轉瞬即逝呢…… / 我在龍穴等你，可別忘了我喔？
+
+== samurai ==
+[ja]
+find    待たれよ、ここに何かござる / {u}の目で確かめられよ
+get     うむ、見事な獲物にござるな / {u}が受け取られるがよい
+encount むっ、曲者か！ / いざ尋常に、勝負！
+after   {i}の不覚……面目次第もござらぬ / されど、見事な太刀筋であった
+skip    左様か / 深追いせぬも、また兵法なり
+rail    ほう、これなるはマガツロか / いざ、ひとっ飛びに参ろうぞ
+bye     しばしの別れにござる / 御用とあらば、龍穴まで参られよ
+[en]
+find    Hold. There is something here. / Pray, see it with your own eyes.
+get     Hm, a splendid prize. / It is yours to accept.
+encount Hah, a scoundrel! / Come, face us with honor!
+after   A lapse on my part... I am ashamed. / Yet your swordplay was magnificent.
+skip    Very well. / To not pursue is also strategy.
+rail    Ah, so this is a Magatsu Rail. / Come, let us cross in a single bound.
+bye     We part for a time. / Should you need me, come to the leyline fount.
+[ko]
+find    멈추시오, 여기 무언가 있소 / 직접 확인해 보시오
+get     음, 훌륭한 수확이구려 / 그대가 받으시오
+encount 흠, 수상한 놈이로군! / 정정당당히 승부하라!
+after   소인의 불찰…… 면목이 없소 / 허나 훌륭한 검술이었소
+skip    그렇소이까 / 깊이 쫓지 않는 것 또한 병법이오
+rail    호오, 이것이 마가츠로인가 / 자, 단숨에 날아가 보세
+bye     잠시 작별이오 / 소인이 필요하다면 용혈로 오시오
+[zh-Hans]
+find    且慢，此处有物。 / 请阁下亲自确认。
+get     嗯，真是出色的收获。 / 请阁下收下吧。
+encount 唔，有歹人！ / 来，堂堂正正一决胜负！
+after   是在下疏忽了……实在惭愧。 / 不过，阁下的刀法着实精彩。
+skip    原来如此。 / 穷寇莫追，亦是兵法。
+rail    哦，这便是祸径吗。 / 来，让我们一跃而过。
+bye     就此暂别。 / 若有需要，请来龙穴寻在下。
+[zh-Hant]
+find    且慢，此處有物。 / 請閣下親自確認。
+get     嗯，真是出色的收穫。 / 請閣下收下吧。
+encount 唔，有歹人！ / 來，堂堂正正一決勝負！
+after   是在下疏忽了……實在慚愧。 / 不過，閣下的刀法著實精彩。
+skip    原來如此。 / 窮寇莫追，亦是兵法。
+rail    哦，這便是禍路嗎。 / 來，讓我們一躍而過。
+bye     就此暫別。 / 若有需要，請來龍穴尋在下。
+
+== girl ==
+[ja]
+find    ねえねえ、ここ見て！ / なんだか、ドキドキする感じ！
+get     わーい、みーつけた！ / {u}にあげるね！
+encount きゃー、悪魔さんだ！ / ねえ、やっつけちゃお？
+after   あーあ、ざんねん…… / でも、ちょっと楽しかったね！
+skip    えー、見ないの？ / {u}のいじわるー！
+rail    あっ、マガツロだ！ / お空のおさんぽ、しよ？
+bye     もうバイバイなの？　さみしいな…… / {i}、龍穴で待ってるからね！
+[en]
+find    Hey, hey, look here! / It's making my heart go thump-thump!
+get     Yay, I found it! / Here, it's for you!
+encount Eek, it's a mister demon! / Let's beat him up, okay?
+after   Aww, too bad... / But that was kinda fun, wasn't it?
+skip    Huh, you're not gonna look? / You big meanie!
+rail    Oh, a Magatsu Rail! / Let's go for a walk in the sky!
+bye     Bye-bye already? I'll be lonely... / I'll wait at the leyline fount, okay?
+[ko]
+find    있지 있지, 여기 봐! / 왠지 두근두근한 느낌이야!
+get     와아, 찾~았다! / 너한테 줄게!
+encount 꺄악, 악마다! / 있지, 해치워 버리자?
+after   아~아, 아쉬워라…… / 그래도 조금 재밌었지!
+skip    에이, 안 봐? / 심술쟁이~!
+rail    앗, 마가츠로다! / 하늘 산책 하자?
+bye     벌써 바이바이야? 쓸쓸해…… / 나 용혈에서 기다릴게!
+[zh-Hans]
+find    喂喂，看这里！ / 有种心怦怦跳的感觉！
+get     哇～找到啦！ / 送给你！
+encount 呀～是恶魔！ / 呐，把它干掉吧？
+after   唉～真可惜…… / 不过，有点好玩呢！
+skip    诶～不看吗？ / 你真坏～！
+rail    啊，是祸径！ / 我们去天上散步吧？
+bye     要说拜拜了吗？好寂寞哦…… / 我会在龙穴等你的！
+[zh-Hant]
+find    喂喂，看這裡！ / 有種心臟怦怦跳的感覺！
+get     哇～找到了！ / 人家送給你！
+encount 呀～是惡魔先生！ / 欸，把他幹掉吧？
+after   唉～真可惜…… / 不過有點好玩呢！
+skip    咦～不看嗎？ / 你好壞喔～！
+rail    啊，是禍路！ / 我們去天空散步吧？
+bye     要說掰掰了嗎？好寂寞喔…… / 人家會在龍穴等你的！
+
+== witch ==
+[ja]
+find    おや……ここ、匂うねぇ / {u}、ちょいと覗いてみなよ
+get     フフ、上物じゃないか / {i}に感謝するんだね
+encount チッ、悪魔が潜んでたか！ / {u}、返り討ちにしてやりな！
+after   とんだ無駄足だったねぇ…… / ま、いい暇つぶしにはなったろ？
+skip    なんだい、度胸がないねぇ / せっかくのお楽しみだってのに
+rail    おや、マガツロじゃないか / さて、どこへ連れてってくれるのかねぇ
+bye     {i}はここらで失礼するよ / 寂しくなったら、龍穴へおいで
+[en]
+find    Oho... I smell something here. / Go on, dearie, take a peek.
+get     Heh, now that's quality. / You've got me to thank for that.
+encount Tch, a demon lying in wait! / Give it what it deserves!
+after   Well, what a waste of a trip... / Helped pass the time though, eh?
+skip    What, no nerve? / And here I thought we'd have some fun.
+rail    Well, if it isn't a Magatsu Rail. / Now where might you be taking us?
+bye     I'll take my leave here. / Get lonely? Come to the leyline fount.
+[ko]
+find    어머…… 여기 냄새가 나는데 / 슬쩍 들여다보지그래
+get     후후, 상등품이잖아 / 나한테 고마워하도록 해
+encount 쳇, 악마가 숨어 있었나! / 되갚아 주라고!
+after   완전히 헛걸음했네…… / 뭐, 심심풀이는 됐지?
+skip    뭐야, 배짱이 없네 / 모처럼 재미 좀 보려 했더니
+rail    어머, 마가츠로잖아 / 자, 우리를 어디로 데려가 줄까
+bye     나는 이쯤에서 실례할게 / 외로워지면 용혈로 와
+[zh-Hans]
+find    哎呀……这里有股味道呢。 / 你去瞧瞧吧。
+get     呵呵，这可是上等货。 / 要好好感谢我啊。
+encount 啧，有恶魔埋伏！ / 你去反杀它！
+after   真是白跑一趟…… / 算了，就当打发时间吧？
+skip    怎么，没胆量吗？ / 难得有乐子的。
+rail    哎呀，这不是祸径吗。 / 好了，它会带我们去哪里呢？
+bye     我就在这里告辞了。 / 寂寞了，就来龙穴吧。
+[zh-Hant]
+find    哎呀……這裡有股味道呢。 / 你去瞧瞧吧。
+get     呵呵，這可是上等貨呢。 / 要好好感謝我喔。
+encount 嘖，有惡魔埋伏！ / 你去反將牠一軍吧！
+after   真是白跑一趟呢…… / 算了，就當作打發時間吧？
+skip    怎麼，沒膽量嗎？ / 難得有樂子的說。
+rail    哎呀，這不是禍路嗎。 / 好了，它會帶我們去哪裡呢？
+bye     我就在這裡告辭了。 / 寂寞的話，就來龍穴吧。
+
+== boy ==
+[ja]
+find    あっ、ここ何かあるぞー！ / {u}も、いっしょに見てみよーよ！
+get     わーい、やったー！ / {i}、すごいだろー！
+encount うわー、悪魔だー！ / {u}、助けてー！
+after   えへへ、まちがえちゃった…… / {i}のこと、おこってない？
+skip    えー、見ないのー？ / ぜったい、おもしろいのにー！
+rail    マガツロ見ーつけた！ / びゅーんって飛んでいこーよ！
+bye     もうおしまい？　つまんなーい！ / {i}、龍穴で待ってるからなー！
+[en]
+find    Hey, there's somethin' here! / C'mon, let's look together!
+get     Yippee, we did it! / Aren't I awesome?
+encount Waaah, a demon! / Help meee!
+after   Hehe, guess I goofed... / You're not mad at me, right?
+skip    Aww, you're not gonna look? / But it's gonna be super fun!
+rail    Found a Magatsu Rail! / Let's go zoom through the sky!
+bye     It's over already? Boo! / I'll be waitin' at the leyline fount!
+[ko]
+find    앗, 여기 뭔가 있어! / 너도 같이 보자~!
+get     와아, 신난다! / 나 굉장하지~!
+encount 우와앙, 악마다~! / 살려 줘~!
+after   에헤헤, 틀려 버렸네…… / 나한테 화 안 났지?
+skip    에이, 안 봐~? / 분명히 재밌을 텐데~!
+rail    마가츠로 찾~았다! / 슝 하고 날아가자~!
+bye     벌써 끝이야? 시시해~! / 용혈에서 기다릴게~!
+[zh-Hans]
+find    啊，这里有东西！ / 你也和咱一起来看看吧～！
+get     哇～太好啦！ / 咱很厉害吧～！
+encount 哇～是恶魔！ / 救命啊～！
+after   嘿嘿，咱弄错了…… / 你没有生咱的气吧？
+skip    诶～不看吗～？ / 明明一定很有趣的～！
+rail    找～到祸径了！ / 咱们咻地飞过去吧～！
+bye     这就结束了？真没劲～！ / 咱会在龙穴等你的～！
+[zh-Hant]
+find    啊，這裡有東西！ / 你也跟我一起來看看嘛～！
+get     哇～太棒了！ / 我很厲害吧～！
+encount 哇～是惡魔！ / 救命啊～！
+after   欸嘿嘿，我搞錯了…… / 你沒有生我的氣吧？
+skip    咦～不看嗎～？ / 明明一定會很有趣的～！
+rail    找～到禍路了！ / 我們咻地飛過去吧～！
+bye     已經結束了？好無聊喔～！ / 我會在龍穴等你的～！
+
+== hime ==
+[ja]
+find    見よ見よ、何か埋もれておるぞよ / {u}、早う見てみるのじゃ～
+get     おお、良き品じゃのー / {u}に授けてつかわすぞ
+encount なんと、悪魔じゃ！ / {u}、{i}を守るのじゃ～！
+after   ふう、肝が冷えたのー…… / {u}が無事で、何よりじゃ
+skip    なんじゃ、見ぬのか？ / つまらぬのー
+rail    おお、マガツロじゃ！ / 空の旅とは、風流じゃのー
+bye     もうお別れとは、名残惜しいのー / {i}は龍穴におるゆえ、また参れ～
+[en]
+find    Come, come, something lies here. / Do be quick and take a look.
+get     Ooh, what a splendid article. / I shall bestow it upon you.
+encount Good heavens, a demon! / You must protect me at once!
+after   Phew, that gave me quite the chill... / I am glad you are unharmed.
+skip    What, you shall not look? / How dreadfully dull.
+rail    Ooh, a Magatsu Rail! / A journey through the sky. How elegant.
+bye     To part already... I shall miss you. / I will be at the leyline fount. Do visit.
+[ko]
+find    이보시오, 여기 무언가 있소 / 어서 살펴보시오~
+get     오오, 좋은 물건이로구려 / 그대에게 하사하겠소
+encount 이럴 수가, 악마로군! / 어서 나를 지키시오~!
+after   휴우, 간담이 서늘했구려…… / 그대가 무사해서 다행이오
+skip    뭐요, 보지 않는 것이오? / 따분하구려~
+rail    오오, 마가츠로구려! / 하늘 여행이라니 풍류가 있소
+bye     벌써 작별이라니 아쉽구려 / 용혈에 있을 터이니 또 오시오~
+[zh-Hans]
+find    来来，这里有东西呢。 / 你快看看吧～
+get     哦哦，真是件好东西啊～ / 妾身就赏赐给你吧。
+encount 什么，是恶魔！ / 快来保护妾身～！
+after   呼，真是心惊胆战啊～…… / 你平安无事就好。
+skip    怎么，不看吗？ / 真无趣啊～
+rail    哦哦，是祸径！ / 空中之旅，真是风雅啊～
+bye     这就要分别了，真是不舍啊～ / 妾身就在龙穴，要再来哦～
+[zh-Hant]
+find    來來，這裡有東西呢。 / 你快看看吧～
+get     喔喔，真是件好東西呢～ / 我就賞賜給你吧。
+encount 什麼，是惡魔！ / 你快來保護我～！
+after   呼，真是心驚膽跳呢～…… / 你平安無事就好。
+skip    怎麼，不看嗎？ / 真是無趣呢～
+rail    喔喔，是禍路！ / 空中之旅，真是風雅呢～
+bye     這就要分別了，真是不捨呢～ / 我就在龍穴，要再來喔～
+
+== kaijin ==
+[ja]
+find    イヒー！　ココだココだァ！ / ナニか埋マってるゼェ！
+get     イヒヒヒ！　オ宝ダァー！ / {i}ノ、手柄ダゼェ！
+encount イヒー！？　悪魔ジャネェカ！ / ミナ殺シにシチマエー！
+after   アア、楽シカッタァ…… / ハズレも、ワルくネェナァ！
+skip    エェー、掘ラネェノォ！？ / {i}、ガッカリだゼェ……
+rail    マガツロだァー！ / ブッ飛ンで行コウゼェー！
+bye     イヒー……オ別レかヨォ / {i}、龍穴でウネウネしてるゼェ！
+[en]
+find    EeheE! rIGHt hErE, rIGht HeRE! / sOmeTHiN's bUrIEd!
+get     EehEheE! trEAsuRE! / aLL tHAnkS tO mE!
+encount EeheE!? iT's a dEMoN! / kILL 'eM ALL!
+after   aHh, tHAt wAS fUN... / eVEn a dUD aIN't hALf bAD!
+skip    wHAt, yOu'RE nOt gOnNA dIG!? / i'M sO dISapPOInTEd...
+rail    a mAGaTSu rAIL! / LeT's gO fLYiN'!
+bye     EeheE... gOoDByE aLReaDY? / i'LL bE sQUirMIn' aT tHE LeYliNE fOUnT!
+[ko]
+find    이히~! 여기다, 여기! / 뭔가 묻혀 있다!
+get     이히히히! 보물이다~! / 다 내 덕분이지!
+encount 이히~!? 악마잖아! / 모조리 없애 버려~!
+after   아아, 재미있었다…… / 꽝도 나쁘지 않은데!
+skip    에엥, 안 파는 거냐!? / 실망이다……
+rail    마가츠로다~! / 날아가 버리자고~!
+bye     이히~…… 벌써 헤어지냐 / 나는 용혈에서 꿈틀거리고 있을게!
+[zh-Hans]
+find    咿嘻——！就是这里，这里！ / 有东西埋着呐！
+get     咿嘻嘻嘻！是宝贝——！ / 都是老子的功劳！
+encount 咿嘻——！？这不是恶魔吗！ / 把它们都杀光——！
+after   啊啊，真痛快…… / 落空了也不错嘛！
+skip    诶——，不挖吗！？ / 老子好失望……
+rail    是祸径——！ / 咱们飞过去吧——！
+bye     咿嘻——……要分开了吗。 / 老子会在龙穴扭来扭去的！
+[zh-Hant]
+find    咿嘻──！就是這裡，這裡！ / 有東西埋著吶！
+get     咿嘻嘻嘻！是寶物──！ / 都是老子的功勞！
+encount 咿嘻──！？這不是惡魔嗎！ / 把他們都殺光──！
+after   啊啊，真痛快…… / 落空了也不錯嘛！
+skip    欸──，不挖嗎！？ / 老子好失望……
+rail    是禍路──！ / 我們飛過去吧──！
+bye     咿嘻──……要分開了嗎。 / 老子會在龍穴扭來扭去的！

@@ -1,0 +1,2 @@
+{ "id": "makiyayoi.any-demon-navi-test-lines", "name": "Test lines for Any Demon Navi", "version": "1.0.0",
+  "needs": { "makiyayoi.any-demon-navi": "1.0.0", "makiyayoi.any-demon-navi-test": "1.0.0" } }

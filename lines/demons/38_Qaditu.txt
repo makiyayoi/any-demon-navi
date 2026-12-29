@@ -1,0 +1,172 @@
+# 女魔 (Qadištu) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 391 リリス (Lilith) ==
+[ja]
+find    大地が囁いている…… / 母の懐に、何かが抱かれていると
+get     大地の恵みだ / 奪うのではなく、授かるがよい
+encount 土より生まれし者同士、争うか…… / ならば、土へ還すまでだ
+after   還ったか、母なる大地へ / それは終わりではない
+skip    求めぬのか / 足ることを知る者よ、汝は賢い
+rail    地を離れて空を行くか…… / だが忘れるな、帰る場所は大地だ
+bye     我は龍穴に身を委ねよう / 汝もまた、大地と共にあれ
+[en]
+find    The earth is whispering... / Something rests in the Mother's embrace.
+get     A gift of the earth. / Do not seize it. Receive it.
+encount Must those born of soil fight each other? / Then to the soil it returns.
+after   It has returned to Mother Earth. / That is not an end.
+skip    You do not seek it? / To know when one has enough is wise.
+rail    To leave the ground for the sky... / Forget not, it is to earth we return.
+bye     I shall give myself to the leyline fount. / May you, too, be one with the earth.
+[ko]
+find    대지가 속삭이고 있다…… / 어머니의 품에 무언가 안겨 있다고
+get     대지의 은혜다 / 빼앗지 말고 받아들이도록 하라
+encount 흙에서 태어난 자들끼리 싸우는가…… / 그렇다면 흙으로 돌려보낼 뿐이다
+after   돌아갔는가, 어머니 대지로 / 그것은 끝이 아니다
+skip    구하지 않는가 / 만족을 아는 자여, 그대는 현명하다
+rail    땅을 떠나 하늘을 가는가…… / 하지만 잊지 마라, 돌아갈 곳은 대지다
+bye     나는 용혈에 몸을 맡기겠다 / 그대 또한 대지와 함께하기를
+[zh-Hans]
+find    大地正在低语…… / 母亲的怀中抱着什么东西。
+get     这是大地的恩惠。 / 不要夺取，而要接受。
+encount 同为土中诞生之物，却要相争吗…… / 那就只能让其归于尘土。
+after   回归大地母亲了吗。 / 那并非终结。
+skip    不去追求吗。 / 知足之人啊，汝很明智。
+rail    离开地面，行于空中吗…… / 但别忘记，归宿终究是大地。
+bye     我将委身于龙穴。 / 愿汝也与大地同在。
+[zh-Hant]
+find    大地正在低語…… / 母親的懷中抱著什麼東西。
+get     這是大地的恩惠。 / 不要奪取，而要接受。
+encount 同為土中誕生之物，卻要相爭嗎…… / 那就只能讓其歸於塵土。
+after   回歸大地之母了嗎。 / 那並非終結。
+skip    不去追求嗎。 / 知足之人啊，汝很明智。
+rail    離開地面，行於空中嗎…… / 但別忘記，歸宿終究是大地。
+bye     我將委身於龍穴。 / 願汝也與大地同在。
+
+== 392 アグラト (Agrat) ==
+[ja]
+find    砂の下から、魔の気配がしますね…… / フフ、父の砂漠を思い出します
+get     女王への貢ぎ物…… / と言いたい所ですが、あなたに譲りましょう
+encount 愚かな者たちが来ましたよ / 女王の軍勢の恐ろしさ、教えてあげましょう
+after   破壊の使者を呼ぶまでもない…… / 少々、物足りませんでしたね
+skip    見ないのですか？ / ……女王の勘は、よく当たるのですけどね
+rail    屋根の上より、ずっと良い眺めですね / 獲物を探すには、うってつけです……
+bye     夜は、女王の軍勢が動き出す時間です / 龍穴にいますから、必要なら喚びなさい
+[en]
+find    I sense magic beneath the sand... / Heh, it reminds me of my father's desert.
+get     A tribute to your queen... / Or so I'd say, but I shall let you have it.
+encount Here come some fools. / Let us teach them to fear a queen's army.
+after   No need to call my angels of destruction... / That was a little unsatisfying.
+skip    You will not look? / ...A queen's hunches are seldom wrong.
+rail    A far better view than any rooftop. / Ideal for picking out one's prey...
+bye     Night is when a queen's army stirs. / I'll be at the leyline fount. Call if need be.
+[ko]
+find    모래 아래에서 마의 기척이 나는군요…… / 후후, 아버지의 사막이 떠오릅니다
+get     여왕에게 바치는 공물…… / 이라 하고 싶지만 당신에게 양보하지요
+encount 어리석은 자들이 왔군요 / 여왕의 군세가 얼마나 무서운지 알려 주지요
+after   파괴의 사자를 부를 것까지도 없군요…… / 조금 아쉬웠습니다
+skip    보지 않으십니까? / ……여왕의 감은 잘 맞습니다만
+rail    지붕 위보다 훨씬 좋은 전망이군요 / 사냥감을 찾기에 안성맞춤입니다……
+bye     밤은 여왕의 군세가 움직이는 시간입니다 / 용혈에 있을 테니 필요하면 부르세요
+[zh-Hans]
+find    沙土之下有魔的气息呢…… / 呵呵，令我想起父亲的沙漠。
+get     献给女王的贡品…… / 虽然想这么说，还是让给你吧。
+encount 愚蠢之徒来了。 / 让他们知道女王大军的可怕吧。
+after   都不必召来破坏的使者…… / 稍微有些不过瘾呢。
+skip    你不看吗？ / ……女王的直觉可是很准的。
+rail    比屋顶上的景色好多了。 / 最适合寻找猎物……
+bye     夜晚是女王大军出动的时刻。 / 我就在龙穴，需要时唤我吧。
+[zh-Hant]
+find    沙土之下有魔的氣息呢…… / 呵呵，令我想起父親的沙漠。
+get     獻給女王的貢品…… / 雖然想這麼說，還是讓給你吧。
+encount 愚蠢之徒來了。 / 讓他們知道女王大軍的可怕吧。
+after   都不必召來破壞的使者…… / 稍微有些不過癮呢。
+skip    你不看嗎？ / ……女王的直覺可是很準的。
+rail    比屋頂上的景色好多了。 / 最適合尋找獵物……
+bye     夜晚是女王大軍出動的時刻。 / 我就在龍穴，需要時喚我吧。
+
+== 393 ナアマ (Naamah) ==
+[ja]
+find    喜びの種が落ちているぞ / 私の名にかけて、間違いない
+get     どうだ、手に入れた喜びは？ / 奪われぬよう、しっかり持っていろ
+encount 殺し合いか……良いな！ / 七倍にして返してやろう！
+after   血が騒いだな…… / 祖先より継いだ呪いが、喜んでいるぞ
+skip    興味がないか / 喜びを見逃しても、私は知らんぞ
+rail    空か…… / 天より堕ちた者どもを思い出すな
+bye     私は龍穴で、悪霊どもの世話でもしよう / 死ぬなよ。七倍の復讐は、骨が折れる
+[en]
+find    A seed of delight lies there. / I swear it upon my name.
+get     Well, how does the joy of gain taste? / Hold it tight, lest it be stolen.
+encount A fight to the death... How nice! / I shall repay it sevenfold!
+after   That got my blood up... / The curse of my forebears rejoices.
+skip    Not interested? / Don't blame me if you miss out on joy.
+rail    The sky... / It recalls those who fell from Heaven.
+bye     I'll tend my spirits at the leyline fount. / Don't die. Sevenfold revenge is hard work.
+[ko]
+find    기쁨의 씨앗이 떨어져 있군 / 내 이름을 걸고 틀림없다
+get     어떠냐, 손에 넣은 기쁨은? / 빼앗기지 않게 꽉 쥐고 있어라
+encount 서로 죽이는 싸움인가…… 좋군! / 일곱 배로 갚아 주마!
+after   피가 끓었군…… / 조상에게 물려받은 저주가 기뻐하고 있다
+skip    관심이 없는가 / 기쁨을 놓쳐도 나는 모른다
+rail    하늘인가…… / 하늘에서 떨어진 자들이 생각나는군
+bye     나는 용혈에서 악령들이나 돌보겠다 / 죽지 마라. 일곱 배의 복수는 힘들거든
+[zh-Hans]
+find    那里落着喜悦的种子。 / 以我之名担保，不会有错。
+get     怎么样，得到的喜悦如何？ / 拿稳了，别被人抢走。
+encount 互相厮杀吗……不错！ / 我会加倍奉还，整整七倍！
+after   热血沸腾了呢…… / 继承自先祖的诅咒正在欢喜。
+skip    没兴趣吗。 / 错过了喜悦，我可不管。
+rail    天空吗…… / 令我想起从天堕落的那些家伙。
+bye     我去龙穴照看那些恶灵。 / 别死了，七倍的复仇可是很累的。
+[zh-Hant]
+find    那裡落著喜悅的種子。 / 以我之名擔保，不會有錯。
+get     怎麼樣，得到的喜悅如何？ / 拿穩了，別被人搶走。
+encount 互相廝殺嗎……不錯！ / 我會加倍奉還，整整七倍！
+after   熱血沸騰了呢…… / 繼承自先祖的詛咒正在歡喜。
+skip    沒興趣嗎。 / 錯過了喜悅，我可不管。
+rail    天空嗎…… / 令我想起從天墮落的那些傢伙。
+bye     我去龍穴照看那些惡靈。 / 別死了，七倍的復仇可是很累的。
+
+== 394 エイシェト (Eisheth) ==
+[ja]
+find    救いなき地にも、落とし物はある…… / 罪と知って、手を伸ばすか？
+get     それが、オマエの救いになるのなら / 受け取るがよい……
+encount 言葉を慎め、悪魔どもよ / 罪たる王女の、御前であるぞ
+after   またひとつ、罪が積まれた…… / オマエの罪は、私が預かってやろう
+skip    虚栄に、手を伸ばさぬか…… / 少しは見所があるな
+rail    高き所を望むは、傲慢の始まり…… / だが、嫌いではないぞ
+bye     私は龍穴で、ヒトの罪を数えていよう / それまで、滅びぬことだな……
+[en]
+find    Even lands without salvation hold a trinket... / Will you reach out, knowing it a sin?
+get     If it brings you some salvation, / then take it...
+encount Mind your words, demons. / You stand before the princess of sin.
+after   Another sin upon the pile... / I shall keep yours for you.
+skip    You do not reach for vanity... / Perhaps there is something to you.
+rail    To seek the heights is the start of pride... / Yet I do not dislike it.
+bye     I shall count the sins of man at the fount. / Try not to perish until we meet again...
+[ko]
+find    구원 없는 땅에도 떨어진 것은 있다…… / 죄인 줄 알면서 손을 뻗겠느냐?
+get     그것이 너의 구원이 된다면 / 받도록 해라……
+encount 말을 삼가라, 악마들이여 / 죄의 왕녀 앞이다
+after   또 하나 죄가 쌓였다…… / 너의 죄는 내가 맡아 주마
+skip    허영에 손을 뻗지 않는가…… / 조금은 쓸 만하구나
+rail    높은 곳을 바라는 것은 오만의 시작…… / 하지만 싫지는 않다
+bye     나는 용혈에서 인간의 죄를 헤아리고 있겠다 / 그때까지 멸하지 말도록……
+[zh-Hans]
+find    无救之地，亦有遗落之物…… / 明知是罪，你还要伸手吗？
+get     若它能成为你的救赎， / 那就收下吧……
+encount 注意言辞，恶魔们。 / 你们正身处罪之王女面前。
+after   又积下了一桩罪…… / 你的罪，就由我来保管吧。
+skip    不向虚荣伸手吗…… / 你倒有几分可取之处。
+rail    渴求高处，乃是傲慢之始…… / 不过，我并不讨厌。
+bye     我就在龙穴细数人类的罪孽。 / 再会之前，可别毁灭了……
+[zh-Hant]
+find    無救之地，亦有遺落之物…… / 明知是罪，你還要伸手嗎？
+get     若它能成為你的救贖， / 那就收下吧……
+encount 注意言辭，惡魔們。 / 你們正身處罪之王女面前。
+after   又積下了一樁罪…… / 你的罪，就由我來保管吧。
+skip    不向虛榮伸手嗎…… / 你倒有幾分可取之處。
+rail    渴求高處，乃是傲慢之始…… / 不過，我並不討厭。
+bye     我就在龍穴細數人類的罪孽。 / 再會之前，可別毀滅了……

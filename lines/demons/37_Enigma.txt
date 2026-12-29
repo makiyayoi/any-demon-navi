@@ -1,0 +1,88 @@
+# 秘神 (Enigma) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 385 キンマモン (Kinmamon) ==
+[ja]
+find    潮が、ここへと満ちてゆきます…… / 遠き国より、流れ着いたものがあるようです
+get     海の彼方からの、贈り物ですね / どうか、あなたに幸いがありますように
+encount 波が、荒れてまいりました…… / 恐れずに。私が、あなたの傍らにおります
+after   波は、もう静まりました…… / 涙も血も、海がすべて流してくれます
+skip    満ちる時もあれば、引く時もあります / 今は、引き潮だったのでしょうね
+rail    白波の上を、渡っているようです…… / この先が、豊かな国でありますように
+bye     私は海へ還り、また訪れましょう / その時まで、龍穴で波の音を聞いています
+[en]
+find    The tide is rising toward this place... / Something has drifted in from afar.
+get     A gift from beyond the sea. / May fortune be with you.
+encount The waves are growing rough... / Do not be afraid. I am at your side.
+after   The waves are calm again... / The sea washes away all tears and blood.
+skip    The tide flows, and the tide ebbs. / This must have been its time to ebb.
+rail    As though we cross upon white waves... / May a bountiful land lie ahead.
+bye     I return to the sea, and I shall visit again. / Till then, I listen to the waves at the fount.
+[ko]
+find    밀물이 이곳으로 차오르고 있습니다…… / 먼 나라에서 떠내려온 것이 있는 듯합니다
+get     바다 저편에서 온 선물이군요 / 부디 당신에게 행복이 있기를
+encount 파도가 거칠어졌습니다…… / 두려워 마세요. 제가 당신 곁에 있습니다
+after   파도는 이제 잠잠해졌습니다…… / 눈물도 피도 바다가 모두 씻어 줄 것입니다
+skip    차오를 때가 있으면 빠질 때도 있습니다 / 지금은 썰물이었던 것이겠지요
+rail    흰 파도 위를 건너는 것 같습니다…… / 이 앞이 풍요로운 나라이기를
+bye     저는 바다로 돌아가 다시 찾아오겠습니다 / 그때까지 용혈에서 파도 소리를 듣고 있겠습니다
+[zh-Hans]
+find    潮水正向此处涌来…… / 似乎有东西从遥远的国度漂来。
+get     是来自大海彼端的馈赠呢。 / 愿幸福降临于你。
+encount 海浪变得汹涌了…… / 别害怕，我就在你身旁。
+after   海浪已经平息…… / 泪与血，大海都会全部冲走。
+skip    潮有涨时，亦有落时。 / 此刻，想必是退潮吧。
+rail    宛如行于白浪之上…… / 愿前方是富饶的国度。
+bye     我将回归大海，再来造访。 / 在那之前，我会在龙穴聆听涛声。
+[zh-Hant]
+find    潮水正向此處湧來…… / 似乎有東西從遙遠的國度漂來。
+get     是來自大海彼端的餽贈呢。 / 願幸福降臨於你。
+encount 海浪變得洶湧了…… / 別害怕，我就在你身旁。
+after   海浪已經平息…… / 淚與血，大海都會全部沖走。
+skip    潮有漲時，亦有落時。 / 此刻，想必是退潮吧。
+rail    宛如行於白浪之上…… / 願前方是富饒的國度。
+bye     我將回歸大海，再來造訪。 / 在那之前，我會在龍穴聆聽濤聲。
+
+== 386 オニャンコポン (Onyankopon) ==
+[ja]
+find    空から見ると、よく分かるぞい / そこに何か落ちておるぢゃろう？
+get     ほっほっ、良い物語の種ぢゃ！ / 夜の集いで、語るとするかのう
+encount おっと、敵ぢゃ！ / 武器をワシにぶつけるでないぞ！？
+after   やれやれ、杵で突かれた時より驚いたわい / オヌシ、怪我はないかの？
+skip    素通りも、ひとつの筋書きぢゃ / 物語の行方は、オヌシが決めるがよい
+rail    おお、懐かしき空ぢゃ！ / ここまで来れば、ワシの庭も同然ぢゃよ
+bye     ワシは、ちと空へ……いや、龍穴へ帰るぞい / 困ったら、上を向いてワシを呼ぶのぢゃ
+[en]
+find    You can see it all from the sky. / Something's lying there, isn't it?
+get     Ho ho, the seed of a good story! / I'll tell it at our next evening gathering.
+encount Whoops, enemies! / Mind you don't bump me with your weapon!
+after   My, that beat being poked by a pestle! / You're not hurt, are you?
+skip    Walking past makes a plot of its own. / You decide where the tale goes.
+rail    Ah, the dear old sky! / We're as good as in my garden up here.
+bye     Back to the sky... or the fount, rather. / In a pinch, just look up and call my name.
+[ko]
+find    하늘에서 보면 잘 보인다네 / 거기 뭔가 떨어져 있지 않은가?
+get     허허, 좋은 이야깃거리구먼! / 밤 모임에서 들려줘야겠어
+encount 어이쿠, 적이구먼! / 무기로 나를 치지 말게나!?
+after   나 원, 절굿공이에 찔렸을 때보다 놀랐구먼 / 자네, 다친 데는 없는가?
+skip    지나치는 것도 하나의 줄거리라네 / 이야기의 행방은 자네가 정하게나
+rail    오오, 그리운 하늘이구먼! / 여기까지 오면 내 마당이나 마찬가지지
+bye     나는 하늘로…… 아니, 용혈로 돌아가겠네 / 곤란해지면 위를 보고 나를 부르게나
+[zh-Hans]
+find    从天上看，就一清二楚了。 / 那里掉了什么东西吧？
+get     呵呵，真是个好故事的种子！ / 老夫就在夜晚的聚会上讲讲吧。
+encount 哎哟，是敌人！ / 可别拿武器撞到老夫啊！？
+after   唉呀，比被杵戳到时还吓人。 / 你没受伤吧？
+skip    路过不理，也是一种情节。 / 故事的走向，由你来决定。
+rail    哦哦，令人怀念的天空！ / 到了这里，就跟老夫的院子一样。
+bye     老夫要回天上……不，回龙穴去了。 / 有困难时，就抬头呼唤老夫吧。
+[zh-Hant]
+find    從天上看，就一清二楚了。 / 那裡掉了什麼東西吧？
+get     呵呵，真是個好故事的種子！ / 老夫就在夜晚的聚會上講講吧。
+encount 哎喲，是敵人！ / 可別拿武器撞到老夫啊！？
+after   唉呀，比被杵戳到時還嚇人。 / 你沒受傷吧？
+skip    路過不理，也是一種情節。 / 故事的走向，由你來決定。
+rail    喔喔，令人懷念的天空！ / 到了這裡，就跟老夫的院子一樣。
+bye     老夫要回天上……不，回龍穴去了。 / 有困難時，就抬頭呼喚老夫吧。

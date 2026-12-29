@@ -1,0 +1,298 @@
+# 軍神 (Wargod) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 201 フツヌシ (Futsunushi) ==
+[ja]
+find    む……刃が鳴いておる / ここに何かあると、告げておるのだ
+get     切れ味の良い成果である！ / そなたの心、研ぎ澄まされておるな
+encount 抜かせてもらうぞ！ / 一太刀にて、片を付けん！
+after   斬るべき相手を、見誤ったか…… / 刃こぼれひとつなきは、不幸中の幸い
+skip    要らぬものは、断つ / 実に見事な見切りにござる
+rail    空を真っ二つに斬って進むか！ / これは、拙者にも真似できぬ太刀筋よ
+bye     拙者は龍穴にて、鞘に収まるとしよう / 抜くべき時が来れば、呼ばれよ
+[en]
+find    Hm... My blade is ringing. / It tells me something is here.
+get     A keen-edged result! / Your mind has been honed to a fine point.
+encount I shall draw! / One stroke will settle this!
+after   Did I misjudge what to cut...? / Mercifully, my edge is not chipped.
+skip    Sever what is needless. / A truly splendid decision.
+rail    It cleaves the sky clean in two! / A stroke that even I cannot match.
+bye     I shall be sheathed at the leyline fount. / Call when the time comes to draw me.
+[ko]
+find    음…… 칼날이 울고 있소 / 여기에 뭔가 있다고 알리는 것이오
+get     날카로운 성과요! / 그대의 마음이 잘 벼려져 있구려
+encount 칼을 뽑겠다! / 한칼에 끝을 내리라!
+after   벨 상대를 잘못 보았는가…… / 날이 상하지 않은 것이 불행 중 다행이오
+skip    필요 없는 것은 끊는다 / 실로 훌륭한 결단이오
+rail    하늘을 두 동강 내며 나아가는가! / 이건 소인도 흉내 낼 수 없는 검이오
+bye     소인은 용혈에서 칼집에 들어가 있겠소 / 뽑아야 할 때가 오면 부르시오
+[zh-Hans]
+find    唔……刀刃在鸣响。 / 它在告知，这里有东西。
+get     真是锋利的成果！ / 你的心，打磨得十分锐利。
+encount 在下要拔刀了！ / 一刀了结！
+after   是在下看错该斩之物了吗…… / 刀刃无损，实乃不幸中的万幸。
+skip    无用之物，当断则断。 / 真是漂亮的决断。
+rail    将天空一刀两断地前进吗！ / 这等刀法，在下也模仿不来。
+bye     在下就在龙穴收刀入鞘。 / 该拔刀之时，尽管呼唤。
+[zh-Hant]
+find    唔……刀刃在鳴響。 / 它在告知，這裡有東西。
+get     真是鋒利的成果！ / 閣下的心，打磨得十分銳利。
+encount 在下要拔刀了！ / 一刀了結！
+after   是在下看錯該斬之物了嗎…… / 刀刃無損，實乃不幸中的萬幸。
+skip    無用之物，當斷則斷。 / 真是漂亮的決斷。
+rail    將天空一刀兩斷地前進嗎！ / 這等刀法，在下也模仿不來。
+bye     在下就在龍穴收刀入鞘。 / 該拔刀之時，儘管呼喚。
+
+== 221 ガネーシャ (Ganesha) ==
+[ja]
+find    私の鼻が、何かを見つけましたよ / 象の嗅覚は、意外と優秀なのです
+get     障害を取り除くのは、私の得意分野です / さあ、貴方の新しい門出に！
+encount お下がりください、護衛の出番です！ / 首は、大切にしてくださいね！
+after   おっと、折れたのは敵の牙でしたか…… / 私の牙は、これ以上は折れませんよ
+skip    見送るのも、ひとつの答えです / 学問に、焦りは禁物ですからね
+rail    私のネズミより、乗り心地が良いですね…… / 彼が聞いたら、泣いてしまいます
+bye     私は龍穴で、書き物の続きをしています / 学校の勉強も、忘れずにどうぞ
+[en]
+find    My trunk has found something. / Elephants have quite the sense of smell.
+get     Removing obstacles is my specialty. / Here is to your new beginning!
+encount Stand back, your bodyguard is here! / Do take good care of your head!
+after   Whew, only the enemy's tusks broke... / I'd rather not lose any more of mine.
+skip    To pass it by is also an answer. / Never rush, as any scholar will tell you.
+rail    A smoother ride than my mouse... / He would cry if he heard me say that.
+bye     I'll be at the fount, doing some writing. / Please don't forget your schoolwork.
+[ko]
+find    제 코가 무언가를 찾아냈습니다 / 코끼리의 후각은 의외로 우수하답니다
+get     장애물을 없애는 것은 제 특기입니다 / 자, 당신의 새로운 출발을 위해!
+encount 물러서십시오, 호위가 나설 차례입니다! / 목은 소중히 해 주세요!
+after   이런, 부러진 건 적의 엄니였군요…… / 제 엄니는 더는 부러지지 않습니다
+skip    지나치는 것도 하나의 답입니다 / 학문에 조급함은 금물이니까요
+rail    제 생쥐보다 승차감이 좋군요…… / 그가 들으면 울어 버리겠습니다
+bye     저는 용혈에서 글을 이어 쓰고 있겠습니다 / 학교 공부도 잊지 말고 하십시오
+[zh-Hans]
+find    我的鼻子发现了什么。 / 大象的嗅觉其实相当灵敏。
+get     扫除障碍是我的专长。 / 来，祝贺您的新开始！
+encount 请退后，轮到护卫出场了！ / 请务必珍惜您的脑袋！
+after   哎呀，折断的是敌人的牙吗…… / 我的牙可不能再断了。
+skip    放过它也是一种答案。 / 做学问最忌急躁呢。
+rail    比我的老鼠坐起来更舒服…… / 它听到了会哭的。
+bye     我会在龙穴继续写作。 / 请您也别忘了学校的功课。
+[zh-Hant]
+find    我的鼻子發現了什麼。 / 大象的嗅覺其實相當靈敏。
+get     掃除障礙是我的專長。 / 來，祝賀您的新開始！
+encount 請退後，輪到護衛出場了！ / 請務必珍惜您的腦袋！
+after   哎呀，折斷的是敵人的牙嗎…… / 我的牙可不能再斷了。
+skip    放過它也是一種答案。 / 做學問最忌急躁呢。
+rail    比我的老鼠坐起來更舒服…… / 牠聽到了會哭的。
+bye     我會在龍穴繼續寫作。 / 請您也別忘了學校的功課。
+
+== 222 ジークフリート (Siegfried) ==
+[ja]
+find    気を付けろ、何かある / 竜の宝でも、埋まっているのか？
+get     見事だ！ / 呪われた黄金でないことを祈ろう
+encount 敵だ！　背中は見せるな！ / 特に、肩甲骨の間には気を配れ！
+after   無事か？ / 君の背は、私が見ていたぞ
+skip    それでいい / 宝に目が眩んで死んだ者を、何人も知っている
+rail    これは速い！ / だが、背中から風を受けるのは落ち着かんな……
+bye     ここで別れよう / 菩提樹の葉には、くれぐれも気を付けてな！
+[en]
+find    Careful, something is here. / A dragon's hoard, perhaps?
+get     Splendid! / Let us pray it is no cursed gold.
+encount Enemies! Never show them your back! / Mind the spot between your shoulders!
+after   Are you unhurt? / I was watching your back.
+skip    That is wise. / I know many who died dazzled by treasure.
+rail    Now this is fast! / But wind at my back sets me on edge...
+bye     Let us part here. / And do beware of falling linden leaves!
+[ko]
+find    조심해라, 뭔가 있다 / 용의 보물이라도 묻혀 있는 건가?
+get     훌륭하다! / 저주받은 황금이 아니길 빌자
+encount 적이다! 등을 보이지 마라! / 특히 어깨뼈 사이를 조심해라!
+after   무사한가? / 네 등은 내가 보고 있었다
+skip    그걸로 됐다 / 보물에 눈이 멀어 죽은 자를 여럿 알고 있다
+rail    이건 빠르군! / 하지만 등으로 바람을 맞는 건 불안한데……
+bye     여기서 헤어지자 / 보리수 잎은 부디 조심하도록!
+[zh-Hans]
+find    小心，有东西。 / 难道埋着巨龙的宝藏？
+get     漂亮！ / 但愿不是被诅咒的黄金。
+encount 是敌人！别把后背露出来！ / 尤其要留意肩胛骨之间！
+after   没事吧？ / 你的后背有我看着。
+skip    这样就好。 / 我认识不少因贪图宝物而死的人。
+rail    真快啊！ / 不过背后吹来的风让我不安……
+bye     就在这里分别吧。 / 千万要小心菩提树的叶子！
+[zh-Hant]
+find    小心，有東西。 / 難道埋著巨龍的寶藏？
+get     漂亮！ / 但願不是被詛咒的黃金。
+encount 是敵人！別把後背露出來！ / 尤其要留意肩胛骨之間！
+after   沒事吧？ / 你的後背有我看著。
+skip    這樣就好。 / 我認識不少因貪圖寶物而死的人。
+rail    真快啊！ / 不過背後吹來的風讓我不安……
+bye     就在這裡分別吧。 / 千萬要小心菩提樹的葉子！
+
+== 224 ヨシツネ (Yoshitsune) ==
+[ja]
+find    しばし待たれよ / 伏兵か、宝か……拙者の勘が騒いでおる
+get     これは見事な戦利品！ / 弁慶ならば、千本目の品と喜ぶところよ
+encount 来たか！　待ちかねたぞ！ / 我こそは源九郎義経、いざ参る！
+after   奇襲を得手とする拙者が、奇襲に遭うとは…… / いや、これは一本取られ申した！
+skip    ここは退くか / 逆落としは、機を見てこそ映えるものよ
+rail    おお、八艘飛びより遠くまで行けるではないか！ / 愉快、愉快！
+bye     名残は尽きぬが、しばしの別れよ / 龍穴にて、笛など吹いて待っておるぞ
+[en]
+find    Hold a moment. / Ambush or treasure? My instincts stir.
+get     What magnificent spoils! / Benkei would call it his thousandth prize.
+encount At last! I have been waiting! / I am Minamoto no Yoshitsune! Have at you!
+after   I, master of the surprise attack, surprised... / Well, you got the better of me there!
+skip    We fall back, then? / A bold charge shines only when well timed.
+rail    Ha, farther than my eight-boat leap! / What fun, what fun!
+bye     Parting is sorrow, but only for a while. / I'll wait at the fount and play my flute.
+[ko]
+find    잠시 기다리시오 / 복병인가 보물인가…… 소인의 감이 술렁이오
+get     이것 참 훌륭한 전리품이오! / 벤케이라면 천 번째 물건이라며 기뻐하겠소
+encount 왔느냐! 기다리다 지쳤다! / 내가 바로 미나모토노 요시츠네다!
+after   기습에 능한 소인이 기습을 당하다니…… / 이거, 한 방 먹었소이다!
+skip    여기서는 물러나는 것이오? / 돌격은 때를 보아야 빛나는 법이오
+rail    오오, 팔척뛰기보다 멀리 가지 않소! / 유쾌하오, 유쾌해!
+bye     아쉬움은 끝이 없으나 잠시 이별이오 / 용혈에서 피리나 불며 기다리겠소
+[zh-Hans]
+find    请稍候。 / 是伏兵还是宝物……在下的直觉在骚动。
+get     真是出色的战利品！ / 若是弁庆，会当作第一千件而欣喜吧。
+encount 来了吗！等候多时！ / 吾乃源九郎义经，尽管放马过来！
+after   擅长奇袭的在下，竟遭奇袭…… / 哎，这次真是被摆了一道！
+skip    要在此撤退吗。 / 冲下悬崖，也要看准时机才漂亮。
+rail    哦哦，比八艘跳还要远！ / 愉快，愉快！
+bye     虽依依不舍，还是暂且告别。 / 在下会在龙穴吹笛相候。
+[zh-Hant]
+find    請稍候。 / 是伏兵還是寶物……在下的直覺在騷動。
+get     真是出色的戰利品！ / 若是弁慶，會當作第一千件而欣喜吧。
+encount 來了嗎！等候多時！ / 吾乃源九郎義經，儘管放馬過來！
+after   擅長奇襲的在下，竟遭奇襲…… / 哎，這次真是被擺了一道！
+skip    閣下要在此撤退嗎。 / 衝下懸崖，也要看準時機才漂亮。
+rail    喔喔，比連跳八艘船還要遠！ / 愉快，愉快！
+bye     雖依依不捨，還是暫且告別。 / 在下會在龍穴吹笛相候。
+
+== 225 ネコショウグン (Neko Shogun) ==
+[ja]
+find    止まりたまえ！　私の予言によれば / ここには、何かがある……にゃ
+get     どうだ、予言通りだろう！ / ……今、語尾がどうかしたか？　気のせいだ
+encount むっ、敵襲！ / 猫の手も借りたいか？　貸してやろう！
+after   今の戦いは、予言になかったな…… / 予言とは、後から思い出すものなのだ！
+skip    ふむ、賢明だ / 好奇心は猫を殺す、とも言うからな
+rail    この速さ、鉄猫将軍の船にも負けまい！ / ……ところで、酔い止めはあるか？
+bye     私は龍穴で、顔を洗ってくる！ / 明日は雨かもしれん。傘を忘れるなよ！
+[en]
+find    Halt! My prophecy tells me / there is something here... meow.
+get     See, just as I foretold! / ...What was that at the end? You misheard.
+encount Hm, enemies! / Need a paw? I shall lend you mine!
+after   That battle was not in my prophecy... / One remembers prophecies afterward!
+skip    Hm, very wise. / They do say curiosity killed the cat.
+rail    Tetsu Neko Shogun's ship is no faster! / ...By the way, is there anything for nausea?
+bye     I am off to wash my face at the fount! / It may rain tomorrow. Bring an umbrella!
+[ko]
+find    멈춰라! 내 예언에 따르면 / 이곳에는 뭔가가 있다…… 냥
+get     어떠냐, 예언대로지! / ……방금 말끝이 어쨌다고? 기분 탓이다
+encount 음, 적습! / 고양이 손이라도 빌리고 싶은가? 빌려주마!
+after   방금 싸움은 예언에 없었군…… / 예언이란 나중에 떠올리는 것이다!
+skip    흠, 현명하군 / 호기심이 고양이를 죽인다고도 하니까
+rail    이 속도, 철 고양이 장군의 배에도 지지 않겠군! / ……그런데 멀미약은 있나?
+bye     나는 용혈에서 세수하고 오겠다! / 내일은 비가 올지도 모른다. 우산 챙겨라!
+[zh-Hans]
+find    站住！根据我的预言， / 这里有什么东西……喵。
+get     怎么样，和预言一样吧！ / ……刚才句尾怎么了？是你的错觉。
+encount 唔，敌袭！ / 需要猫爪帮忙吗？我借给你！
+after   刚才的战斗，预言里没有…… / 预言就是事后才会想起来的东西！
+skip    嗯，很明智。 / 毕竟人们说，好奇心害死猫。
+rail    这速度，不输给铁猫将军的船！ / ……对了，有晕车药吗？
+bye     我去龙穴洗洗脸！ / 明天或许会下雨，别忘了带伞！
+[zh-Hant]
+find    站住！根據我的預言， / 這裡有什麼東西……喵。
+get     怎麼樣，和預言一樣吧！ / ……剛才句尾怎麼了？是你的錯覺。
+encount 唔，敵襲！ / 需要貓手幫忙嗎？我借給你！
+after   剛才的戰鬥，預言裡沒有…… / 預言就是事後才會想起來的東西！
+skip    嗯，很明智。 / 畢竟人們說，好奇心害死貓。
+rail    這速度，不輸給鐵貓將軍的船！ / ……對了，有暈車藥嗎？
+bye     我去龍穴洗洗臉！ / 明天或許會下雨，別忘了帶傘！
+
+== 226 ナタタイシ (Nezha Taizi) ==
+[ja]
+find    待て！　主役の勘が騒いでいるッ！ / ここで何かが起きる。お約束というヤツだ！
+get     フッ、当然の結果だな！ / え？　見つけたのは君？　細かいことは気にするな！
+encount 来たな、やられ役ども！ / 私の見せ場だ！　君は、解説を頼む！
+after   今の苦戦は、演出だ！ / ピンチのない主役など、つまらんからな！
+skip    えっ、スルーするのか！？ / ……次回への伏線か。なるほど、分かっているな！
+rail    風火輪よりも速い、だと……！？ / フ、フン！　私は手加減して走っているのだ！
+bye     私の出番は、ここまでだ！ / 次回「龍穴の少年ヒーロー」……絶対見てくれ！
+[en]
+find    Wait! My leading-man instincts are tingling! / Something always happens in this scene!
+get     Heh, naturally! / Huh? YOU found it? News to me!
+encount So come the villains of the week! / My big scene! You handle the narration!
+after   That close call was for effect! / A hero without a pinch is just boring!
+skip    Huh? You're skipping it!? / ...Foreshadowing, eh? You get it!
+rail    Faster than my Wind Fire Wheels...!? / H-Hmph! I've just been holding back!
+bye     And that's all for my part! / Next time: "Boy Hero of the Fount"! Tune in!
+[ko]
+find    기다려! 주인공의 감이 술렁인다! / 여기서 뭔가 일어난다. 그게 정석이니까!
+get     훗, 당연한 결과지! / 응? 찾은 건 너라고? 그런 건 몰라!
+encount 왔구나, 당하는 역할들! / 내 명장면이다! 너는 해설을 부탁한다!
+after   방금 고전한 건 연출이다! / 위기 없는 주인공은 재미없으니까!
+skip    어, 그냥 지나가는 거냐!? / ……다음 화의 복선인가. 뭘 좀 아는군!
+rail    풍화륜보다 빠르다고……!? / 흐, 흥! 나는 봐주면서 달리는 거다!
+bye     내 차례는 여기까지다! / 다음 화 「용혈의 소년 히어로」…… 꼭 봐 줘!
+[zh-Hans]
+find    等等！主角的直觉在躁动！ / 这里要出事了，这可是惯例！
+get     哼，理所当然的结果！ / 咦？是你找到的？我才不知道！
+encount 来了吗，龙套们！ / 轮到我出风头了！你来负责解说！
+after   刚才的苦战只是演出！ / 没有危机的主角多无聊啊！
+skip    咦，要跳过吗！？ / ……是为下集埋伏笔吧，你很懂嘛！
+rail    竟、竟然比风火轮还快……！？ / 哼、哼！我只是一直没认真跑！
+bye     我的戏份就到这里！ / 下集「龙穴的少年英雄」……千万别错过！
+[zh-Hant]
+find    等等！主角的直覺在躁動！ / 這裡要出事了，這可是慣例！
+get     哼，理所當然的結果！ / 咦？是你找到的？我才不知道！
+encount 來了嗎，跑龍套的！ / 輪到我出風頭了！你來負責解說！
+after   剛才的苦戰只是演出！ / 沒有危機的主角多無聊啊！
+skip    咦，要跳過嗎！？ / ……是為下集埋伏筆吧，你很懂嘛！
+rail    竟、竟然比風火輪還快……！？ / 哼、哼！我只是一直沒認真跑！
+bye     我的戲份就到這裡！ / 下集「龍穴的少年英雄」……千萬別錯過！
+
+== 227 マサカド (Masakado) ==
+[ja]
+find    この都の土が、何かを隠しておる / 東国の地、我が目は誤魔化せぬ
+get     うむ、これも都の恵みよ / 汝の戦に用いるがよい
+encount 狼藉者め、我が都を荒らすか！ / 首を置いてゆけ！
+after   鎮まったか…… / 無念を残すでないぞ、安らかに眠れ
+skip    行くか / ならば、振り返らず進むがよい
+rail    古き都の空を翔けるか…… / 我が首も、かつてこうして飛んだものよ
+bye     我は龍穴より、都の行く末を見守らん / 再び事あらば、我を呼べ
+[en]
+find    The soil of this capital hides something. / These eastern lands cannot fool me.
+get     Yes, a blessing of the capital. / Use it in your war.
+encount Brute, would you despoil my capital!? / Leave your head behind!
+after   It is quelled... / Leave no grudge behind, and rest in peace.
+skip    You go on? / Then advance, and do not look back.
+rail    To soar above the old capital... / My own head once flew like this.
+bye     I shall watch the capital from the fount. / Should trouble arise, call upon me.
+[ko]
+find    이 도읍의 흙이 무언가를 숨기고 있다 / 동국의 땅, 내 눈은 속일 수 없다
+get     음, 이 또한 도읍의 은혜로다 / 그대의 싸움에 쓰도록 하라
+encount 무뢰한 녀석, 내 도읍을 어지럽히느냐! / 목을 두고 가거라!
+after   진정되었는가…… / 원한을 남기지 말고 편히 잠들어라
+skip    가는가 / 그렇다면 돌아보지 말고 나아가라
+rail    옛 도읍의 하늘을 나는가…… / 내 목도 일찍이 이렇게 날았느니라
+bye     나는 용혈에서 도읍의 앞날을 지켜보겠다 / 다시 일이 생기거든 나를 불러라
+[zh-Hans]
+find    此都之土隐藏着什么。 / 东国之地，瞒不过余的眼睛。
+get     嗯，这也是都城的恩惠。 / 用在汝的战斗中吧。
+encount 狂徒，竟敢扰乱余的都城！ / 把头颅留下！
+after   平息了吗…… / 莫留怨念，安息吧。
+skip    要走吗。 / 那就勇往直前，切莫回头。
+rail    翱翔于旧都的上空吗…… / 余的头颅，昔日也曾这般飞翔。
+bye     余将在龙穴守望都城的未来。 / 若再有事，便唤余来。
+[zh-Hant]
+find    此都之土隱藏著什麼。 / 東國之地，瞞不過吾的眼睛。
+get     嗯，這也是都城的恩惠。 / 用在汝的戰鬥中吧。
+encount 狂徒，竟敢擾亂吾的都城！ / 把頭顱留下！
+after   平息了嗎…… / 莫留怨念，安息吧。
+skip    要走嗎。 / 那就勇往直前，切莫回頭。
+rail    翱翔於舊都的上空嗎…… / 吾的頭顱，昔日也曾這般飛翔。
+bye     吾將在龍穴守望都城的未來。 / 若再有事，便喚吾來。

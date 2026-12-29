@@ -1,0 +1,172 @@
+# 神獣 (Avatar) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 119 バロン (Barong) ==
+[ja]
+find    善キニオイスル！ / ココホレ！　善ノチカラ、ウマッテル！
+get     善キ行イニ、善キ報イ！ / オレサマ、オドリタクナル！
+encount 悪ノニオイ！ / オレサマ、オドル！　悪、ケチラス！
+after   善ト悪、キョウハ善ノ勝チ！ / アシタノコトハ、ワカラナイ！
+skip    見ナイノモ、善シ！ / ツリアイ、大事！
+rail    村ジュウ、見ワタセル！ / オレサマ、ココデ守護者ノオドリ、オドル！
+bye     オレサマ、龍穴デ村人マツ！ / らんだニ会ッタラ、決着ツカナイト伝エロ！
+[en]
+find    I SMELL SOMETHING GOOD! / DIG HERE! THE POWER OF GOOD IS BURIED!
+get     GOOD DEEDS, GOOD REWARDS! / IT MAKES ME WANT TO DANCE!
+encount I SMELL EVIL! / I WILL DANCE! I WILL TRAMPLE EVIL!
+after   GOOD AND EVIL! TODAY, GOOD WINS! / TOMORROW, WHO KNOWS!
+skip    NOT LOOKING IS GOOD, TOO! / BALANCE IS IMPORTANT!
+rail    I CAN SEE THE WHOLE VILLAGE! / I WILL DANCE THE GUARDIAN'S DANCE HERE!
+bye     I WILL WAIT FOR VILLAGERS AT THE FOUNT! / TELL RANGDA OUR FIGHT IS NOT OVER!
+[ko]
+find    선한 냄새 난다! / 여기 파라! 선의 힘이 묻혀 있다!
+get     선한 행동에 선한 보답! / 이 몸, 춤추고 싶어진다!
+encount 악의 냄새! / 이 몸, 춤춘다! 악을 짓밟는다!
+after   선과 악, 오늘은 선의 승리! / 내일 일은 모른다!
+skip    안 보는 것도 선! / 균형, 중요하다!
+rail    온 마을이 내려다보인다! / 이 몸, 여기서 수호자의 춤 춘다!
+bye     이 몸, 용혈에서 마을 사람 기다린다! / 랑다 만나면 결판 안 난다고 전해라!
+[zh-Hans]
+find    有，善的气味！ / 挖这里！埋着，善的力量！
+get     善行，有，善报！ / 老子，想跳舞了！
+encount 恶的，气味！ / 老子，跳舞！把恶，踢散！
+after   善与恶，今天，善赢了！ / 明天的事，不知道！
+skip    不看，也是，善！ / 平衡，很重要！
+rail    整个村子，都能，看见！ / 老子，在这里，跳守护者之舞！
+bye     老子，在龙穴，等村民！ / 遇到兰达，告诉她，永远，分不出胜负！
+[zh-Hant]
+find    有善的氣味！ / 挖這裡！埋著善的力量！
+get     善行有善報！ / 老子想跳舞了！
+encount 惡的氣味！ / 老子跳舞！把惡踢散！
+after   善與惡，今天善贏了！ / 明天的事不知道！
+skip    不看也是善！ / 平衡很重要！
+rail    整個村子都能看見！ / 老子在這裡跳守護者之舞！
+bye     老子在龍穴等村民！ / 遇到蘭達，告訴她永遠分不出勝負！
+
+== 120 アヌビス (Anubis) ==
+[ja]
+find    お待ちなさい / ここに、量られるべきものがあります
+get     羽根よりも、わずかに重い…… / 貴方の努力の分、としておきましょう
+encount 秤にかけるまでもない！ / この悪魔は、有罪です！
+after   私の鼻は、死者の匂いを嗅ぎ分ける…… / ふむ、死者が動いたのは誤算でした
+skip    記録しておきましょう / 「欲に流されず」……悪くない項目です
+rail    太陽の船にも似た乗り物ですね / ただし、乗るのは生者で結構ですよ
+bye     私は龍穴にて、天秤を磨いています / 包帯の準備もありますので、ご心配なく
+[en]
+find    Wait a moment. / Something here must be weighed.
+get     Slightly heavier than a feather... / Let us call that the weight of your effort.
+encount There is no need for my scales! / This demon is guilty!
+after   My nose can pick out the dead... / Hmm, I did not expect them to move.
+skip    I shall enter it in the record. / "Unmoved by greed." Not a bad line.
+rail    It resembles the boat of the sun. / The living may board this one, however.
+bye     I shall be polishing my scales at the fount. / I have bandages ready, so do not worry.
+[ko]
+find    기다리십시오 / 이곳에 달아 보아야 할 것이 있습니다
+get     깃털보다 조금 무겁군요…… / 당신의 노력만큼이라고 해 두지요
+encount 저울에 달 것까지도 없습니다! / 이 악마는 유죄입니다!
+after   제 코는 죽은 자의 냄새를 구별합니다…… / 흠, 죽은 자가 움직인 건 오산이었군요
+skip    기록해 두겠습니다 / 「욕심에 휩쓸리지 않음」…… 나쁘지 않군요
+rail    태양의 배와 닮은 탈것이군요 / 다만 이것은 산 자가 타도 괜찮습니다
+bye     저는 용혈에서 저울을 닦고 있겠습니다 / 붕대도 준비해 두었으니 걱정 마십시오
+[zh-Hans]
+find    请稍等。 / 这里有应当称量之物。
+get     比羽毛稍重一些…… / 就当作是您努力的分量吧。
+encount 不必放上天秤！ / 这个恶魔有罪！
+after   我的鼻子能分辨死者的气味…… / 唔，没料到死者会动。
+skip    我会记录下来。 / 「不为欲望所动」……不错的条目。
+rail    真像太阳之船呢。 / 不过，这艘船活人也能坐。
+bye     我会在龙穴擦拭天秤。 / 绷带也备好了，请您放心。
+[zh-Hant]
+find    請稍等。 / 這裡有應當秤量之物。
+get     比羽毛稍重一些…… / 就當作是您努力的分量吧。
+encount 不必放上天秤！ / 這個惡魔有罪！
+after   我的鼻子能分辨死者的氣味…… / 唔，沒料到死者會動。
+skip    我會記錄下來。 / 「不為慾望所動」……不錯的條目。
+rail    真像太陽之船呢。 / 不過，這艘船活人也能搭。
+bye     我會在龍穴擦拭天秤。 / 繃帶也備好了，請您放心。
+
+== 121 マカミ (Makami) ==
+[ja]
+find    クンクン、ここだぞ！ / オイラのハナは、ホントにきくんだ！
+get     ゴリヤク、あったな！ / オイラのおかげだって、エマにかいといてくれよー
+encount ガルルル！　ドロボウよけの神様だぞ！ / ワルいヤツは、とおさない！
+after   やっつけたー！ / でも、火にはきをつけろよ。オイラ、かみ製だし……
+skip    とらないのか？ / えらいぞ！　ドロボウじゃないってショーメイだな！
+rail    ひらひらー！　風にのるの、とくいだぞ！ / オイラを、おいてくなよー！
+bye     オイラ、龍穴でおるすばんしてるな！ / わすれるなよー？　わすれなきゃ、オイラはいるから
+[en]
+find    Sniff sniff, it's right here! / My nose is the real deal!
+get     See, I brought you good luck! / Write that it was me on a votive plaque!
+encount Grrr! I'm the god who wards off thieves! / No bad guys get past me!
+after   We beat 'em! / But be careful with fire. I'm papery...
+skip    You're not taking it? / Good! That proves you're no thief!
+rail    Flutter, flutter! I'm great at riding wind! / Don't leave me behind!
+bye     I'll look after things at the leyline fount! / Don't forget me. If you don't, I'm still here.
+[ko]
+find    킁킁, 여기야! / 내 코는 진짜 잘 맡는다고!
+get     효험이 있었네! / 내 덕분이라고 에마에 써 둬~
+encount 그르르! 난 도둑 막아 주는 신이라고! / 나쁜 녀석은 못 지나가!
+after   해치웠다! / 그래도 불은 조심해. 난 종이 같으니까……
+skip    안 가져가? / 장하다! 도둑이 아니라는 증명이네!
+rail    팔랑팔랑~! 바람 타는 건 특기야! / 날 두고 가지 마!
+bye     난 용혈에서 집 지키고 있을게! / 잊지 마? 안 잊으면 난 여기 있으니까
+[zh-Hans]
+find    嗅嗅，就是这里！ / 咱的鼻子真的很灵哦！
+get     显灵了吧！ / 记得在绘马上写，是咱的功劳哦～
+encount 嗷呜！咱可是防盗之神！ / 坏蛋休想通过！
+after   打倒啦！ / 不过要小心火，咱像纸一样……
+skip    不拿吗？ / 了不起！这证明你不是小偷！
+rail    飘啊飘～！咱最擅长乘风了！ / 别把咱丢下哦～！
+bye     咱在龙穴看家！ / 别忘了咱哦？只要没忘，咱就在。
+[zh-Hant]
+find    嗅嗅，就是這裡！ / 我的鼻子真的很靈喔！
+get     顯靈了吧！ / 記得在繪馬上寫，是我的功勞喔～
+encount 嗷嗚！我可是防盜之神！ / 壞蛋休想通過！
+after   打倒啦！ / 不過要小心火，我像紙一樣……
+skip    不拿嗎？ / 了不起！這證明你不是小偷！
+rail    飄啊飄～！我最擅長乘風了！ / 別把我丟下喔～！
+bye     我在龍穴看家！ / 別忘了我喔？只要沒忘，我就在。
+
+== 122 カイチ (Xiezhai) ==
+[ja]
+find    待て。オレの角が、そこを指してるぜ / 嘘偽りなく、何かある！
+get     おう、正真正銘の本物だ！ / オレの目が保証してやるぜ
+encount 有罪だ！　全員有罪！ / 角で反省させてやんな！
+after   今の罠、仕掛けた奴は有罪だな…… / オマエは無罪だ。安心しな
+skip    本当にいいのか？ / ……よし、その目に嘘はねぇな
+rail    おっ、一直線！　曲がってねぇのがいい！ / 人もこうありてぇもんだぜ
+bye     オレは龍穴で見張ってるぜ / ……毛並みは触らせねぇからな！　絶対だぞ！
+[en]
+find    Wait. My horn's pointing right there. / No word of a lie, something's here!
+get     Yep, the genuine article! / My eyes guarantee it.
+encount Guilty! Every last one of 'em, guilty! / My horn'll make 'em repent!
+after   Whoever set that trap is guilty... / You're innocent. Relax.
+skip    You sure about this? / ...Right, there's no lie in those eyes.
+rail    Ooh, dead straight! Nothing crooked here! / People should be the same, I say.
+bye     I'll keep watch at the leyline fount. / ...And NO petting the fur! I mean it!
+[ko]
+find    기다려. 내 뿔이 거기를 가리키고 있다 / 거짓 없이 뭔가 있어!
+get     오, 틀림없는 진짜다! / 내 눈이 보증해 주지
+encount 유죄다! 전원 유죄! / 뿔로 반성하게 해 주라고!
+after   방금 함정, 놓은 놈은 유죄다…… / 너는 무죄야. 안심해
+skip    정말 괜찮은 거냐? / ……좋아, 그 눈에 거짓은 없군
+rail    오, 일직선! 굽지 않은 게 좋네! / 사람도 이래야 하는 법인데
+bye     나는 용혈에서 지켜보고 있을게 / ……털은 못 만지게 할 거다! 절대로!
+[zh-Hans]
+find    等等，我的角指向了那里。 / 绝无虚言，那里有东西！
+get     哦，如假包换的真货！ / 我的眼睛可以担保。
+encount 有罪！全员有罪！ / 让我的角教它们反省！
+after   设下刚才那陷阱的家伙有罪…… / 你无罪，放心吧。
+skip    真的好吗？ / ……好，那双眼睛没有说谎。
+rail    哦，笔直一条！不弯不曲真好！ / 做人也该如此啊。
+bye     我在龙穴盯着。 / ……我的毛可不给摸！绝对不行！
+[zh-Hant]
+find    等等，我的角指向了那裡。 / 絕無虛言，那裡有東西！
+get     喔，如假包換的真貨！ / 我的眼睛可以擔保。
+encount 有罪！全員有罪！ / 讓我的角教牠們反省！
+after   設下剛才那陷阱的傢伙有罪…… / 你無罪，放心吧。
+skip    真的好嗎？ / ……好，那雙眼睛沒有說謊。
+rail    喔，筆直一條！不彎不曲真好！ / 做人也該如此啊。
+bye     我在龍穴盯著。 / ……我的毛可不給摸！絕對不行！

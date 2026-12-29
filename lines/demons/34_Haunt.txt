@@ -1,0 +1,256 @@
+# 幽鬼 (Haunt) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 341 ピシャーチャ (Pisaca) ==
+[ja]
+find    イヒッ、オレ様ニしカ見えネェモンガあルゼェ / テメエニも、見セてヤるヨォ！
+get     イヒー！　ハッピィィィ！ / ……テメエガだゼェ？　オレ様モ、チョットだケ
+encount オイ、オレ様ヲ見タなァ！？ / 後悔シナァ！　アンハッピィィィ！
+after   今のデ、オレ様ガ見つカッチまッたゼェ…… / テメエ、追イ払わネェヨなァ？
+skip    見ねェ方ガいイモンも、アルゼェ / オレ様トカなァ、イヒヒッ！
+rail    ヒィィィ、日当たりガ良すギルゥ！ / 影ェ！　テメエの影ニ入れロォ！
+bye     オレ様ハ、龍穴ノ暗ガりニ帰ルゼェ…… / 口ハ閉じテ寝ロよォ？　オレ様ガ入ルゼェ！
+[en]
+find    eHeHe, tHErE's sOMeTHiN' oNLy i cAN sEE. / i'LL sHOw yOU, tOO!
+get     eEhEE! hAPpYyYy! / ...yOU, i mEAn. mE tOO, a LiTTLe.
+encount hEY, dID yOU LoOk aT mE!? / yOU'LL rEGrEt iT! uNHaPpYyYy!
+after   tHAt gAVe mE aWAy... / yOU wON't cHAsE mE oFF, wiLL yOU?
+skip    sOMe tHINgS aRE bEttER LeFt uNSeEN. / LiKE mE, eHeHeHe!
+rail    eEEeK, tOO mUCh sUNLiGHt! / sHAdE! LeT mE iN yOUR sHAdOW!
+bye     bACk tO tHE dARk oF tHE fOUnT fOR mE... / sLEeP wITh yOUR mOUtH sHUt, oR i'LL gET iN!
+[ko]
+find    이힛, 이 몸에게만 보이는 게 있다 / 너에게도 보여 주지!
+get     이히! 해피이이이! / ……네가 말이다? 이 몸도 아주 조금
+encount 야, 이 몸을 봤겠다!? / 후회해라! 언해피이이이!
+after   방금 걸로 이 몸이 들켜 버렸다…… / 너, 쫓아내지 않을 거지?
+skip    안 보는 게 나은 것도 있다 / 이 몸이라든가, 이히힛!
+rail    히이이익, 볕이 너무 잘 든다! / 그늘! 네 그림자에 넣어 줘!
+bye     이 몸은 용혈의 어둠으로 돌아간다…… / 입은 다물고 자라? 이 몸이 들어간다!
+[zh-Hans]
+find    咿嘻，有只有老子看得见的东西。 / 也让你看看——！
+get     咿嘻——！真快乐——！ / ……说的是你。老子嘛，也有一点。
+encount 喂，你看见老子了吧！？ / 后悔吧！不幸降临——！
+after   刚才那一下，老子被发现了…… / 你不会赶老子走吧？
+skip    有些东西，还是不看为妙。 / 比如老子，咿嘻嘻！
+rail    噫——阳光太强了——！ / 影子！让老子躲进你的影子——！
+bye     老子要回龙穴的暗处了…… / 睡觉要闭上嘴哦？不然老子会钻进去！
+[zh-Hant]
+find    咿嘻，有只有老子看得見的東西。 / 也讓你看看──！
+get     咿嘻──！真快樂──！ / ……說的是你。老子嘛，也有一點。
+encount 喂，你看見老子了吧！？ / 後悔吧！不幸降臨──！
+after   剛才那一下，老子被發現了…… / 你不會趕老子走吧？
+skip    有些東西，還是不看為妙。 / 比如老子，咿嘻嘻！
+rail    噫──陽光太強了──！ / 影子！讓老子躲進你的影子──！
+bye     老子要回龍穴的暗處了…… / 睡覺要閉上嘴喔？不然老子會鑽進去！
+
+== 342 クバンダ (Kumbhanda) ==
+[ja]
+find    瓶ノ底ミてェナ所ニ、何カあルゼェ！ / テメエ、手ェ突ッ込ンでミナァ！
+get     イヒッ、いイ中身ジャねェカ！ / オレ様ノ瓶ニ、しマッとクカァ？　タダだゼェ！
+encount 南方警備隊、出動ダァァ！ / ……上司ガ見てネェかラ、適当デいイカァ？
+after   パリンッ！　……ヒビ入ッたァ！？ / ア、敵ノ骨カァ。焦らセんナヨォ……
+skip    サボりカァ？　仲間だナァ！ / ゾウチョウテン様ニハ、内緒だゼェ！
+rail    割れ物注意ィィ！　横ニすルナァ！ / 天地無用だゼェェェ！
+bye     オレ様ハ、龍穴ノ警備ダァ…… / 上司ニ会ッタラ、休み寄越セッテ言ッとケェ！
+[en]
+find    sOMeTHiN' LiKE tHE bOTtOM oF a jAR hERe! / sTiCK yOUR hANd iN!
+get     eHeHe, niCE cONtEnTS! / wANt mE tO sTORe iT? fREe oF cHArGE!
+encount sOUtHeRN gUARd, mOVe oUT! / ...bOSs iSN't LoOKiN'. cAN wE sLaCK oFF?
+after   cRACk! ...i'M cHiPPeD!? / oH, tHE eNEmY's bONe. dON't sCARe mE...
+skip    sLaCKiN' oFF? mE tOO! / dON't tELL LoRD zOUcHOuTEn!
+rail    fRAgiLE! dON't tiP mE oVEr! / tHIs sIDe uP!
+bye     i'M oN gUARd dUTy aT tHE fOUnT... / tELL tHE bOSs i wANt a dAY oFF!
+[ko]
+find    항아리 바닥 같은 곳에 뭔가 있다! / 너, 손을 집어넣어 봐라!
+get     이힛, 내용물이 좋잖아! / 이 몸의 항아리에 보관할까? 공짜다!
+encount 남방 경비대 출동이다아아! / ……상사가 안 보니까 대충 해도 되나?
+after   쨍그랑! ……금이 갔나!? / 아, 적의 뼈였나. 놀라게 하지 마라……
+skip    땡땡이냐? 동지구나! / 증장천 님께는 비밀이다!
+rail    깨지는 물건 주의! 눕히지 마라! / 뒤집지 마라아아아!
+bye     이 몸은 용혈 경비다…… / 상사를 만나면 휴가 좀 달라고 전해라!
+[zh-Hans]
+find    像罐子底下的地方有东西——！ / 你把手伸进去看看——！
+get     咿嘻，里面的东西不错嘛！ / 要不要存在老子的罐子里？免费哦！
+encount 南方警备队，出动——！ / ……上司没在看，随便打打行吗？
+after   啪啦！……老子裂了！？ / 哦，是敌人的骨头啊，吓死老子……
+skip    偷懒吗？是同伴啊！ / 要对增长天大人保密哦！
+rail    小心易碎——！别横着放——！ / 请勿倒置——！
+bye     老子去龙穴当警卫…… / 见到上司，叫他给老子放假——！
+[zh-Hant]
+find    像罐子底下的地方有東西──！ / 你把手伸進去看看──！
+get     咿嘻，裡面的東西不錯嘛！ / 要不要存在老子的罐子裡？免費喔！
+encount 南方警備隊，出動──！ / ……上司沒在看，隨便打打行嗎？
+after   啪啦！……老子裂了！？ / 喔，是敵人的骨頭啊，嚇死老子……
+skip    偷懶嗎？是同伴啊！ / 要對增長天大人保密喔！
+rail    小心易碎──！別橫著放──！ / 請勿倒置──！
+bye     老子去龍穴當警衛…… / 見到上司，叫他給老子放假──！
+
+== 343 ポルターガイスト (Poltergeist) ==
+[ja]
+find    ガタガタッ！　ここだここだー！ / ひっくりかえしてみよーぜー！
+get     うおー、でてきたー！ / カンカンカン！　おいわいのオトだぞー！
+encount ケンカだケンカだー！ / そこらのイス、ぜんぶなげちゃうぞー！
+after   どっかーん！ / ……あれ、オイラなにもしてないぞ？
+skip    えー、しずかにいくのかー？ / じゃ、オイラがかわりにうるさくしとくなー！
+rail    ひゃっほーーーう！ / もっと！　もっとゆらそーぜーー！
+bye     オイラ、龍穴のモヨウガエしてくる！ / つぎに来たら、ぜんぶさかさまだぞー！
+[en]
+find    Rattle rattle! Right here, right here! / Let's flip it over!
+get     Whoa, it came out! / Clang clang clang! That's a party noise!
+encount Fight! Fight! / I'll throw every chair in sight!
+after   KABOOM! / ...Huh? I didn't do anything!
+skip    Aww, you're going quietly? / Then I'll be noisy enough for both of us!
+rail    WOOHOOOOO! / More! Let's shake it more!
+bye     I'm gonna redecorate the leyline fount! / Next time, it'll ALL be upside down!
+[ko]
+find    덜컹덜컹! 여기야 여기~! / 뒤집어 보자고~!
+get     우와, 나왔다~! / 땡땡땡! 축하 소리야~!
+encount 싸움이다 싸움~! / 근처 의자를 전부 던져 버릴 거야~!
+after   콰앙! / ……어라, 난 아무것도 안 했는데?
+skip    에이, 조용히 가는 거야~? / 그럼 내가 대신 시끄럽게 할게~!
+rail    야호오오오! / 더! 더 흔들자고~~!
+bye     난 용혈 인테리어를 바꾸고 올게! / 다음에 오면 전부 거꾸로일 거야~!
+[zh-Hans]
+find    咣当咣当！这里这里——！ / 把它翻过来看看——！
+get     哇——出来啦——！ / 当当当！这是庆祝的声音——！
+encount 打架啦打架啦——！ / 咱要把附近的椅子全扔出去——！
+after   轰——！ / ……咦，咱什么都没做啊？
+skip    诶——要安静地走吗——？ / 那咱就替你吵闹吧——！
+rail    呀吼————！ / 再来！再晃得厉害点——！
+bye     咱去给龙穴换个布置！ / 下次来，全都会上下颠倒哦——！
+[zh-Hant]
+find    匡噹匡噹！這裡這裡～！ / 把它翻過來看看～！
+get     哇～出來啦～！ / 噹噹噹！這是慶祝的聲音～！
+encount 打架啦打架啦～！ / 我要把附近的椅子全丟出去～！
+after   轟──！ / ……咦，我什麼都沒做啊？
+skip    咦～要安靜地走嗎～？ / 那我就替你吵鬧吧～！
+rail    呀呼～～～！ / 再來！再晃得厲害點～！
+bye     我去給龍穴換個擺設！ / 下次來，全都會上下顛倒喔～！
+
+== 344 オバリヨン (Obariyon) ==
+[ja]
+find    兄ちゃん、ストップ！ / オイラの下に、なんかあるぞ！
+get     おっ、いいモンひろったな！ / 重かったら、オイラがもって……やっぱムリ！
+encount アクマだ！　兄ちゃん、がんばれ！ / オイラは背中で、オウエンしてるぞ！
+after   ふー、ズシッときたな！ / ……あ、それオイラの重さだった？
+skip    見ないのか？ / 荷物がふえると、大変だもんな！　オイラとか！
+rail    わー、おんぶよりはやーい！ / 兄ちゃんも、たまにはラクしろよ！
+bye     オイラ、ここでおりるぞ！ / 龍穴についたら……またおんぶな、兄ちゃん！
+[en]
+find    Hey, bro, stop! / There's something underneath me!
+get     Ooh, you got something good! / If it's heavy, I'll carry... nah, I can't!
+encount A demon! You can do it, bro! / I'll be rooting for you from your back!
+after   Phew, that was heavy! / ...Oh, was that just me?
+skip    You're not looking? / More luggage is a pain, right? Like me!
+rail    Wow, faster than a piggyback! / You should take it easy sometimes, bro!
+bye     This is my stop! / At the leyline fount... piggyback again, bro!
+[ko]
+find    형, 멈춰! / 내 밑에 뭔가 있어!
+get     오, 좋은 거 주웠네! / 무거우면 내가 들어…… 역시 무리!
+encount 악마다! 형, 힘내! / 난 등에서 응원하고 있을게!
+after   후우, 묵직했네! / ……아, 그거 내 무게였어?
+skip    안 보는 거야? / 짐이 늘면 힘드니까! 나라든가!
+rail    와, 어부바보다 빠르다! / 형도 가끔은 편하게 있어!
+bye     나 여기서 내릴게! / 용혈에 도착하면…… 또 업어 줘, 형!
+[zh-Hans]
+find    大哥哥，停一下！ / 咱下面有东西！
+get     哦，捡到好东西啦！ / 要是太重，咱帮你拿……还是不行！
+encount 是恶魔！大哥哥，加油！ / 咱在你背上给你打气！
+after   呼，刚才好沉啊！ / ……啊，那是咱的重量？
+skip    不看吗？ / 行李变多就麻烦了嘛！比如咱！
+rail    哇，比背着跑还快！ / 大哥哥偶尔也轻松一下吧！
+bye     咱在这里下车！ / 到了龙穴……再背咱哦，大哥哥！
+[zh-Hant]
+find    大哥哥，停一下！ / 我下面有東西！
+get     喔，撿到好東西啦！ / 要是太重，我幫你拿……還是不行！
+encount 是惡魔！大哥哥，加油！ / 我在你背上給你打氣！
+after   呼，剛才好沉啊！ / ……啊，那是我的重量？
+skip    不看嗎？ / 行李變多就麻煩了嘛！比如我！
+rail    哇，比背著跑還快！ / 大哥哥偶爾也輕鬆一下吧！
+bye     我在這裡下車！ / 到了龍穴……再背我喔，大哥哥！
+
+== 345 ガキ (Preta) ==
+[ja]
+find    おい、メシの匂い……は、しねぇな / でも、なんかあるぜ。掘ってみろよ
+get     ちぇっ、食えねぇのか…… / いいさ、オマエの腹の足しにはなるんだろ
+encount 敵だ！　腹ごなしに…… / いや、減るほど食ってねぇんだった！
+after   あー、動いたら余計に腹が…… / 待て、オマエは食わねぇよ。約束だ
+skip    取らねぇのか / ……偉ぇな。昔のオレに見せてやりてぇぜ
+rail    雲ってよぉ、綿菓子みてぇだよな…… / ダメだ、手が届かねぇ！
+bye     オレは龍穴で待ってるぜ / オマエは、ちゃんとメシ食えよな……
+[en]
+find    Hey, I smell food... nah, I don't. / Somethin's here, though. Dig it up.
+get     Tch, can't eat it... / Fine. As long as it's some use to you.
+encount Enemies! A little exercise after dinner... / Wait, I never had any dinner!
+after   Ugh, movin' just made me hungrier... / Relax, I won't eat you. I promised.
+skip    You're not takin' it? / ...Good on ya. Wish my old self could see.
+rail    Clouds kinda look like cotton candy, huh... / Damn it, I can't reach!
+bye     I'll be waitin' at the leyline fount. / You make sure you eat proper meals, hear me?
+[ko]
+find    야, 밥 냄새는…… 안 나네 / 하지만 뭔가 있어. 파 봐
+get     쳇, 못 먹는 거냐…… / 됐어, 너한테 보탬이 되면 그걸로 됐지
+encount 적이다! 소화도 시킬 겸…… / 아니, 꺼질 만큼 먹은 게 없었지!
+after   아, 움직였더니 배가 더…… / 기다려, 너는 안 먹어. 약속이야
+skip    안 가져가는 거냐 / ……장하네. 옛날의 나한테 보여 주고 싶다
+rail    구름이 말이야, 솜사탕 같지 않냐…… / 안 돼, 손이 안 닿아!
+bye     나는 용혈에서 기다리고 있을게 / 너는 밥 제대로 챙겨 먹어라……
+[zh-Hans]
+find    喂，有饭菜的香味……没有啊。 / 不过有别的东西，挖挖看吧。
+get     切，不能吃啊…… / 算了，对你有用就行。
+encount 敌人！饭后运动一下…… / 不对，我根本没吃饭！
+after   啊，一动肚子更饿了…… / 等等，我不会吃你的，说好了。
+skip    不拿吗。 / ……了不起，真想让以前的我看看。
+rail    云看起来好像棉花糖啊…… / 不行，手够不着！
+bye     我在龙穴等你。 / 你可要好好吃饭啊……
+[zh-Hant]
+find    喂，有飯菜的香味……沒有啊。 / 不過有別的東西，挖挖看吧。
+get     嘖，不能吃啊…… / 算了，對你有用就行。
+encount 敵人！飯後運動一下…… / 不對，我根本沒吃飯！
+after   啊，一動肚子更餓了…… / 等等，我不會吃你的，說好了。
+skip    不拿嗎。 / ……了不起，真想讓以前的我看看。
+rail    雲看起來好像棉花糖啊…… / 不行，手搆不著！
+bye     我在龍穴等你。 / 你可要好好吃飯啊……
+
+== 346 クドラク (Kudlak) ==
+[ja]
+find    おや、何かありますね…… / 白いものだったら、踏み潰してくださいよ？
+get     結構、結構！　白くない！ / いや、実に良いものを見つけましたな
+encount 出たな、クルースニクゥゥゥ！ / ……失礼、ただの雑魚でした。片付けましょう
+after   今のは私の仕業ではありませんよ？ / 何でも私のせいにされては、困りますな
+skip    おや、放っておくのですか / 悪いことが起きても、私は知りませんよ……
+rail    黒き風を切って進むのは、愉快ですな！ / おのれ、雲が白い！　白いぞォォ！
+bye     私は龍穴の闇で、牙を磨いております / 白い男が来ても、いないと言ってくださいよ
+[en]
+find    Oh? There is something here... / If it is white, do crush it underfoot.
+get     Splendid, splendid! It is not white! / Ahem, a very fine discovery indeed.
+encount There you are, KRESNIIIK! / ...Pardon. Mere small fry. Do dispose of it.
+after   That was not my doing, you know. / I do wish people would stop blaming me.
+skip    Oh, you would leave it be? / If ill befalls you, I had no part in it...
+rail    Cutting through the black wind! What fun! / Curses, the clouds are white! WHIIITE!
+bye     I shall polish my fangs in the fount's gloom. / If a man in white comes, say I am out.
+[ko]
+find    이런, 뭔가 있군요…… / 하얀 것이라면 밟아 버려 주십시오?
+get     좋습니다, 좋아요! 하얗지 않군요! / 이야, 실로 좋은 것을 찾으셨습니다
+encount 나왔구나, 크레스니크으으으! / ……실례, 그냥 잡졸이었군요. 치워 버리죠
+after   방금 건 제 짓이 아닙니다? / 뭐든 제 탓으로 돌리시면 곤란합니다
+skip    이런, 내버려 두시는 겁니까 / 나쁜 일이 생겨도 저는 모릅니다……
+rail    검은 바람을 가르며 나아가니 유쾌하군요! / 이놈, 구름이 하얗다! 하얗다고오오!
+bye     저는 용혈의 어둠에서 이빨을 갈고 있겠습니다 / 하얀 남자가 와도 없다고 해 주십시오
+[zh-Hans]
+find    哎呀，有东西呢…… / 如果是白色的，请您把它踩烂哦？
+get     很好，很好！不是白色的！ / 哎呀，您真是找到了好东西。
+encount 出现了，克雷斯尼克——！ / ……失礼，只是杂鱼罢了，收拾掉吧。
+after   刚才的可不是我干的哦？ / 什么都怪到我头上，我很为难啊。
+skip    哎呀，您要放着不管吗。 / 就算发生坏事，我也不负责哦……
+rail    划破黑风前进，真是愉快！ / 可恶，云是白的！是白的啊——！
+bye     我会在龙穴的黑暗中打磨獠牙。 / 要是有白色的男人来，请说我不在。
+[zh-Hant]
+find    哎呀，有東西呢…… / 如果是白色的，請您把它踩爛喔？
+get     很好，很好！不是白色的！ / 哎呀，您真是找到了好東西。
+encount 出現了，克雷斯尼克──！ / ……失禮，只是雜魚罷了，收拾掉吧。
+after   剛才的可不是我幹的喔？ / 什麼都怪到我頭上，我很為難啊。
+skip    哎呀，您要放著不管嗎。 / 就算發生壞事，我也不負責喔……
+rail    劃破黑風前進，真是愉快！ / 可惡，雲是白的！是白的啊──！
+bye     我會在龍穴的黑暗中打磨獠牙。 / 要是有白色的男人來，請說我不在。

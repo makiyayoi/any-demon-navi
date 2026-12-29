@@ -1,0 +1,46 @@
+# 珍獣 (UMA) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 381 イナバシロウサギ (Hare of Inaba) ==
+[ja]
+find    ここにオタカラがあるぞ！ / ……ウソじゃないって！　オイラもこりたんだ！
+get     ほら、ホントだったろー！ / ショージキって、キモチいいな！
+encount うわっ、ワニザメか！？ / ちがうけど、皮をはがされるのはゴメンだー！
+after   イテテ……塩水はかけないでくれよ！？ / オオクニヌシ様が、蒲の穂がいいって！
+skip    見ないのか？ / ウソだとおもった？　……ジゴウジトクだなー
+rail    ぴょーん、ぴょーん！ / ワニの背中より、ずーっと安全だな！
+bye     オイラ、龍穴でまってるぞ！ / ツメがあまいから、忘れものすんなよー！
+[en]
+find    There's treasure here! / ...I'm not lying! I learned my lesson!
+get     See, I told you the truth! / Being honest feels great!
+encount Whoa, is it a shark!? / No, but I'm NOT getting skinned again!
+after   Owww... Don't put salt water on it! / Okuninushi says to use cattail!
+skip    Not looking? / You think I'm lying? ...I had that coming.
+rail    Boing, boing! / Way safer than hopping on sharks!
+bye     I'll be waiting at the leyline fount! / I slip up at the end, so don't forget anything!
+[ko]
+find    여기에 보물이 있어! / ……거짓말 아니야! 나도 질렸다고!
+get     거봐, 진짜였지! / 정직하다는 건 기분 좋네!
+encount 우왓, 상어야!? / 아니지만 가죽 벗겨지는 건 사양이야!
+after   아야야…… 소금물은 뿌리지 마!? / 오오쿠니누시 님이 부들 이삭이 좋대!
+skip    안 보는 거야? / 거짓말인 줄 알았어? ……자업자득이네
+rail    깡충, 깡충! / 상어 등보다 훨~씬 안전하네!
+bye     난 용혈에서 기다릴게! / 마무리가 약하니까 두고 가는 거 없게 해!
+[zh-Hans]
+find    这里有宝物哦！ / ……没骗你！咱也吃过苦头了！
+get     看，是真的吧——！ / 说实话的感觉真好！
+encount 哇，是鲨鱼吗！？ / 不是，但咱可不想再被剥皮——！
+after   好痛……别给咱泼盐水！？ / 大国主大人说，香蒲花粉最好！
+skip    不看吗？ / 以为咱在骗你？……咱是自作自受吧。
+rail    蹦——蹦——！ / 比鲨鱼的背安全多了！
+bye     咱在龙穴等你！ / 咱总在最后出岔子，你可别落东西哦——！
+[zh-Hant]
+find    這裡有寶物喔！ / ……沒騙你！我也吃過苦頭了！
+get     看，是真的吧～！ / 說實話的感覺真好！
+encount 哇，是鯊魚嗎！？ / 不是，但我可不想再被剝皮～！
+after   好痛……別給我潑鹽水！？ / 大國主大人說，香蒲花粉最好！
+skip    不看嗎？ / 以為我在騙你？……我是自作自受吧。
+rail    蹦～蹦～！ / 比鯊魚的背安全多了！
+bye     我在龍穴等你！ / 我總在最後出差錯，你可別忘了東西喔～！

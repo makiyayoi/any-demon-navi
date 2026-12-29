@@ -1,0 +1,172 @@
+# 精霊 (Element) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 155 フレイミーズ (Flaemis) ==
+[ja]
+find    地の下で、熾火のように光るものが…… / 吹けば、明るくなりそうですよ
+get     温かい…… / 貴方の力の、薪となりますように
+encount 招かれざる者に、火の粉をお見舞いします！ / 熱いうちに、お引き取りを！
+after   少々、燃え上がりすぎましたね…… / 火の用心は、忘れておりませんよ
+skip    今は、灯さずにおきましょう / 火種は、消えずに待っております
+rail    風に煽られて、炎が躍ります！ / 吹き消されぬよう、お傍に寄っても？
+bye     私は龍穴で、小さな灯となっています / 寒い夜には、どうぞ当たりにいらしてください
+[en]
+find    Something glows below, like an ember... / A breath might make it shine.
+get     How warm... / May it be kindling for your strength.
+encount Sparks for the uninvited! / Take your leave while it is hot!
+after   I flared up a bit too much... / But I never forget fire safety.
+skip    Let us leave it unlit for now. / The ember will wait without going out.
+rail    The wind makes my flames dance! / May I stay close, lest I be blown out?
+bye     I shall be a small light at the fount. / On cold nights, do come and warm yourself.
+[ko]
+find    땅 밑에 잉걸불처럼 빛나는 것이…… / 불면 밝아질 것 같습니다
+get     따뜻하군요…… / 당신의 힘에 장작이 되기를
+encount 불청객에게 불똥을 선사하겠습니다! / 뜨거울 때 물러가십시오!
+after   조금 지나치게 타올랐군요…… / 불조심은 잊지 않았답니다
+skip    지금은 켜지 않고 두지요 / 불씨는 꺼지지 않고 기다리고 있습니다
+rail    바람에 불꽃이 춤춥니다! / 꺼지지 않게 곁에 다가가도 될까요?
+bye     저는 용혈에서 작은 등불이 되어 있겠습니다 / 추운 밤에는 부디 쬐러 오십시오
+[zh-Hans]
+find    地下有东西如余烬般发光…… / 吹一口气，似乎就会亮起来。
+get     真温暖…… / 愿它成为您力量的柴薪。
+encount 就让不速之客尝尝火星！ / 趁热请回吧！
+after   稍微烧得太旺了…… / 不过我可没忘记小心火烛。
+skip    现在就先别点亮它吧。 / 火种不会熄灭，会一直等待。
+rail    火焰随风起舞！ / 为免被吹灭，我能靠近您一些吗？
+bye     我会在龙穴化作一盏小灯。 / 寒冷的夜晚，请来取暖吧。
+[zh-Hant]
+find    地下有東西如餘燼般發光…… / 吹一口氣，似乎就會亮起來。
+get     真溫暖…… / 願它成為您力量的柴薪。
+encount 就讓不速之客嚐嚐火星！ / 趁熱請回吧！
+after   稍微燒得太旺了…… / 不過我可沒忘記小心火燭。
+skip    現在就先別點亮它吧。 / 火種不會熄滅，會一直等待。
+rail    火焰隨風起舞！ / 為免被吹滅，我能靠近您一些嗎？
+bye     我會在龍穴化作一盞小燈。 / 寒冷的夜晚，請來取暖吧。
+
+== 156 アクアンズ (Aquans) ==
+[ja]
+find    地に染みてゆく途中、何かに触れました / ここです。ひんやりとしていますよ
+get     洗い流せば、この通り！ / 貴方の姿まで、映りそうですね
+encount おっと、濁った気配が！ / 清き流れにて、押し戻しましょう！
+after   少々、泡立ってしまいました…… / ご安心を。じきに静まります
+skip    水は、低きへ流れるもの…… / 貴方は、行きたい方へお行きなさい
+rail    雲になるより、速いですね！ / しぶきが飛んだら、失礼いたします
+bye     私は龍穴の泉に、溶け込んでいます / 喉が渇いたら……いえ、私は飲まないでください
+[en]
+find    As I seeped down, I touched something. / Right here. It is cool to the touch.
+get     Rinse it off, and behold! / It nearly shows your reflection.
+encount Oh, a murky presence! / My clear stream shall push it back!
+after   I got a little frothy there... / Do not worry, I shall soon settle.
+skip    Water flows ever lower... / You may go wherever you please.
+rail    Faster than becoming a cloud! / Pardon me if I splash you.
+bye     I shall blend into the spring of the fount. / If you are thirsty... no, please don't drink me.
+[ko]
+find    땅에 스며들다가 뭔가에 닿았습니다 / 여기입니다. 서늘하군요
+get     씻어 내면 이렇답니다! / 당신의 모습까지 비칠 것 같군요
+encount 이런, 탁한 기척이! / 맑은 물결로 밀어내겠습니다!
+after   조금 거품이 일었군요…… / 안심하십시오. 곧 잔잔해집니다
+skip    물은 낮은 곳으로 흐르는 법…… / 당신은 가고 싶은 곳으로 가십시오
+rail    구름이 되는 것보다 빠르군요! / 물방울이 튀면 실례하겠습니다
+bye     저는 용혈의 샘에 녹아들어 있겠습니다 / 목이 마르면…… 아니, 저는 마시지 말아 주세요
+[zh-Hans]
+find    渗入地下时，我碰到了什么。 / 就在这里，凉凉的。
+get     冲洗之后，便是如此！ / 几乎能映出您的身影呢。
+encount 哦，有浑浊的气息！ / 让清流将其推回去吧！
+after   稍微起了些泡沫…… / 请放心，很快就会平静。
+skip    水往低处流…… / 而您，请去往想去的方向吧。
+rail    比化作云朵还要快！ / 要是溅到您，还请见谅。
+bye     我会融入龙穴的泉水。 / 若是口渴……不，请不要喝我。
+[zh-Hant]
+find    滲入地下時，我碰到了什麼。 / 就在這裡，涼涼的。
+get     沖洗之後，便是如此！ / 幾乎能映出您的身影呢。
+encount 喔，有渾濁的氣息！ / 讓清流將其推回去吧！
+after   稍微起了些泡沫…… / 請放心，很快就會平靜。
+skip    水往低處流…… / 而您，請去往想去的方向吧。
+rail    比化作雲朵還要快！ / 要是濺到您，還請見諒。
+bye     我會融入龍穴的泉水。 / 若是口渴……不，請不要喝我。
+
+== 157 エアロス (Aeros) ==
+[ja]
+find    この辺り、風の通りが悪いのです / 何かが、塞いでいるようですね
+get     軽やかに見つかりましたね / 私の噂話も、役に立つでしょう？
+encount 淀んだ空気の主が現れました！ / 爽やかに、吹き飛ばしましょう！
+after   これは、とんだ向かい風でしたね…… / 深呼吸をひとつ、いかがです？
+skip    風まかせ、というのも素敵です / さあ、次へ参りましょう
+rail    今日の私は、最高の追い風です！ / ……もちろん、毎日ですけれどね
+bye     私は龍穴へ、そよ風となって帰ります / 頬に風を感じたら、それは私の挨拶です
+[en]
+find    The air doesn't flow well around here. / Something seems to be blocking it.
+get     Found with a light touch. / My little rumors are useful, yes?
+encount The source of the stale air has come! / Let us blow it away, nice and fresh!
+after   That was quite the headwind... / Care for a deep breath?
+skip    Going where the wind blows. How lovely. / Come, on to the next place.
+rail    Today, I am the finest of tailwinds! / ...As I am every day, of course.
+bye     I return to the fount as a gentle breeze. / A breath on your cheek is my greeting.
+[ko]
+find    이 근처는 바람이 잘 통하지 않습니다 / 무언가가 막고 있는 모양이군요
+get     가볍게 찾아냈군요 / 제 소문 이야기도 쓸모 있지요?
+encount 탁한 공기의 주인이 나타났습니다! / 상쾌하게 날려 버리지요!
+after   이거 뜻밖의 맞바람이었군요…… / 심호흡 한번 어떻습니까?
+skip    바람 가는 대로라는 것도 멋집니다 / 자, 다음으로 가시지요
+rail    오늘의 저는 최고의 순풍입니다! / ……물론 매일 그렇습니다만
+bye     저는 산들바람이 되어 용혈로 돌아가겠습니다 / 뺨에 바람이 느껴지면 그것이 제 인사입니다
+[zh-Hans]
+find    这一带通风不太好。 / 似乎被什么东西堵住了。
+get     轻轻松松就找到了呢。 / 风言风语也能派上用场吧？
+encount 浑浊空气的主人现身了！ / 让我清清爽爽地吹走它吧！
+after   真是一阵意外的逆风…… / 来一次深呼吸如何？
+skip    随风而行，也很美妙。 / 来，去下一个地方吧。
+rail    今天的我，是最棒的顺风！ / ……当然，每天都是。
+bye     我会化作微风，回到龙穴。 / 若脸颊感到风吹，那便是我的问候。
+[zh-Hant]
+find    這一帶通風不太好。 / 似乎被什麼東西堵住了。
+get     輕輕鬆鬆就找到了呢。 / 風言風語也能派上用場吧？
+encount 渾濁空氣的主人現身了！ / 讓我清清爽爽地吹走牠吧！
+after   真是一陣意外的逆風…… / 來一次深呼吸如何？
+skip    隨風而行，也很美妙。 / 來，去下一個地方吧。
+rail    今天的我，是最棒的順風！ / ……當然，每天都是。
+bye     我會化作微風，回到龍穴。 / 若臉頰感到風吹，那便是我的問候。
+
+== 158 アーシーズ (Erthys) ==
+[ja]
+find    土のことなら、お任せください / ……ええ、間違いなくここです
+get     どっしりと、良い重みですね / 大切に育てて……いえ、お使いください
+encount 揺らぎませんよ、この私は！ / 貴方は後ろで、落ち着いて指揮を！
+after   地に足を付けていれば、大丈夫…… / さあ、砂を払って差し上げましょう
+skip    そのまま埋めておきましょう / 土の中は、案外居心地が良いのです
+rail    じ、地面から離れるのは苦手でして…… / すみません、少し掴まってもよろしいですか
+bye     私は龍穴の土へ還ります / どっしりと構えて、お待ちしておりますね
+[en]
+find    Leave all matters of soil to me. / ...Yes, it is right here, no doubt.
+get     It has a good, solid weight. / Please grow it... I mean, use it with care.
+encount I shall not budge an inch! / Stay behind me, and command calmly!
+after   All is well, with your feet on the ground. / Come, let me brush off the sand.
+skip    Let us leave it buried as it is. / The soil is a cozier place than you'd think.
+rail    I-I am not fond of leaving the ground... / Forgive me, may I hold on to you a little?
+bye     I shall return to the soil of the fount. / I will be waiting, steady as ever.
+[ko]
+find    흙에 관한 일이라면 맡겨 주십시오 / ……네, 틀림없이 여기입니다
+get     묵직하니 좋은 무게군요 / 소중히 길러…… 아니, 사용해 주십시오
+encount 저는 흔들리지 않습니다! / 당신은 뒤에서 침착하게 지휘를!
+after   땅에 발을 딛고 있으면 괜찮습니다…… / 자, 모래를 털어 드리지요
+skip    그대로 묻어 둡시다 / 흙 속은 의외로 아늑하답니다
+rail    따, 땅에서 떨어지는 건 서툴러서…… / 죄송합니다, 조금 붙잡아도 되겠습니까
+bye     저는 용혈의 흙으로 돌아가겠습니다 / 듬직하게 기다리고 있겠습니다
+[zh-Hans]
+find    泥土的事，请交给我。 / ……是的，肯定就在这里。
+get     沉甸甸的，分量真不错。 / 请好好培育……不，好好使用。
+encount 我绝不会动摇！ / 请您在后面冷静指挥！
+after   只要脚踏实地，就没问题…… / 来，我帮您掸掉沙子。
+skip    就这样埋着吧。 / 土里其实意外地舒适呢。
+rail    我、我不太习惯离开地面…… / 抱歉，能让我稍微扶一下吗？
+bye     我将回归龙穴的泥土。 / 我会稳稳地等着您。
+[zh-Hant]
+find    泥土的事，請交給我。 / ……是的，肯定就在這裡。
+get     沉甸甸的，分量真不錯。 / 請好好培育……不，好好使用。
+encount 我絕不會動搖！ / 請您在後面冷靜指揮！
+after   只要腳踏實地，就沒問題…… / 來，我幫您撣掉沙子。
+skip    就這樣埋著吧。 / 土裡其實意外地舒適呢。
+rail    我、我不太習慣離開地面…… / 抱歉，能讓我稍微扶一下嗎？
+bye     我將回歸龍穴的泥土。 / 我會穩穩地等著您。

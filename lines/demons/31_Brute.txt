@@ -1,0 +1,382 @@
+# 妖鬼 (Brute) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 310 オンギョウキ (Ongyo-Ki) ==
+[ja]
+find    ……気付いたか / 我が隠形も見破れようぞ。そこを探れ
+get     影に埋もれしもの、確かに受け取ったか / 長居は無用
+encount 先手を取れ！ / 影より影へ……音もなく仕留めよ！
+after   伏兵とは、我が術のお株を奪うか…… / まだまだ、気配の消し方が甘いわ
+skip    足跡を残さぬのも、忍びの心得 / 行くぞ
+rail    目立ちすぎる道だ…… / だが、速さは認めよう
+bye     我は影へと戻る…… / 龍穴にて、闇を見つめよ。そこに我はおる
+[en]
+find    ...So you noticed. / You may yet see through me. Search there.
+get     You have it, this thing buried in shadow. / We must not linger.
+encount Strike first! / From shadow to shadow... Slay them silently!
+after   An ambush? They would steal my own art... / They hid their presence poorly.
+skip    To leave no footprints is a shadow's way. / Let us go.
+rail    This road is far too conspicuous... / Yet I grant that it is swift.
+bye     I return to the shadows... / Gaze into the dark at the fount. I am there.
+[ko]
+find    ……알아차렸는가 / 내 은신도 간파하겠군. 그곳을 살펴라
+get     그림자에 묻힌 것, 틀림없이 받았는가 / 오래 머물 필요 없다
+encount 선수를 쳐라! / 그림자에서 그림자로…… 소리 없이 해치워라!
+after   복병이라니, 내 장기를 빼앗을 셈인가…… / 기척을 지우는 법이 아직 서툴다
+skip    발자국을 남기지 않는 것도 은신의 도리 / 가자
+rail    너무 눈에 띄는 길이군…… / 허나 빠르기는 인정하지
+bye     나는 그림자로 돌아간다…… / 용혈에서 어둠을 응시하라. 그곳에 내가 있다
+[zh-Hans]
+find    ……察觉到了吗。 / 汝或许也能识破吾之隐形。去探查那里。
+get     埋于暗影之物，确实收下了吗。 / 不宜久留。
+encount 先发制人！ / 由影至影……无声地解决它！
+after   竟用伏兵，想抢走吾之绝技吗…… / 隐匿气息的功夫还差得远。
+skip    不留足迹，亦是隐者的要诀。 / 走吧。
+rail    这条路太过显眼…… / 不过，速度值得认可。
+bye     吾将回归暗影…… / 在龙穴凝视黑暗吧，吾就在那里。
+[zh-Hant]
+find    ……察覺到了嗎。 / 汝或許也能識破吾之隱形。去探查那裡。
+get     埋於暗影之物，確實收下了嗎。 / 不宜久留。
+encount 先發制人！ / 由影至影……無聲地解決牠！
+after   竟用伏兵，想搶走吾之絕技嗎…… / 隱匿氣息的功夫還差得遠。
+skip    不留足跡，亦是隱者的要訣。 / 走吧。
+rail    這條路太過顯眼…… / 不過，速度值得認可。
+bye     吾將回歸暗影…… / 在龍穴凝視黑暗吧，吾就在那裡。
+
+== 311 シキオウジ (Shiki-Ouji) ==
+[ja]
+find    む、この場所……！ / 私の紙の身体が、ピクリと反応したッ！
+get     見事だ！　太鼓判を押そう！ / ……押してから気付いたが、私の身体にだった
+encount 敵かッ！　鎮まれ、私の中の鬼神…… / いや、今は鎮まるなァァァーッ！
+after   フガッ……！　もう終わったのか / 危うく、君にも襲いかかる所だった……
+skip    見ないのだな / 白紙のまま残すのも、また一興だ
+rail    風が強いッ！　めくれるッ！ / すまないが、端を押さえてくれないか！
+bye     私は龍穴で、折り目を伸ばしている！ / 水気には、くれぐれも近付けないでくれッ！
+[en]
+find    Hm, this place...! / My paper body just twitched!
+get     Splendid! I give it my seal of approval! / ...Ah, I seem to have stamped myself.
+encount Enemies! Be still, demon within me... / No, right now, DON'T BE STILL! RAAAGH!
+after   Grr...! Is it over already? / I very nearly attacked you, too...
+skip    You will not look. / To leave it blank has its charm as well.
+rail    The wind is strong! I'm peeling up! / Pardon me, but could you hold my corner!?
+bye     I'll be at the fount, smoothing my creases! / Please, keep me away from the water!
+[ko]
+find    음, 이 장소……! / 내 종이 몸이 움찔 반응했다!
+get     훌륭하다! 보증 도장을 찍어 주마! / ……찍고 나서 보니 내 몸이었군
+encount 적인가! 진정해라, 내 안의 귀신이여…… / 아니, 지금은 진정하지 마라아아아!
+after   크앗……! 벌써 끝났나 / 하마터면 너까지 덮칠 뻔했다……
+skip    안 보는 거군 / 백지로 남겨 두는 것도 한 가지 재미지
+rail    바람이 세다! 젖혀진다! / 미안하지만 끝을 좀 눌러 주지 않겠나!
+bye     나는 용혈에서 접힌 자국을 펴고 있겠다! / 물기에는 부디 가까이하지 말아 다오!
+[zh-Hans]
+find    唔，这个地方……！ / 我的纸身抽动了一下！
+get     漂亮！我来盖章担保！ / ……盖完才发现，盖在了自己身上。
+encount 是敌人！静下来，我心中的鬼神…… / 不，现在别静下来啊啊啊——！
+after   唔嗷……！已经结束了吗。 / 差点连你也一起袭击了……
+skip    不看吗。 / 保持空白，也别有一番趣味。
+rail    风好大！要被掀起来了！ / 不好意思，能帮我按住边角吗！
+bye     我在龙穴抚平折痕！ / 千万别让我靠近水啊！
+[zh-Hant]
+find    唔，這個地方……！ / 我的紙身抽動了一下！
+get     漂亮！我來蓋章擔保！ / ……蓋完才發現，蓋在了自己身上。
+encount 是敵人！靜下來，我心中的鬼神…… / 不，現在別靜下來啊啊啊──！
+after   嘎啊……！已經結束了嗎。 / 差點連你也一起襲擊了……
+skip    不看嗎。 / 保持空白，也別有一番趣味。
+rail    風好大！要被掀起來了！ / 不好意思，能幫我按住邊角嗎！
+bye     我在龍穴撫平摺痕！ / 千萬別讓我靠近水啊！
+
+== 312 スイキ (Sui-Ki) ==
+[ja]
+find    おい、砂が妙に湿ってやがる / 水のニオイはごまかせねぇ、掘ってみな
+get     へへっ、水も滴るお宝だぜ！ / 濡れてんのは、オレのせいだけどな
+encount 来やがったな！　洪水警報だぜ！ / まとめて押し流してやんな！
+after   ザバーッと片付いたな / ……靴ん中まで濡れた？　悪ぃ悪ぃ
+skip    水に流すってか / いいねぇ、オレ好みの判断だぜ
+rail    高ぇ所から滝になって落ちてみてぇな！ / ……下のヤツが迷惑？　そりゃそうだ
+bye     オレは龍穴で、のんびり浸かってくるぜ / 四鬼が揃ったら、一曲やろうじゃねぇか！
+[en]
+find    Hey, the sand's weirdly damp here. / Can't fool me on the smell of water. Dig!
+get     Heheh, drippin' with treasure! / It's wet 'cause of me, though.
+encount Here they are! Flood warnin'! / Wash 'em all away!
+after   Splash, all cleaned up. / ...Your shoes got soaked? My bad, my bad.
+skip    Just let it wash away, huh? / I like that. Suits me fine.
+rail    I wanna drop from here like a waterfall! / ...Bad for the folks below? Yeah, true.
+bye     I'm gonna go soak at the leyline fount. / Once all four oni are here, we'll do a song!
+[ko]
+find    야, 모래가 묘하게 축축한데 / 물 냄새는 못 속이지, 파 봐
+get     헤헷, 물이 뚝뚝 듣는 보물이다! / 젖은 건 나 때문이지만
+encount 왔구나! 홍수 경보다! / 한꺼번에 떠내려 보내 버려!
+after   촤악 하고 정리됐네 / ……신발 속까지 젖었다고? 미안 미안
+skip    물에 흘려보낸다는 거냐 / 좋네, 내 취향의 판단이다
+rail    높은 데서 폭포가 돼서 떨어져 보고 싶군! / ……밑에 있는 놈이 민폐라고? 하긴 그렇네
+bye     나는 용혈에서 느긋하게 몸 담그고 올게 / 사귀가 다 모이면 한 곡 하자고!
+[zh-Hans]
+find    喂，沙子湿得有点奇怪。 / 瞒不过我的水味，挖挖看。
+get     嘿嘿，湿漉漉的宝物！ / 会湿是因为我啦。
+encount 来了啊！发布洪水警报！ / 把它们一起冲走！
+after   哗啦一下就解决了。 / ……鞋子里都湿了？抱歉抱歉。
+skip    让它付诸流水吗。 / 不错，这决定很合我胃口。
+rail    真想从高处变成瀑布冲下去！ / ……下面的人会困扰？那倒也是。
+bye     我去龙穴悠闲地泡一泡。 / 等四鬼凑齐了，咱们来一曲！
+[zh-Hant]
+find    喂，沙子濕得有點奇怪。 / 瞞不過我的水味，挖挖看。
+get     嘿嘿，濕漉漉的寶物！ / 會濕是因為我啦。
+encount 來了啊！發布洪水警報！ / 把牠們一起沖走！
+after   嘩啦一下就解決了。 / ……鞋子裡都濕了？抱歉抱歉。
+skip    讓它付諸流水嗎。 / 不錯，這決定很合我胃口。
+rail    真想從高處變成瀑布衝下去！ / ……下面的人會困擾？那倒也是。
+bye     我去龍穴悠閒地泡一泡。 / 等四鬼湊齊了，咱們來一曲！
+
+== 313 フウキ (Fuu-Ki) ==
+[ja]
+find    お、風向きが変わったぜ / ここらに、いいモンがあるって噂だ
+get     追い風だな！ / ツイてる時は、どんどん行こうぜ！
+encount 向かい風が来たぜ！ / なぁに、オレが吹き返してやらぁ！
+after   おっと、お前まで飛ばすとこだったぜ / 軽すぎんだよ。ちゃんとメシ食ってるか？
+skip    風の吹くまま、気の向くままってか / いいねぇ、嫌いじゃねぇぜ！
+rail    こりゃ最高の追い風だ！ / 自転車じゃ、こうはいかねぇだろ！
+bye     んじゃ、オレは龍穴までひとっ吹きだ！ / 傘は畳んどけよ、裏返っちまうからな！
+[en]
+find    Hey, the wind just changed. / Rumor has it there's good stuff around here.
+get     A tailwind! / When you're on a roll, keep on goin'!
+encount Here comes a headwind! / No sweat, I'll blow it right back!
+after   Whoops, nearly blew you away, too. / You're too light. You eatin' right?
+skip    Goin' wherever the wind takes ya, huh? / Nice. I can get behind that!
+rail    Now that's one heck of a tailwind! / You'd never get this on a bicycle!
+bye     Well, I'm off to the fount in one big gust! / Close your umbrella, or it'll flip out!
+[ko]
+find    오, 바람 방향이 바뀌었는데 / 이 근처에 좋은 게 있다는 소문이다
+get     순풍이군! / 운이 좋을 땐 쭉쭉 가자고!
+encount 맞바람이 왔다! / 뭐, 내가 되받아 불어 주마!
+after   이런, 너까지 날려 버릴 뻔했네 / 너무 가벼워. 밥은 제대로 먹고 있냐?
+skip    바람 부는 대로, 마음 가는 대로냐 / 좋네, 싫지 않아!
+rail    이거 최고의 순풍인데! / 자전거로는 이렇게 안 되지!
+bye     그럼 난 용혈까지 한 줄기 바람으로 간다! / 우산은 접어 둬, 뒤집어지니까!
+[zh-Hans]
+find    哦，风向变了。 / 风声说这附近有好东西。
+get     是顺风啊！ / 运气好的时候，就该一路向前！
+encount 逆风来了！ / 没什么，我给它吹回去！
+after   哎哟，差点把你也吹跑了。 / 你太轻了，有没有好好吃饭啊？
+skip    随风而行，随心所欲吗。 / 不错，我不讨厌！
+rail    这可是最棒的顺风！ / 骑自行车可没这种待遇！
+bye     那我就一口气吹到龙穴去！ / 把伞收好，不然会翻过来的！
+[zh-Hant]
+find    喔，風向變了。 / 風聲說這附近有好東西。
+get     是順風啊！ / 運氣好的時候，就該一路向前！
+encount 逆風來了！ / 沒什麼，我給它吹回去！
+after   哎喲，差點把你也吹跑了。 / 你太輕了，有沒有好好吃飯啊？
+skip    隨風而行，隨心所欲嗎。 / 不錯，我不討厭！
+rail    這可是最棒的順風！ / 騎腳踏車可沒這種待遇！
+bye     那我就一口氣吹到龍穴去！ / 把傘收好，不然會翻過來的！
+
+== 314 キンキ (Kin-Ki) ==
+[ja]
+find    なんか硬ぇモン踏んだぜ / ……オレより硬ぇわけじゃねぇだろうな？
+get     いい輝きだ…… / こういうの見ると、歌のひとつも詠みたくなるぜ
+encount 下がってな！　オレが盾になる！ / どんな刃も、弾き返してやらぁ！
+after   ほらな、傷ひとつねぇ！ / ……心にはちょっと来たけどよ
+skip    そっとしとくのか / 優しいじゃねぇか。オレ、そういうの弱ぇんだ
+rail    おい、オレが乗って重くねぇか？ / ……気にしてんだよ、これでもよ
+bye     オレは龍穴で、和歌の勉強してくるぜ / 次に負ける時は、言い返してやるからよ！
+[en]
+find    I stepped on something hard. / ...It ain't harder than me, is it?
+get     What a fine shine... / Makes a guy wanna compose a poem.
+encount Stand back! I'll be your shield! / I'll bounce back any blade they've got!
+after   See, not a scratch on me! / ...My heart took a bit of a hit, though.
+skip    Leavin' it be, huh? / You're a kind one. I'm weak to that stuff.
+rail    Hey, I'm not too heavy for this, am I? / ...I do worry about it, y'know.
+bye     I'm off to the fount to study poetry. / Next time a poem beats me, I'll have a reply!
+[ko]
+find    뭔가 딱딱한 걸 밟았는데 / ……나보다 딱딱한 건 아니겠지?
+get     좋은 광채다…… / 이런 걸 보면 시라도 한 수 읊고 싶어지지
+encount 물러서 있어! 내가 방패가 된다! / 어떤 칼날도 튕겨 내 주마!
+after   거봐, 흠집 하나 없잖아! / ……마음은 좀 다쳤지만
+skip    그냥 두는 거냐 / 다정하네. 나 그런 거에 약하다고
+rail    야, 내가 타서 무겁지 않냐? / ……이래 봬도 신경 쓰고 있다고
+bye     나는 용혈에서 와카 공부하고 올게 / 다음에 질 땐 한 수 되받아쳐 줄 거다!
+[zh-Hans]
+find    踩到什么硬东西了。 / ……该不会比我还硬吧？
+get     光泽不错啊…… / 看到这种东西，就想吟一首诗。
+encount 退后！我来当盾牌！ / 什么刀刃都给它弹回去！
+after   你看，毫发无伤！ / ……虽然心里有点受伤。
+skip    就让它静静待着吗。 / 你真温柔，我最受不了这个了。
+rail    喂，我坐上来会不会太重？ / ……我也是会在意的好吗。
+bye     我去龙穴学习和歌。 / 下次再输给诗歌，我就回敬它一首！
+[zh-Hant]
+find    踩到什麼硬東西了。 / ……該不會比我還硬吧？
+get     光澤不錯啊…… / 看到這種東西，就想吟一首詩。
+encount 退後！我來當盾牌！ / 什麼刀刃都給它彈回去！
+after   你看，毫髮無傷！ / ……雖然心裡有點受傷。
+skip    就讓它靜靜待著嗎。 / 你真溫柔，我最受不了這個了。
+rail    喂，我坐上來會不會太重？ / ……我也是會在意的好嗎。
+bye     我去龍穴學習和歌。 / 下次再輸給詩歌，我就回敬它一首！
+
+== 315 アズミ (Azumi) ==
+[ja]
+find    潮の匂い……じゃないねェ / でも、何か流れ着いてるよ。見てごらん
+get     上等な寄り物じゃないか！ / 海の民なら、浜じゅうで祝うところさ
+encount 荒波が来たよ、踏ん張りな！ / 海の神の末裔を、舐めんじゃないよ！
+after   ふう、ちょいと時化たねェ / こんなの、沖に出りゃ日常茶飯事さ
+skip    見送るのかい / いい船乗りは、欲張って網を破らないもんさ
+rail    こりゃいい航路だ！ / このまま海の向こうまで、行けりゃいいのにねェ
+bye     アタシは龍穴に浸かってくるよ / これ以上陸にいたら、干物になっちまう！
+[en]
+find    The smell of the tide... no, not quite. / But somethin's washed up. Go have a look.
+get     What a fine bit of driftage! / Sea folk'd be celebratin' all down the beach.
+encount Rough waves comin', brace yourself! / Don't mess with a sea god's kin!
+after   Phew, that was a bit of a squall. / An everyday thing out at sea, though.
+skip    Lettin' it go? / A good sailor don't tear the net from greed.
+rail    Now this is a fine sea route! / Wish it'd take us clear across the ocean.
+bye     I'm off to soak at the leyline fount. / Any longer on land and I'll be dried fish!
+[ko]
+find    바다 냄새는…… 아니네 / 하지만 뭔가 떠밀려 왔어. 봐 봐
+get     훌륭한 표류물이잖아! / 바다 백성이라면 온 해변이 축하할 일이지
+encount 거친 파도가 왔어, 버텨! / 바다 신의 후예를 얕보지 말라고!
+after   후우, 바다가 좀 거칠었네 / 이런 건 먼바다에 나가면 일상이야
+skip    그냥 보내는 거야? / 좋은 뱃사람은 욕심내서 그물을 찢지 않는 법이지
+rail    이거 좋은 항로네! / 이대로 바다 건너까지 가면 좋을 텐데
+bye     나는 용혈에 몸 담그고 올게 / 더 이상 뭍에 있다간 건어물이 돼 버린다고!
+[zh-Hans]
+find    是潮水的味道……好像不是。 / 不过有东西漂过来了，你去看看。
+get     真是上好的漂流物！ / 换作海民，整片海滩都要庆祝呢。
+encount 大浪来了，站稳了！ / 可别小看海神的后裔！
+after   呼，稍微起了点风浪呢。 / 到了外海，这种事是家常便饭。
+skip    要放过它吗。 / 好水手不会因为贪心弄破渔网。
+rail    真是条好航线！ / 要是能这样一直开到大海对岸就好了。
+bye     我去龙穴泡一泡。 / 再待在陆地上，就要变成鱼干了！
+[zh-Hant]
+find    是潮水的味道……好像不是。 / 不過有東西漂過來了，你去看看。
+get     真是上好的漂流物！ / 換作海民，整片海灘都要慶祝呢。
+encount 大浪來了，站穩了！ / 可別小看海神的後裔！
+after   呼，稍微起了點風浪呢。 / 到了外海，這種事是家常便飯。
+skip    要放過它嗎。 / 好水手不會因為貪心弄破漁網。
+rail    真是條好航線！ / 要是能這樣一直開到大海對岸就好了。
+bye     我去龍穴泡一泡。 / 再待在陸地上，就要變成魚乾了！
+
+== 317 ダイモーン (Daemon) ==
+[ja]
+find    大悪魔ノ命令ダァ！　ココ、掘レェ！ / ……オ願イしテもイいゼェ？
+get     ヨくヤッた、下僕ヨォ！ / ほウビニ……ソレ、ヤるゼェ！　元々テメエのカァ
+encount 悪魔ノ元祖ニ、挨拶モなシかァァ！ / 頭ガ高イゾォ、後輩どモォ！
+after   善い方ノオレ様ナら、気付イてタゼェ！ / 悪い方ダッたカラなァ……イヒッ
+skip    善イ声ガ「行ケ」ッて言ッテるゼェ / 悪イ声モ「行ケ」だとヨォ。行クカァ！
+rail    イヒー！　元祖デーモン、空ヲ行クゥ！ / 人間ドモ、崇めロォォォ！
+bye     オレ様ハ、龍穴デ本当ノ名前ヲ考えルゼェ / いイノが浮かンダら、教えロヨォ！
+[en]
+find    gREaT dEMoN's oRDeRs! diG hERe! / ...i COuLD sAY pLEaSE, tOO.
+get     wELL dONe, sERvaNT! / aS a rEWaRD... kEEp iT! oH, iT's yOURS.
+encount nO gREeTiNG fOR tHE oRiGiNaL dEMoN!? / sHOw sOMe rESpECt, rOOkiES!
+after   gOOd mE wOULd'vE nOTiCEd! / tHAt wAS bAD mE, sEE... eHeHe.
+skip    mY gOOd vOiCE sAYs "gO." / mY bAD vOiCE sAYs "gO," tOO. LeT's gO!
+rail    eEhEE! tHE oRiGiNaL dEMoN tAKeS fLiGHt! / wORsHiP mE, hUMaNs!
+bye     i'LL tHINk uP mY rEAL nAMe aT tHE fOUnT. / tELL mE iF yOU gET a gOOd oNE!
+[ko]
+find    대악마의 명령이다! 여기 파라! / ……부탁해도 되고?
+get     잘했다, 하인아! / 상으로…… 그거 주마! 원래 네 거였나
+encount 악마의 원조에게 인사도 없냐아아! / 고개를 숙여라, 후배들아!
+after   착한 쪽의 이 몸이었으면 눈치챘을 거다! / 나쁜 쪽이었거든…… 이힛
+skip    착한 목소리가 「가라」고 한다 / 나쁜 목소리도 「가라」란다. 가자!
+rail    이히! 원조 데몬, 하늘을 간다! / 인간들아, 숭배해라아아!
+bye     이 몸은 용혈에서 진짜 이름을 생각하겠다 / 좋은 게 떠오르면 알려 줘라!
+[zh-Hans]
+find    大恶魔的命令！挖开这里——！ / ……拜托你也行啦？
+get     干得好，仆人！ / 赏给你了……哦，本来就是你的啊。
+encount 见到恶魔的始祖，连招呼都不打——！？ / 太嚣张了，后辈们！
+after   如果是善良的老子，早就发现了！ / 刚才是邪恶的那个……咿嘻。
+skip    善良的声音说「走吧」。 / 邪恶的声音也说「走吧」。那就走——！
+rail    咿嘻——！始祖恶魔，飞上天——！ / 人类们，快来崇拜老子——！
+bye     老子在龙穴想自己真正的名字。 / 想到好的，就告诉老子——！
+[zh-Hant]
+find    大惡魔的命令！挖開這裡──！ / ……拜託你也行啦？
+get     幹得好，僕人！ / 賞給你了……喔，本來就是你的啊。
+encount 見到惡魔的始祖，連招呼都不打──！？ / 太囂張了，後輩們！
+after   如果是善良的老子，早就發現了！ / 剛才是邪惡的那個……咿嘻。
+skip    善良的聲音說「走吧」。 / 邪惡的聲音也說「走吧」。那就走──！
+rail    咿嘻──！始祖惡魔，飛上天──！ / 人類們，快來崇拜老子──！
+bye     老子在龍穴想自己真正的名字。 / 想到好的，就告訴老子──！
+
+== 318 オニ (Oni) ==
+[ja]
+find    おっ、なんか埋まってやがるな！ / オレの金棒で……いや、オマエの手で頼むわ
+get     グヘヘ、大漁だ！ / 昔なら、独り占めしてたとこだぜ？
+encount おう、ケンカか！　待ってました！ / オニの名に恥じねぇよう、暴れろや！
+after   ちっとばかし、暴れ足りねぇな…… / おい、豆だけは投げんなよ？
+skip    おう、行くのか / 欲がねぇな。オニの風上にも置けねぇぜ
+rail    うおお、速ぇ！ / これがありゃ、桃太郎からも逃げきれたのによぉ！
+bye     じゃ、オレは龍穴で一杯…… / いや、水だよ水！　呼ばれたら、すっ飛んでくぜ！
+[en]
+find    Hey, somethin' buried here! / I'd use my club, but... nah, you do it.
+get     Gahaha, what a haul! / Used to be I'd have kept it all, y'know?
+encount Oh, a brawl! Been waitin' for this! / Go wild! Make us oni proud!
+after   I didn't get to smash enough... / Hey, just don't go throwin' beans at me.
+skip    Movin' on, huh? / No greed at all. You'd make a lousy oni.
+rail    Whoaaa, that's fast! / Could've outrun Momotaro with this thing!
+bye     Well, I'm off for a drink at the fount... / Water! I mean water! Call, and I'll fly over!
+[ko]
+find    오, 뭔가 묻혀 있잖아! / 내 쇠몽둥이로…… 아니, 네 손으로 부탁한다
+get     크헤헤, 풍년이로구나! / 옛날 같으면 독차지했을 거라고?
+encount 오, 싸움이냐! 기다렸다고! / 오니의 이름에 부끄럽지 않게 날뛰어라!
+after   좀 덜 날뛴 기분인데…… / 야, 콩만은 던지지 마라?
+skip    오, 가는 거냐 / 욕심이 없네. 오니 축에도 못 끼겠어
+rail    우오오, 빠르다! / 이게 있었으면 모모타로한테서도 도망쳤을 텐데!
+bye     그럼 난 용혈에서 한잔…… / 아니, 물이야 물! 부르면 날아가마!
+[zh-Hans]
+find    哦，好像埋着什么！ / 用我的铁棒……算了，还是你动手吧。
+get     嘿嘿嘿，大丰收！ / 换作以前，我早就独吞了哦？
+encount 哦，要打架吗！等好久了！ / 别给鬼的名号丢脸，大闹一场吧！
+after   有点没闹够啊…… / 喂，千万别拿豆子扔我哦？
+skip    哦，要走吗。 / 真没欲望，这样可当不了鬼。
+rail    哦哦，好快！ / 要是有这个，就能从桃太郎手里逃掉了！
+bye     那我去龙穴喝一杯…… / 不，是水啦，水！你一叫，我就飞奔过去！
+[zh-Hant]
+find    喔，好像埋著什麼！ / 用我的鐵棒……算了，還是你動手吧。
+get     嘿嘿嘿，大豐收！ / 換作以前，我早就獨吞了喔？
+encount 喔，要打架嗎！等好久了！ / 別給鬼的名號丟臉，大鬧一場吧！
+after   有點沒鬧夠啊…… / 喂，千萬別拿豆子丟我喔？
+skip    喔，要走嗎。 / 真沒慾望，這樣可當不了鬼。
+rail    喔喔，好快！ / 要是有這個，就能從桃太郎手裡逃掉了！
+bye     那我去龍穴喝一杯…… / 不，是水啦，水！你一叫，我就飛奔過去！
+
+== 319 カラステング (Karasu Tengu) ==
+[ja]
+find    おっ、光りモン発見！ / カラスの目は、こういうの逃さねぇんだ
+get     へへっ、キラキラじゃねぇか！ / ……巣に持って帰りてぇなぁ。ダメ？
+encount 敵だ！　よし、キメるぜ…… / っと、裾踏んだ！　先行っててくれ！
+after   ふぅ、昇格したてで緊張しちまった…… / 今の、かっこ悪かった？　忘れてくれ
+skip    見ねぇの？　じゃ、休憩しようぜ！ / な？　ちょっとだけ！　な？
+rail    おお、飛ばなくていいとか最高！ / テングの先輩たちには、内緒だぜ？
+bye     オレは龍穴でゴロゴロ……いや、修行だ！ / コッパテングに会ったら、よろしくな！
+[en]
+find    Ooh, spotted somethin' shiny! / A crow's eyes don't miss that stuff.
+get     Heheh, look at it sparkle! / ...I wanna take it back to my nest. No?
+encount Enemies! Right, time to look cool... / Whoa, tripped on my hem! Go on ahead!
+after   Phew, still jittery from my promotion... / That looked lame, huh? Forget you saw it.
+skip    Not lookin'? Then let's take a break! / C'mon! Just a little one! C'mon!
+rail    Man, not havin' to fly is the best! / Don't tell the senior tengu, okay?
+bye     I'm off to loaf... I mean, TRAIN at the fount! / If you see a Koppa Tengu, say hi for me!
+[ko]
+find    오, 반짝이는 거 발견! / 까마귀의 눈은 이런 거 안 놓치거든
+get     헤헷, 반짝반짝하잖아! / ……둥지로 가져가고 싶다. 안 돼?
+encount 적이다! 좋아, 폼 좀 잡아 볼까…… / 앗, 옷자락 밟았다! 먼저 가 있어!
+after   후우, 갓 승격해서 긴장해 버렸네…… / 방금 멋없었어? 잊어 줘
+skip    안 봐? 그럼 쉬었다 가자! / 응? 조금만! 응?
+rail    오오, 안 날아도 된다니 최고! / 텐구 선배들한테는 비밀이다?
+bye     나는 용혈에서 뒹굴…… 아니, 수행이야! / 콧파텐구 만나면 안부 전해 줘!
+[zh-Hans]
+find    哦，发现闪亮的东西！ / 乌鸦的眼睛可不会放过这个。
+get     嘿嘿，亮晶晶的嘛！ / ……好想带回巢里啊，不行？
+encount 敌人！好，看我帅气地…… / 哎哟，踩到衣摆了！你先上！
+after   呼，刚升格，有点紧张…… / 刚才是不是很逊？忘了吧。
+skip    不看啊？那休息一下吧！ / 好不好？就一会儿！好不好？
+rail    哦哦，不用自己飞，太棒了！ / 要对天狗前辈们保密哦？
+bye     我去龙穴躺着……不，是修行！ / 见到木叶天狗，替我问声好！
+[zh-Hant]
+find    喔，發現閃亮的東西！ / 烏鴉的眼睛可不會放過這個。
+get     嘿嘿，亮晶晶的嘛！ / ……好想帶回巢裡啊，不行？
+encount 敵人！好，看我帥氣地…… / 哎喲，踩到衣襬了！你先上！
+after   呼，剛升格，有點緊張…… / 剛才是不是很遜？忘了吧。
+skip    不看啊？那休息一下吧！ / 好不好？就一會兒！好不好？
+rail    喔喔，不用自己飛，太棒了！ / 要對天狗前輩們保密喔？
+bye     我去龍穴躺著……不，是修行！ / 見到木葉天狗，替我問聲好！

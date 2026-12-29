@@ -1,0 +1,256 @@
+# 聖獣 (Holy) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 126 ビャッコ (Baihu) ==
+[ja]
+find    ガルル……エモノノ気配 / シズカニ……虎ハ、飛ビ出ス前ニ隠レル
+get     狩リ、成功！ / コレガ、百獣ノ王ノ実力！
+encount エモノガ自分カラ来タ！ / オレサマ、手加減シラナイ！
+after   虎モ、タマニハ狩リシクジル…… / らいおんニハ、言ウナ！
+skip    追ワナイノカ / 無駄ナ狩リシナイ、王者ノヨユウ！
+rail    虎ハ千里走ッテ、千里戻ル！ / コレナラ、モット楽チン！
+bye     オレサマ、龍穴デツメヲ研グ / 虎ノ友、マタ狩リニ行クゾ！
+[en]
+find    GRRR... I SENSE PREY. / QUIET... A TIGER HIDES BEFORE IT POUNCES.
+get     THE HUNT IS A SUCCESS! / THIS IS THE POWER OF THE KING OF BEASTS!
+encount THE PREY CAME TO US! / I DO NOT KNOW HOW TO HOLD BACK!
+after   EVEN TIGERS FAIL A HUNT SOMETIMES... / DO NOT TELL THE LIONS!
+skip    YOU WILL NOT CHASE IT. / A KING HUNTS ONLY WHEN HE MUST!
+rail    A TIGER RUNS A THOUSAND LEAGUES AND BACK! / THIS IS EVEN EASIER!
+bye     I WILL SHARPEN MY CLAWS AT THE FOUNT. / FELLOW TIGER, WE WILL HUNT AGAIN!
+[ko]
+find    그르르…… 사냥감의 기척 / 조용히…… 호랑이는 덮치기 전에 숨는다
+get     사냥 성공! / 이게 백수의 왕의 실력이다!
+encount 사냥감이 제 발로 왔다! / 이 몸, 봐주는 거 모른다!
+after   호랑이도 가끔은 사냥에 실패한다…… / 사자에겐 말하지 마라!
+skip    안 쫓는 거냐 / 쓸데없는 사냥은 안 한다, 왕자의 여유!
+rail    호랑이는 천 리를 달려 천 리를 돌아온다! / 이거라면 더 편하다!
+bye     이 몸, 용혈에서 발톱 간다 / 호랑이 친구, 또 사냥하러 가자!
+[zh-Hans]
+find    嗷呜……猎物的，气息。 / 安静……老虎，扑出之前，会先藏起来。
+get     狩猎，成功！ / 这就是，百兽之王，的实力！
+encount 猎物，自己，送上门了！ / 老子，不懂，手下留情！
+after   老虎，偶尔，也会失手…… / 别告诉，狮子！
+skip    不追吗。 / 不做，无谓的狩猎，王者的，从容！
+rail    老虎，奔走千里，再回千里！ / 这个，更轻松！
+bye     老子，在龙穴，磨爪子。 / 老虎的，朋友，下次再去，狩猎！
+[zh-Hant]
+find    嗷嗚……獵物的氣息。 / 安靜……老虎撲出之前會先藏起來。
+get     狩獵成功！ / 這就是百獸之王的實力！
+encount 獵物自己送上門了！ / 老子不懂手下留情！
+after   老虎偶爾也會失手…… / 別告訴獅子！
+skip    不追嗎。 / 不做無謂的狩獵，王者的從容！
+rail    老虎奔走千里，再回千里！ / 這個更輕鬆！
+bye     老子在龍穴磨爪子。 / 老虎的朋友，下次再去狩獵！
+
+== 127 キマイラ (Chimera) ==
+[ja]
+find    らいおんノアタマ、ニオイ感ジタ！ / ヤギノアタマハ、草食ベテル……
+get     オレサマノ手柄！ / 兄弟ニモ、ジマンデキル！
+encount 獲物！　炎、吐ク！ / ヘビノシッポモ、噛ミツク準備デキタ！
+after   ムウ、ヤギガ寝テタ…… / ダカラ不意打チサレタ！　オレサマ悪クナイ！
+skip    アタマ三ツデ、ソウダンシタ！ / ヤギガ「見ナクテイイ」ト言ッテル！
+rail    空ハ、キライ…… / 天馬ニ乗ッタヤツ、思イ出ス！
+bye     オレサマ、龍穴デ火ノ番スル！ / けるべろすニ会ッタラ、ヨロシク言エ！
+[en]
+find    THE LION HEAD CAUGHT A SCENT! / THE GOAT HEAD IS EATING GRASS...
+get     MY ACHIEVEMENT! / I CAN BRAG TO MY BROTHERS!
+encount PREY! I BREATHE FIRE! / MY SNAKE TAIL IS READY TO BITE, TOO!
+after   HRM, THE GOAT WAS ASLEEP... / THAT IS HOW THEY AMBUSHED US! NOT MY FAULT!
+skip    MY THREE HEADS TALKED IT OVER! / THE GOAT SAYS "NO NEED TO LOOK"!
+rail    I HATE THE SKY... / IT REMINDS ME OF THE MAN ON A WINGED HORSE!
+bye     I WILL TEND THE FIRE AT THE FOUNT! / IF YOU MEET CERBERUS, SAY HELLO FOR ME!
+[ko]
+find    사자 머리, 냄새 맡았다! / 염소 머리는 풀 먹고 있다……
+get     이 몸의 공이다! / 형제한테도 자랑할 수 있다!
+encount 사냥감! 불꽃 뿜는다! / 뱀 꼬리도 물 준비 됐다!
+after   흠, 염소가 자고 있었다…… / 그래서 기습당했다! 이 몸은 잘못 없다!
+skip    머리 셋이서 상담했다! / 염소가 「안 봐도 된다」고 한다!
+rail    하늘 싫다…… / 천마 탄 놈이 생각난다!
+bye     이 몸, 용혈에서 불 지킨다! / 케르베로스 만나면 안부 전해라!
+[zh-Hans]
+find    狮子头，闻到，气味了！ / 山羊头，在吃草……
+get     老子的，功劳！ / 可以向，兄弟，炫耀！
+encount 猎物！喷火！ / 蛇尾巴，也准备好，咬人了！
+after   唔，山羊，睡着了…… / 所以，才被偷袭！不是，老子的错！
+skip    三个头，商量过了！ / 山羊说，「不用看」！
+rail    讨厌，天空…… / 想起，骑天马的，家伙！
+bye     老子，在龙穴，看火！ / 遇到，刻耳柏洛斯，代老子，问好！
+[zh-Hant]
+find    獅子頭聞到氣味了！ / 山羊頭在吃草……
+get     老子的功勞！ / 可以向兄弟炫耀！
+encount 獵物！噴火！ / 蛇尾巴也準備好咬人了！
+after   唔，山羊睡著了…… / 所以才被偷襲！不是老子的錯！
+skip    三個頭商量過了！ / 山羊說「不用看」！
+rail    討厭天空…… / 想起騎天馬的傢伙！
+bye     老子在龍穴看火！ / 遇到克魯貝洛斯，代老子問好！
+
+== 129 シーサー (Shiisaa) ==
+[ja]
+find    ココ、福ノニオイスル！ / オレサマノ鼻、屋根ノ上カラデモワカル！
+get     はっぴー！　はっぴー！ / オレサマ、口アケテ福ヨビコム！
+encount マジムン出タ！ / オレサマ、ニラム！　オマエ、ナグル！
+after   厄、オイハラッタ！ / 台風ヨリ、弱カッタナ！
+skip    見ナイノカ？ / ナンクルナイサー！　先、イコウ！
+rail    屋根ヨリ高イ！ / 海ドコダ？　オキナワ、見エルカ？
+bye     オレサマ、龍穴ノ門バンスル！ / ダカラ龍穴モ、はっぴー！　オマエモ、はっぴー！
+[en]
+find    I SMELL GOOD LUCK HERE! / MY NOSE WORKS EVEN FROM A ROOFTOP!
+get     HAPPY! HAPPY! / MY MOUTH IS OPEN TO CALL GOOD LUCK IN!
+encount AN EVIL SPIRIT! / I WILL GLARE! YOU WILL PUNCH!
+after   BAD LUCK, DRIVEN OUT! / IT WAS WEAKER THAN A TYPHOON!
+skip    YOU WILL NOT LOOK? / IT WILL ALL WORK OUT! LET US GO ON!
+rail    HIGHER THAN A ROOF! / WHERE IS THE SEA? CAN YOU SEE OKINAWA?
+bye     I WILL GUARD THE GATE AT THE FOUNT! / SO THE FOUNT IS HAPPY! YOU, HAPPY TOO!
+[ko]
+find    여기, 복의 냄새 난다! / 이 몸의 코, 지붕 위에서도 안다!
+get     해피! 해피! / 이 몸, 입 벌려서 복 불러들인다!
+encount 잡귀 나왔다! / 이 몸, 노려본다! 너, 때린다!
+after   액운 쫓아냈다! / 태풍보다 약했다!
+skip    안 보는 거냐? / 다 잘될 거다! 앞으로 가자!
+rail    지붕보다 높다! / 바다는 어디냐? 오키나와 보이냐?
+bye     이 몸, 용혈의 문 지킨다! / 그래서 용혈도 해피! 너도 해피!
+[zh-Hans]
+find    这里，有福气的，气味！ / 老子的鼻子，在屋顶上，也闻得到！
+get     happy！happy！ / 老子，张开嘴，招来福气！
+encount 妖怪，出现了！ / 老子，瞪它！你，揍它！
+after   厄运，赶走了！ / 比台风，弱多了！
+skip    不看吗？ / 船到桥头，自然直！往前走！
+rail    比屋顶，还高！ / 海在哪？看得见，冲绳吗？
+bye     老子，去看守，龙穴的大门！ / 所以龙穴，也happy！你也，happy！
+[zh-Hant]
+find    這裡有福氣的氣味！ / 老子的鼻子在屋頂上也聞得到！
+get     開心！開心！ / 老子張開嘴招來福氣！
+encount 妖怪出現了！ / 老子瞪牠！你揍牠！
+after   厄運趕走了！ / 比颱風弱多了！
+skip    不看嗎？ / 船到橋頭自然直！往前走！
+rail    比屋頂還高！ / 海在哪？看得見沖繩嗎？
+bye     老子去看守龍穴的大門！ / 所以龍穴也開心！你也開心！
+
+== 130 センリ (Senri) ==
+[ja]
+find    ひげがピンと立ったよ / 年季の入った猫の勘さ、間違いないねェ
+get     ほォら、ごらん！ / 長生きはするもんだねェ、ヒッヒッヒッ
+encount おや、ネズミどもが来たよ！ / アタシの爪の錆にしてやろうかねェ！
+after   野生の血が騒いじまったよォ、ウヒィー！ / ……コホン、毛づくろいしてくるよ
+skip    興味なしかい / 猫に似てきたねェ、アンタも
+rail    高い所は、猫の特等席だねェ / 落ちたって平気さ。アンタはどうか知らないよ？
+bye     アタシは龍穴で日向ぼっこさ / 若いネコマタが来たら、説教しといとくれ！
+[en]
+find    My whiskers just stood on end. / An old cat's hunch. Never wrong, dearie.
+get     There, see that? / It pays to live long, heeheehee.
+encount Oho, the mice have come out! / Let's give 'em a taste of my claws!
+after   Got my wild blood up! Yeeow! / ...Ahem. I'll go groom myself.
+skip    Not interested? / You're gettin' to be like a cat yourself.
+rail    High places are the best seats for a cat. / I'd land just fine. You? Who can say.
+bye     I'll go sunbathe at the leyline fount. / If a young Nekomata comes, lecture her for me!
+[ko]
+find    수염이 쭈뼛 섰어 / 연륜 있는 고양이의 감이야, 틀림없지
+get     자, 보렴! / 오래 살고 볼 일이네, 히히힛
+encount 어머, 쥐들이 왔네! / 내 발톱 맛을 보여 줄까!
+after   야생의 피가 끓어 버렸네, 우히이! / ……어흠, 털 좀 다듬고 올게
+skip    관심 없어? / 너도 고양이를 닮아 가네
+rail    높은 곳은 고양이의 특등석이지 / 떨어져도 멀쩡해. 넌 어떨지 모르지만?
+bye     나는 용혈에서 햇볕이나 쬘게 / 젊은 네코마타가 오면 설교 좀 해 줘!
+[zh-Hans]
+find    胡须竖起来了。 / 这是老猫的直觉，错不了。
+get     来，你看看！ / 活得久还是有好处的，嘻嘻嘻。
+encount 哎呀，老鼠们来了！ / 让它们尝尝我爪子的厉害！
+after   野性之血沸腾了，呜嘻——！ / ……咳咳，我去梳理一下毛。
+skip    没兴趣吗。 / 你也越来越像猫了。
+rail    高处可是猫的特等席。 / 掉下去我也没事，你就不好说了？
+bye     我去龙穴晒太阳。 / 有年轻的猫又来，替我教训几句！
+[zh-Hant]
+find    鬍鬚豎起來了。 / 這是老貓的直覺，錯不了。
+get     來，你看看！ / 活得久還是有好處的，嘻嘻嘻。
+encount 哎呀，老鼠們來了！ / 讓牠們嚐嚐我爪子的厲害！
+after   野性之血沸騰了，嗚嘻──！ / ……咳咳，我去梳理一下毛。
+skip    沒興趣嗎。 / 你也越來越像貓了。
+rail    高處可是貓的特等席。 / 掉下去我也沒事，你就不好說了？
+bye     我去龍穴曬太陽。 / 有年輕的貓妖來，替我教訓幾句！
+
+== 131 ユニコーン (Unicorn) ==
+[ja]
+find    清らかな気配がします…… / あの、角で掘るのは痛むので、お願いしますね
+get     まあ、素敵！ / 磨いて差し上げましょうか？　角の先で
+encount けがらわしい！　近寄らないで！ / この角、伊達ではありませんよぉ～！
+after   ああ、角に泥が…… / いえ、怒っていません。怒っていませんよぉ～？
+skip    慎み深いのですね / 好ましいことだと思います
+rail    風がたてがみを撫でますね…… / ふふ、風になら触れられても構いません
+bye     私は龍穴の泉で、水を清めています / 具合が悪くなったら、いらしてくださいね
+[en]
+find    I sense something pure here... / Um, digging hurts my horn, so if you please.
+get     Oh, how lovely! / Shall I polish it? With the tip of my horn?
+encount Filthy thing! Stay away! / This horn is not just for show, you know~!
+after   Oh no, there's mud on my horn... / I'm not angry. Not angry at all~!
+skip    You are quite modest. / I find that most agreeable.
+rail    The wind is stroking my mane... / Heh, I don't mind if it's only the wind.
+bye     I'll be purifying the waters at the fount. / Do come by if you feel unwell.
+[ko]
+find    맑은 기척이 느껴집니다…… / 저, 뿔로 파면 아프니 부탁드릴게요
+get     어머, 멋져라! / 닦아 드릴까요? 뿔 끝으로요
+encount 더러워라! 다가오지 마세요! / 이 뿔은 장식이 아니랍니다~!
+after   아아, 뿔에 진흙이…… / 아니요, 화나지 않았어요. 안 났다니까요~?
+skip    조심스러운 분이시군요 / 바람직한 일이라고 생각합니다
+rail    바람이 갈기를 쓰다듬네요…… / 후훗, 바람이라면 만져도 괜찮습니다
+bye     저는 용혈의 샘에서 물을 맑게 하고 있겠습니다 / 몸이 안 좋아지면 찾아오세요
+[zh-Hans]
+find    我感到了纯净的气息…… / 那个，用角挖会疼，就拜托你了。
+get     哎呀，真棒！ / 要我帮你擦亮吗？用角尖。
+encount 真脏！别靠过来！ / 这根角可不是摆设哦～！
+after   啊，角上沾了泥…… / 不，我没生气，没有生气哦～？
+skip    你很懂得克制呢。 / 我觉得这是件好事。
+rail    风在轻抚我的鬃毛呢…… / 呵呵，如果是风，碰到我也没关系。
+bye     我在龙穴的泉边净化泉水。 / 要是身体不舒服，就过来吧。
+[zh-Hant]
+find    我感到了純淨的氣息…… / 那個，用角挖會疼，就拜託你了。
+get     哎呀，真棒！ / 要我幫你擦亮嗎？用角尖。
+encount 真髒！別靠過來！ / 這根角可不是擺設喔～！
+after   啊，角上沾了泥…… / 不，我沒生氣，沒有生氣喔～？
+skip    你很懂得克制呢。 / 我覺得這是件好事。
+rail    風在輕撫我的鬃毛呢…… / 呵呵，如果是風，碰到我也沒關係。
+bye     我在龍穴的泉邊淨化泉水。 / 要是身體不舒服，就過來吧。
+
+== 152 ハヤタロウ (Hayataro) ==
+[ja]
+find    くんくん……主殿、匂うでござる！ / 某が掘り当ててみせましょうぞ！
+get     お役に立てて、光栄至極！ / ……頭を撫でてくださっても、よいのですぞ？
+encount 怪物でござる！ / 某が先陣を切り申す！
+after   ふう、この程度の傷、何のその！ / そなたが無事なら、本望でござる
+skip    むむ、よろしいので？ / ……では、匂いだけ覚えておくでござる
+rail    おお、速い、速い！ / 信濃より遠江まで、ひとっ飛びでござるな！
+bye     離れるは、つろうござるが…… / 龍穴にて、いつまでもお待ち申す！
+[en]
+find    Sniff sniff... I smell something, my lord! / Allow me to dig it up!
+get     I am honored to be of service! / ...You may pat my head, if you wish?
+encount A monster, my lord! / I shall lead the charge!
+after   Phew, a scratch like this is nothing! / Your safety is all I could ask for.
+skip    Hrm, are you certain? / ...Then I shall just memorize the scent.
+rail    Ooh, so fast, so fast! / Shinano to Totomi in a single bound!
+bye     It pains me to part, but... / I'll wait at the fount for as long as it takes!
+[ko]
+find    킁킁…… 주인님, 냄새가 납니다! / 소인이 파내 보이겠습니다!
+get     도움이 되어 영광입니다! / ……머리를 쓰다듬어 주셔도 괜찮습니다만?
+encount 괴물입니다! / 소인이 선봉에 서겠습니다!
+after   후우, 이 정도 상처쯤이야! / 그대가 무사하면 여한이 없습니다
+skip    으음, 괜찮으시겠습니까? / ……그럼 냄새만 기억해 두겠습니다
+rail    오오, 빠르다, 빨라! / 시나노에서 토토우미까지 단숨에 가겠습니다!
+bye     떨어지는 것은 괴롭습니다만…… / 용혈에서 언제까지나 기다리겠습니다!
+[zh-Hans]
+find    嗅嗅……主公，有气味！ / 让在下来挖出它！
+get     能派上用场，荣幸之至！ / ……您摸摸在下的头也可以哦？
+encount 是怪物！ / 在下愿打头阵！
+after   呼，这点小伤不算什么！ / 只要你平安，在下便心满意足。
+skip    唔，这样好吗？ / ……那么，在下先记住它的气味。
+rail    哦哦，好快，好快！ / 从信浓到远江，一眨眼就到了！
+bye     分别虽然难受…… / 在下会一直在龙穴等候！
+[zh-Hant]
+find    嗅嗅……主公，有氣味！ / 讓在下來挖出它！
+get     能派上用場，榮幸之至！ / ……您摸摸在下的頭也可以喔？
+encount 是怪物！ / 在下願打頭陣！
+after   呼，這點小傷不算什麼！ / 只要閣下平安，在下便心滿意足。
+skip    唔，這樣好嗎？ / ……那麼，在下先記住它的氣味。
+rail    喔喔，好快，好快！ / 從信濃到遠江，一眨眼就到了！
+bye     分別雖然難受…… / 在下會一直在龍穴等候！

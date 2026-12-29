@@ -1,0 +1,340 @@
+# 魔人 (Fiend) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 350 トランペッター (Trumpeter) ==
+[ja]
+find    聞け……地の底より、音が響く / 何かが、目覚めを待っておるぞ
+get     ファンファーレをくれてやろう / 汝の、ささやかなる栄光にな
+encount 第一のラッパが鳴る…… / 災厄よ、来たれ！
+after   死は、まだ汝の前より逃げておる…… / 次の一節を待つがよい
+skip    耳を塞ぐか / されど、終末の音は止まぬぞ
+rail    天の高みは、よく音が通る…… / 世の果てまで、吹き鳴らしてくれよう
+bye     私は龍穴にて、最後の一吹きを待つ / その時まで、束の間の静寂を楽しめ
+[en]
+find    Listen... A sound rises from the depths. / Something awaits its awakening.
+get     A fanfare for you, then. / To honor your modest glory.
+encount The first trumpet sounds... / Calamity, come forth!
+after   Death still flees before you... / Await the next movement.
+skip    You cover your ears? / The sound of the end shall not cease.
+rail    Sound carries well in the heavens... / I shall blow to the ends of the world.
+bye     I await the final blast at the leyline fount. / Until then, enjoy your fleeting silence.
+[ko]
+find    들어라…… 땅 밑에서 소리가 울린다 / 무언가가 깨어나기를 기다리고 있다
+get     팡파르를 내려 주마 / 그대의 소소한 영광에 말이다
+encount 첫 번째 나팔이 울린다…… / 재앙이여, 오라!
+after   죽음은 아직 그대 앞에서 달아나고 있다…… / 다음 악절을 기다리도록 하라
+skip    귀를 막는가 / 허나 종말의 소리는 그치지 않는다
+rail    하늘 높은 곳은 소리가 잘 통하는군…… / 세상 끝까지 불어 주마
+bye     나는 용혈에서 마지막 한 번을 기다리겠다 / 그때까지 잠깐의 정적을 즐겨라
+[zh-Hans]
+find    听……声音自地底响起。 / 有物正等待着苏醒。
+get     吾便为汝奏响号角。 / 献给汝那微小的荣光。
+encount 第一声号角响起…… / 灾厄啊，降临吧！
+after   死亡仍在汝的面前逃窜…… / 静候下一乐章吧。
+skip    要捂住耳朵吗。 / 但末日之音不会停歇。
+rail    天之高处，声音格外嘹亮…… / 吾要吹响至世界尽头。
+bye     吾将在龙穴等待最后一声号角。 / 在那之前，享受片刻的寂静吧。
+[zh-Hant]
+find    聽……聲音自地底響起。 / 有物正等待著甦醒。
+get     我便為汝奏響號角。 / 獻給汝那微小的榮光。
+encount 第一聲號角響起…… / 災厄啊，降臨吧！
+after   死亡仍在汝的面前逃竄…… / 靜候下一樂章吧。
+skip    要摀住耳朵嗎。 / 但末日之音不會停歇。
+rail    天之高處，聲音格外嘹亮…… / 我要吹響至世界盡頭。
+bye     我將在龍穴等待最後一聲號角。 / 在那之前，享受片刻的寂靜吧。
+
+== 351 マザーハーロット (Mother Harlot) ==
+[ja]
+find    おお、欲の匂いがするぞ / そなたの手で、暴き出してみせよ
+get     ほほほ、金の杯に注ぐにふさわしいのう / 存分に味わうがよい
+encount 血の香りが近づいてきよる…… / 妾の杯を、満たしておくれ！
+after   良き酔い心地じゃ…… / もっと、もっと注いでたもれ！
+skip    欲を抑えるとは、つまらぬのう / その杯は、空のままじゃぞ
+rail    妾の獣のほうが、よほど速いわ / ……まあ、たまには休ませてやろうかの
+bye     妾は龍穴にて、杯を傾けておるぞ / 都が滅ぶ頃に、また会おうぞ……
+[en]
+find    Ooh, I smell desire. / Expose it with your own hands.
+get     Ho ho ho, fit for my golden cup. / Drink deep, and savor it.
+encount The scent of blood draws near... / Come, fill my cup!
+after   Ahh, how it goes to my head... / More, pour me more!
+skip    Such restraint is a bore. / Your cup shall stay empty.
+rail    My beast is faster by far. / ...Well, I suppose it has earned a rest.
+bye     I shall drink at the leyline fount. / Let us meet when the great city falls...
+[ko]
+find    오오, 욕망의 냄새가 나는구나 / 네 손으로 파헤쳐 보거라
+get     호호호, 금잔에 따르기에 걸맞구나 / 마음껏 맛보도록 하여라
+encount 피의 향기가 다가오는구나…… / 내 잔을 채워 다오!
+after   기분 좋게 취하는구나…… / 더, 더 따라 다오!
+skip    욕심을 참다니 시시하구나 / 그 잔은 빈 채로 남을 것이다
+rail    내 짐승이 훨씬 빠르다 / ……뭐, 가끔은 쉬게 해 줄까
+bye     나는 용혈에서 잔을 기울이고 있겠다 / 도읍이 멸망할 무렵 다시 만나자……
+[zh-Hans]
+find    哦哦，有欲望的气味呢。 / 用你的手将它揭露出来吧。
+get     呵呵呵，配得上倒入妾身的金杯。 / 尽情品味吧。
+encount 血的芬芳越来越近了…… / 来，斟满妾身的酒杯！
+after   真是醉人…… / 再来，再多斟一些！
+skip    压抑欲望，真是无趣呢。 / 你的杯子会一直空着哦。
+rail    妾身的野兽可快多了。 / ……也罢，偶尔也让它歇歇吧。
+bye     妾身就在龙穴把酒言欢。 / 待到都城毁灭之时，再会吧……
+[zh-Hant]
+find    喔喔，有慾望的氣味呢。 / 用你的手將它揭露出來吧。
+get     呵呵呵，配得上倒入我的金杯。 / 盡情品味吧。
+encount 血的芬芳越來越近了…… / 來，斟滿我的酒杯！
+after   真是醉人…… / 再來，再多斟一些！
+skip    壓抑慾望，真是無趣呢。 / 你的杯子會一直空著喔。
+rail    我的野獸可快多了。 / ……也罷，偶爾也讓牠歇歇吧。
+bye     我就在龍穴舉杯獨酌。 / 待到都城毀滅之時，再會吧……
+
+== 352 ブラックライダー (Black Rider) ==
+[ja]
+find    枯れし大地にも……まだ、残るか / 飢えし者よ、探るがよい……
+get     天秤に載せるまでもない…… / 汝が、喰らうがよい
+encount 満たされぬ者が来た…… / その飢え、ここで終わらせてやろう……
+after   骨と、皮…… / すべては、枯れゆくのみ……
+skip    手を伸ばさぬか…… / まだ、真の飢えを知らぬと見える
+rail    我が黒き馬よ、しばし休め…… / この道は、餌も水も要らぬようだ……
+bye     我は龍穴にて、静かに枯れよう…… / 汝よ……飢えるなかれ……
+[en]
+find    In this withered land... something remains. / Search, O hungry one...
+get     No need to set it on the scales... / It is yours... to devour.
+encount One unsated has come... / Let its hunger... end here.
+after   Skin... and bone... / All things... can only wither...
+skip    You do not reach for it...? / You have yet to know... true hunger.
+rail    Rest a while, my black horse... / This road needs neither feed nor water...
+bye     I shall wither quietly at the fount... / May you... never hunger...
+[ko]
+find    메마른 대지에도…… 아직 남았는가 / 굶주린 자여, 찾아보거라……
+get     저울에 올릴 것도 없다…… / 그대가 먹도록 하라
+encount 채워지지 않은 자가 왔다…… / 그 굶주림, 여기서 끝내 주마……
+after   뼈와 가죽…… / 모든 것은 말라 갈 뿐……
+skip    손을 뻗지 않는가…… / 아직 진정한 굶주림을 모르는 모양이군
+rail    나의 검은 말이여, 잠시 쉬어라…… / 이 길은 먹이도 물도 필요 없는 듯하다……
+bye     나는 용혈에서 조용히 말라 가겠다…… / 그대여…… 굶주리지 마라……
+[zh-Hans]
+find    枯萎的大地上……竟还有残存之物。 / 饥饿之人啊，去寻找吧……
+get     无需放上天秤…… / 由汝吃下吧。
+encount 未得满足之人来了…… / 那份饥饿，就在此终结吧……
+after   唯有皮与骨…… / 一切只会枯萎……
+skip    不伸手吗…… / 看来汝尚不知真正的饥饿。
+rail    吾之黑马啊，稍作歇息吧…… / 此路似乎不需草料与水……
+bye     吾将在龙穴静静枯萎…… / 汝啊……切莫挨饿……
+[zh-Hant]
+find    枯萎的大地上……竟還有殘存之物。 / 飢餓之人啊，去尋找吧……
+get     無需放上天秤…… / 由汝吃下吧。
+encount 未得滿足之人來了…… / 那份飢餓，就在此終結吧……
+after   唯有皮與骨…… / 一切只會枯萎……
+skip    不伸手嗎…… / 看來汝尚不知真正的飢餓。
+rail    吾之黑馬啊，稍作歇息吧…… / 此路似乎不需草料與水……
+bye     吾將在龍穴靜靜枯萎…… / 汝啊……切莫挨餓……
+
+== 353 レッドライダー (Red Rider) ==
+[ja]
+find    この地には、争いの血が染みておる / 何が埋まっているか、見てみよ
+get     戦の跡には、必ず残るものがある / おまえが拾うがいい
+encount 待っていたぞ、闘争だ！ / 平和など、切り裂いてしまえ！
+after   まだ足りぬ…… / 血だまりは、もっと深くなるぞ
+skip    剣を抜かぬのか / 争いは、いずれおまえを追ってくるぞ
+rail    ワシの赤き馬も、血が騒いでおるわ / 駆け抜けるぞ！
+bye     ワシは龍穴で剣を研ぐ / おまえが争いを起こす、その時までな
+[en]
+find    This land is steeped in the blood of strife. / See what is buried here.
+get     Something always remains where war has been. / It is yours to pick up.
+encount I have waited for this. Conflict! / Cut peace asunder!
+after   It is not enough... / The pool of blood shall grow deeper.
+skip    You will not draw your sword? / Strife will come after you in time.
+rail    My red horse's blood runs hot! / We ride!
+bye     I shall hone my sword at the fount, / until the hour you kindle war.
+[ko]
+find    이 땅에는 다툼의 피가 스며 있다 / 무엇이 묻혀 있는지 보아라
+get     전쟁의 흔적에는 반드시 남는 것이 있지 / 네가 줍도록 해라
+encount 기다리고 있었다, 투쟁이다! / 평화 따위는 베어 버려라!
+after   아직 부족하다…… / 피 웅덩이는 더 깊어질 것이다
+skip    검을 뽑지 않는 것인가 / 다툼은 언젠가 너를 쫓아올 것이다
+rail    내 붉은 말도 피가 끓고 있군 / 내달린다!
+bye     나는 용혈에서 검을 갈겠다 / 네가 다툼을 일으킬 그때까지
+[zh-Hans]
+find    这片土地浸染着争斗之血。 / 看看埋着什么吧。
+get     战争过后，必有遗留之物。 / 你捡起来吧。
+encount 等候多时了，斗争！ / 将和平撕裂吧！
+after   还不够…… / 血泊将变得更深。
+skip    不拔剑吗。 / 争斗迟早会追上你。
+rail    我的红马也热血沸腾了。 / 冲过去吧！
+bye     我将在龙穴磨剑。 / 直到你掀起争斗之时。
+[zh-Hant]
+find    這片土地浸染著爭鬥之血。 / 看看埋著什麼吧。
+get     戰爭過後，必有遺留之物。 / 你撿起來吧。
+encount 等候多時了，鬥爭！ / 將和平撕裂吧！
+after   還不夠…… / 血泊將變得更深。
+skip    不拔劍嗎。 / 爭鬥遲早會追上你。
+rail    我的紅馬也熱血沸騰了。 / 衝過去吧！
+bye     我將在龍穴磨劍。 / 直到你掀起爭鬥之時。
+
+== 354 ホワイトライダー (White Rider) ==
+[ja]
+find    勝利の匂いがするぞ！ / 手に入れろ、迷うな！
+get     ひとつ勝ち取ったな！ / だが満足するな、次の勝利だ！
+encount 的が来たぞ！ / 射抜け！　勝利は既に我らのものだ！
+after   無論、勝った！ / 罠であろうと、勝てば勝利よ！
+skip    退くのか、オマエ…… / 勝つための一手なら、許してやる
+rail    この白き馬も、競わずにはおれんな！ / 誰よりも先に、駆け抜けるぞ！
+bye     俺は龍穴で弓を張る / ひとつも負けずに戻れ。それだけだ！
+[en]
+find    I smell victory! / Take it! Do not hesitate!
+get     One more thing won! / But never be content. On to the next!
+encount Here come our targets! / Shoot! Victory is already ours!
+after   We won, of course! / Trap or no trap, a win is a win!
+skip    You would withdraw...? / If it is a move to win, I'll allow it.
+rail    My white horse cannot resist a race! / We shall outrun them all!
+bye     I'll string my bow at the leyline fount. / Return without one defeat. That is all!
+[ko]
+find    승리의 냄새가 난다! / 손에 넣어라, 망설이지 마라!
+get     하나 쟁취했군! / 하지만 만족하지 마라, 다음 승리다!
+encount 과녁이 왔다! / 꿰뚫어라! 승리는 이미 우리 것이다!
+after   물론 이겼다! / 함정이라도 이기면 승리다!
+skip    물러서는 거냐, 너…… / 이기기 위한 한 수라면 용서해 주마
+rail    이 흰 말도 겨루지 않고는 못 배기는군! / 누구보다 먼저 내달리겠다!
+bye     나는 용혈에서 활시위를 매겠다 / 한 번도 지지 말고 돌아와라. 그뿐이다!
+[zh-Hans]
+find    有胜利的气味！ / 拿下它，别犹豫！
+get     又夺得一样！ / 但不要满足，奔向下一场胜利！
+encount 靶子来了！ / 射穿它！胜利已属于我们！
+after   当然赢了！ / 就算是陷阱，赢了就是胜利！
+skip    你要退缩吗…… / 若是为胜利而走的一步，我就原谅你。
+rail    这匹白马也忍不住想一较高下！ / 我们要比谁都更快！
+bye     我在龙穴给弓上弦。 / 一场都别输地回来，仅此而已！
+[zh-Hant]
+find    有勝利的氣味！ / 拿下它，別猶豫！
+get     又奪得一樣！ / 但不要滿足，奔向下一場勝利！
+encount 靶子來了！ / 射穿牠！勝利已屬於我們！
+after   當然贏了！ / 就算是陷阱，贏了就是勝利！
+skip    你要退縮嗎…… / 若是為勝利而走的一步，我就原諒你。
+rail    這匹白馬也忍不住想一較高下！ / 我們要比誰都更快！
+bye     我在龍穴給弓上弦。 / 一場都別輸地回來，僅此而已！
+
+== 357 だいそうじょう (Daisoujou) ==
+[ja]
+find    聞こえるか…… / この地に眠るものが、おヌシを呼んでおるぞ
+get     これもまた縁である / ありがたく受け取るがよい
+encount 迷える魂が現れたな / 拙僧と共に、引導を渡してやろうぞ
+after   成仏せよ…… / おヌシもいずれ、通る道である
+skip    執着を捨てるか / それこそ、悟りへの一歩である
+rail    この道は、彼岸へと続くのか…… / いや、まだその時ではないようだな
+bye     会うは別れの始まりである / 拙僧は龍穴にて、経を上げておろう
+[en]
+find    Do you hear it...? / What slumbers here is calling to you.
+get     This, too, is karma. / Accept it with gratitude.
+encount A lost soul appears. / Come, let us send it on its way.
+after   Rest in peace... / It is a road you too will walk in time.
+skip    You let go of attachment? / That is a step toward enlightenment.
+rail    Does this road lead to the far shore...? / No. It is not yet time, it seems.
+bye     To meet is the beginning of parting. / I shall chant sutras at the leyline fount.
+[ko]
+find    들리는가…… / 이 땅에 잠든 것이 그대를 부르고 있네
+get     이 또한 인연이라네 / 감사히 받도록 하게
+encount 길 잃은 영혼이 나타났군 / 함께 저승으로 인도해 주세나
+after   성불하게…… / 그대도 언젠가 지나갈 길이라네
+skip    집착을 버리는가 / 그것이야말로 깨달음으로 가는 첫걸음이네
+rail    이 길은 피안으로 이어지는가…… / 아니, 아직 그때가 아닌 모양이군
+bye     만남은 이별의 시작이라네 / 나는 용혈에서 경을 외고 있겠네
+[zh-Hans]
+find    听见了吗…… / 沉眠于此之物在呼唤你。
+get     这也是一种缘分。 / 心怀感激地收下吧。
+encount 迷途的灵魂出现了。 / 与贫僧一同超度它吧。
+after   成佛吧…… / 这也是你终将走上的道路。
+skip    舍弃执念吗。 / 这正是通往开悟的一步。
+rail    这条路是通往彼岸的吗…… / 不，看来时候未到。
+bye     相逢便是离别的开始。 / 贫僧就在龙穴诵经吧。
+[zh-Hant]
+find    聽見了嗎…… / 沉睡於此之物在呼喚你。
+get     這也是一種緣分。 / 心懷感激地收下吧。
+encount 迷途的靈魂出現了。 / 與貧僧一同超度牠吧。
+after   成佛吧…… / 這也是你終將走上的道路。
+skip    捨棄執念嗎。 / 這正是通往開悟的一步。
+rail    這條路是通往彼岸的嗎…… / 不，看來時候未到。
+bye     相逢便是離別的開始。 / 貧僧就在龍穴誦經吧。
+
+== 358 ペイルライダー (Pale Rider) ==
+[ja]
+find    死せる土の下に、眠るものがある / ……起こしてやるがいい
+get     生ある者のみが、手にできるもの…… / 大事に使うことだ
+encount 私の前に立つか / ならば、名を告げよう……私は「死」だ
+after   またひとり、列に加わった…… / おまえの番は、まだ来ぬようだな
+skip    触れずに行くか / 案ずるな、死は急かしはせぬ……
+rail    どの道も、行き着く先はひとつ…… / だが今は、この風を楽しむがいい
+bye     さらばとは言わぬ / 死は、誰のもとへも必ず訪れるのだから
+[en]
+find    Something sleeps beneath the dead soil. / ...Go, and wake it.
+get     A thing only the living may hold... / Use it with care.
+encount You stand before me? / Then hear my name... I am Death.
+after   One more has joined the procession... / Your turn, it seems, is yet to come.
+skip    You pass it by? / Fear not. Death does not rush anyone...
+rail    All roads lead to the same end... / But for now, enjoy this wind.
+bye     I shall not say farewell. / For death comes, in time, to all.
+[ko]
+find    죽은 흙 아래에 잠든 것이 있다 / ……깨워 주도록 해라
+get     살아 있는 자만이 손에 넣을 수 있는 것…… / 소중히 쓰도록 해라
+encount 내 앞에 서는가 / 그렇다면 이름을 알려 주마…… 나는 「죽음」이다
+after   또 하나 행렬에 더해졌다…… / 네 차례는 아직 오지 않은 듯하군
+skip    손대지 않고 가는가 / 걱정 마라, 죽음은 재촉하지 않는다……
+rail    어느 길이든 다다를 곳은 하나…… / 하지만 지금은 이 바람을 즐겨라
+bye     작별이라고는 하지 않겠다 / 죽음은 누구에게나 반드시 찾아오니까
+[zh-Hans]
+find    死去的泥土之下，有沉眠之物。 / ……去唤醒它吧。
+get     唯有生者才能拥有之物…… / 好好使用吧。
+encount 要站在我面前吗。 / 那就报上名来……我乃「死亡」。
+after   队列中又多了一员…… / 看来还没轮到你。
+skip    不碰就走吗。 / 别担心，死亡不会催促……
+rail    条条道路，终点都只有一个…… / 但现在，就享受这阵风吧。
+bye     我不会说永别。 / 因为死亡必将造访每一个人。
+[zh-Hant]
+find    死去的泥土之下，有沉睡之物。 / ……去喚醒它吧。
+get     唯有生者才能擁有之物…… / 好好使用吧。
+encount 要站在我面前嗎。 / 那就報上名來……我乃「死亡」。
+after   隊列中又多了一員…… / 看來還沒輪到你。
+skip    不碰就走嗎。 / 別擔心，死亡不會催促……
+rail    條條道路，終點都只有一個…… / 但現在，就享受這陣風吧。
+bye     我不會說永別。 / 因為死亡必將造訪每一個人。
+
+== 359 マタドール (Matador) ==
+[ja]
+find    カポーテの陰に、何か隠れているな / めくってみるか？
+get     オーレ！　見事な手際だ！ / 褒美は、貴公のものだ
+encount 来たな、新たなる牛よ！ / 死のショーの幕開けだ！
+after   興奮の後に残るは、静寂のみ…… / 貴公、良い舞であった
+skip    かわしたか！ / それもまた、マタドールの技よ
+rail    観衆の頭上を行くとは、粋な演出だ！ / いざ、喝采の中へ！
+bye     本日の演目はこれまで！ / 次なる舞台は、龍穴にて待つ
+[en]
+find    Something hides behind the capote. / Shall we lift it?
+get     Ole! Beautifully done! / The prize is yours.
+encount So comes the next bull! / Let the show of death begin!
+after   After the thrill, only silence remains... / You danced well.
+skip    A clean dodge! / That, too, is a matador's art.
+rail    Over the crowd we go! What a flourish! / Onward, into the applause!
+bye     That concludes today's program! / The next stage awaits at the leyline fount.
+[ko]
+find    카포테 뒤에 무언가 숨어 있군 / 들춰 보겠나?
+get     올레! 훌륭한 솜씨다! / 포상은 귀공의 것이다
+encount 왔구나, 새로운 황소여! / 죽음의 쇼가 막을 올린다!
+after   흥분 뒤에 남는 것은 정적뿐…… / 귀공, 좋은 춤이었다
+skip    피했군! / 그 또한 마타도르의 기술이지
+rail    관중의 머리 위로 지나가다니, 멋진 연출이군! / 자, 갈채 속으로!
+bye     오늘의 공연은 여기까지! / 다음 무대는 용혈에서 기다리겠다
+[zh-Hans]
+find    披风背后藏着什么呢。 / 要掀开看看吗？
+get     欧雷！漂亮的身手！ / 奖赏归阁下所有。
+encount 来了，新的公牛！ / 死亡表演就此揭幕！
+after   兴奋过后，只余寂静…… / 阁下的舞姿甚佳。
+skip    躲开了吗！ / 那也是斗牛士的技艺。
+rail    从观众头顶掠过，真是别致的演出！ / 来，投身喝彩之中！
+bye     今日的节目到此结束！ / 下一个舞台，将在龙穴恭候。
+[zh-Hant]
+find    披風背後藏著什麼呢。 / 要掀開看看嗎？
+get     歐雷！漂亮的身手！ / 獎賞歸閣下所有。
+encount 來了，新的公牛！ / 死亡表演就此揭幕！
+after   興奮過後，只餘寂靜…… / 閣下的舞姿甚佳。
+skip    躲開了嗎！ / 那也是鬥牛士的技藝。
+rail    從觀眾頭頂掠過，真是別緻的演出！ / 來，投身喝采之中！
+bye     今日的節目到此結束！ / 下一個舞台，將在龍穴恭候。

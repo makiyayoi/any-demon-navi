@@ -1,0 +1,256 @@
+# 龍王 (Snake) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 103 ヤマタノオロチ (Yamata-no-Orochi) ==
+[ja]
+find    クンクン……酒カ！？　酒ノニオイカ！？ / ムウ、八ツノ鼻デ、意見ガ割レタ！
+get     酒ジャナカッタ…… / 八ツノアタマ、全部ガッカリ！　デモオマエ偉イ！
+encount ムウ！　酔ワセテ斬ルツモリカ！ / 同ジ手ニハ、八回モカカラナイ！
+after   アタマドウシ、噛ミツイテシマッタ…… / マダ七ツアル、問題ナイ！
+skip    見ナイノカ！ / アタマ五ツ反対、三ツ賛成……オマエノ勝チ！
+rail    ハヤイ！　ハヤイ！ / ムウ、アタマガカラマッタ！　ホドケ！
+bye     オレサマ、龍穴デ酒サガス！ / シッポニハ、サワルナヨ！　大事ナモノ入ッテル！
+[en]
+find    SNIFF... BOOZE!? IS IT BOOZE!? / HRM, MY EIGHT NOSES DISAGREE!
+get     IT WAS NOT BOOZE... / EIGHT HEADS, ALL SAD! BUT YOU DID WELL!
+encount HRM! YOU WILL GET ME DRUNK AND KILL ME! / I WILL NOT FALL FOR IT EIGHT TIMES!
+after   MY HEADS BIT EACH OTHER... / I STILL HAVE SEVEN! NO PROBLEM!
+skip    YOU WILL NOT LOOK! / FIVE HEADS SAY NO, THREE YES... YOU WIN!
+rail    FAST! FAST! / HRM, MY HEADS ARE TANGLED! UNTIE THEM!
+bye     I WILL LOOK FOR BOOZE AT THE FOUNT! / DO NOT TOUCH MY TAIL! IT HOLDS MY TREASURE!
+[ko]
+find    킁킁…… 술이냐!? 술 냄새냐!? / 흠, 여덟 개 코의 의견이 갈렸다!
+get     술이 아니었다…… / 여덟 머리 전부 실망! 하지만 너 장하다!
+encount 흠! 취하게 해서 벨 생각이냐! / 같은 수에는 여덟 번이나 안 당한다!
+after   머리끼리 물어 버렸다…… / 아직 일곱 개 있다, 문제없다!
+skip    안 보는 거냐! / 머리 다섯은 반대, 셋은 찬성…… 네가 이겼다!
+rail    빠르다! 빨라! / 흠, 머리가 엉켰다! 풀어라!
+bye     이 몸, 용혈에서 술 찾는다! / 꼬리는 만지지 마라! 중요한 게 들어 있다!
+[zh-Hans]
+find    嗅嗅……是酒！？酒的，气味！？ / 唔，八个鼻子，意见不一！
+get     不是，酒…… / 八个头，都失望！但是，你，了不起！
+encount 唔！想灌醉，老子，再砍头吗！ / 同样的，招数，老子，不会上当八次！
+after   头和头，互相，咬到了…… / 还有七个，没问题！
+skip    不看吗！ / 五个头，反对，三个，赞成……算你赢！
+rail    好快！好快！ / 唔，脖子，缠在一起了！快解开！
+bye     老子，去龙穴，找酒！ / 别碰，老子的尾巴！里面有，重要的，东西！
+[zh-Hant]
+find    嗅嗅……是酒！？酒的氣味！？ / 唔，八個鼻子意見不一！
+get     不是酒…… / 八個頭都失望！但是你了不起！
+encount 唔！想灌醉老子再砍頭嗎！ / 同樣的招數，老子不會上當八次！
+after   頭和頭互相咬到了…… / 還有七個，沒問題！
+skip    不看嗎！ / 五個頭反對，三個贊成……算你贏！
+rail    好快！好快！ / 唔，脖子纏在一起了！快解開！
+bye     老子去龍穴找酒！ / 別碰老子的尾巴！裡面有重要的東西！
+
+== 104 ナーガラジャ (Naga Raja) ==
+[ja]
+find    待て、王の直感が告げている！ / ……諸王のひとりの直感だが、当たるはずだ！
+get     クハハ、王に相応しき宝だ！ / つまり君のだな。わ、分かっているとも！
+encount 無礼者！　我こそはナーガの王…… / ええい、名乗りが長いと締まらん！　やれ！
+after   フン、王の采配が光ったな！ / ……今、どの王かと思わなかったか？
+skip    宝を前にして退くとは…… / さすが主役、余裕が違うな！
+rail    おお、これぞ王の凱旋！ / 沿道に家来がいないのが、惜しいな！
+bye     私は龍穴で、自分の名前を考えてくる！ / 次に会う時は、固有名詞で呼んでくれよ！
+[en]
+find    Wait, a king's intuition speaks to me! / ...ONE of many kings, but it should be right!
+get     Kuhaha, a treasure fit for a king! / Which means you. I-I know that!
+encount Insolence! I am a king of the Nagas, the... / Bah, my title ruins the moment! Get them!
+after   Hmph, a king's command wins the day! / ...Did you just wonder WHICH king?
+skip    To retreat with treasure before you... / A true lead can afford to be calm!
+rail    Ooh, this is a king's triumphal return! / If only my subjects lined the road!
+bye     I shall go think up a name at the fount! / Next time, call me by a proper noun!
+[ko]
+find    기다려라, 왕의 직감이 말하고 있다! / ……여러 왕 중 하나의 직감이지만 맞을 거다!
+get     크하하, 왕에게 걸맞은 보물이다! / 즉 네 것이군. 아, 알고 있다고!
+encount 무례한 놈! 내가 바로 나가의 왕…… / 에잇, 소개가 길면 폼이 안 난다! 해치워라!
+after   흥, 왕의 지휘가 빛났군! / ……방금 어느 왕이냐고 생각하지 않았나?
+skip    보물을 앞에 두고 물러나다니…… / 역시 주역은 여유가 다르군!
+rail    오오, 이것이야말로 왕의 개선이다! / 길가에 신하가 없는 게 아쉽군!
+bye     나는 용혈에서 내 이름을 생각하고 오겠다! / 다음에 만날 땐 고유 명사로 불러 다오!
+[zh-Hans]
+find    等等，王的直觉在告诉我！ / ……虽是诸王之一的直觉，但应该很准！
+get     库哈哈，这宝物配得上王者！ / 也就是你的。我、我知道的！
+encount 无礼之徒！我乃那伽之王…… / 唉，自报家门太长就没气势了！上！
+after   哼，王的指挥大放异彩！ / ……你刚才是不是在想，是哪个王？
+skip    宝物当前却选择退让…… / 不愧是主角，从容得很啊！
+rail    哦哦，这正是王的凯旋！ / 可惜路旁没有家臣相迎！
+bye     我去龙穴给自己想个名字！ / 下次见面时，请用专有名词叫我！
+[zh-Hant]
+find    等等，王的直覺在告訴我！ / ……雖是諸王之一的直覺，但應該很準！
+get     哇哈哈，這寶物配得上王者！ / 也就是你的。我、我知道的！
+encount 無禮之徒！我乃那伽之王…… / 唉，自報家門太長就沒氣勢了！上！
+after   哼，王的指揮大放異彩！ / ……你剛才是不是在想，是哪個王？
+skip    寶物當前卻選擇退讓…… / 不愧是主角，從容得很啊！
+rail    喔喔，這正是王的凱旋！ / 可惜路旁沒有家臣相迎！
+bye     我去龍穴給自己想個名字！ / 下次見面時，請用專有名詞叫我！
+
+== 105 ユルング (Yurlungur) ==
+[ja]
+find    イヒー！　虹の根元ニハ、オ宝ガあルンだゼェ！ / テメエ、掘ッてミなヨォ！
+get     キラキラだァ！　七色だァ！ / ……オレ様ノ方ガ、美しヒィィィ！
+encount 敵だゼェ！　雨雲、集合ォォォ！ / ビショ濡レにシてヤるゼェェ！
+after   イヒッ、晴れタ晴れタァ！ / 雨ノあトハ、オレ様の出番だゼェ！
+skip    掘らネェのォ？ / 虹ハ、待ッてクレねェんダゼェ？
+rail    見ろヨォ、オレ様ト並んデ虹が二本だァ！ / ダブルレインボォォォウ！
+bye     オレ様ハ、龍穴ノ泉でトグロだァ！ / 明日ノ天気ハ……晴れニしトいテやるゼェ！
+[en]
+find    EeheE! tHErE's TReaSuRe aT tHE rAiNBow's eND! / gO oN, DiG iT uP!
+get     SpARkLy! sEvEN cOLorS! / ...i'M mOrE bEAuTiFuL, tHOuGH, hUuUuH!
+encount eNeMieS! rAiN cLOuDS, aSSeMBLe! / LeT's GeT 'eM sOaKiN' wET!
+after   EeheE, cLeAr sKiES! / AfTEr rAiN, iT's mY tImE tO sHiNE!
+skip    yOU'rE nOt dIGgiN'? / rAiNBowS wOn'T wAIt fOR yA!
+rail    LoOk, tWO rAiNBowS, sIDe bY sIDe! / dOuBLe rAiNBoOoOoW!
+bye     i'LL cOiL uP iN tHe FOuNT's sPRiNG! / tOMoRRoW... i'LL mAKe iT sUNnY fOR yA!
+[ko]
+find    이히! 무지개 끝에는 보물이 있다고! / 너, 파 보라고!
+get     반짝반짝! 일곱 빛깔! / ……이 몸 쪽이 더 아름답다고오오오!
+encount 적이다! 비구름 집합! / 흠뻑 적셔 주겠다아아!
+after   이힛, 갰다 갰어! / 비 온 뒤엔 이 몸이 나설 차례다!
+skip    안 파는 거냐? / 무지개는 기다려 주지 않는다고?
+rail    봐라, 이 몸과 나란히 무지개가 두 개다! / 더블 레인보우우우!
+bye     이 몸은 용혈 샘에서 똬리 틀겠다! / 내일 날씨는…… 맑게 해 주마!
+[zh-Hans]
+find    咿嘻——！彩虹脚下有宝物啊！ / 你，快挖挖看——！
+get     闪闪发光！七种颜色！ / ……还是老子更美咿嘻——！
+encount 是敌人！乌云，集合——！ / 把它们淋成落汤鸡——！
+after   咿嘻，放晴了放晴了！ / 雨过天晴，就轮到老子出场啦！
+skip    不挖吗——？ / 彩虹可不等人哦——？
+rail    快看，加上老子，有两道彩虹！ / 双重彩虹——！
+bye     老子在龙穴的泉里盘着——！ / 明天的天气嘛……就给你放晴吧！
+[zh-Hant]
+find    咿嘻──！彩虹腳下有寶物啊！ / 你，快挖挖看──！
+get     閃閃發光！七種顏色！ / ……還是老子更美咿嘻──！
+encount 是敵人！烏雲，集合──！ / 把牠們淋成落湯雞──！
+after   咿嘻，放晴了放晴了！ / 雨過天晴，就輪到老子出場啦！
+skip    不挖嗎──？ / 彩虹可不等人喔──？
+rail    快看，加上老子，有兩道彩虹！ / 雙重彩虹──！
+bye     老子在龍穴的泉裡盤著──！ / 明天的天氣嘛……就給你放晴吧！
+
+== 106 ナーガ (Naga) ==
+[ja]
+find    おっと、オレの腹にビビッと来たぜ！ / 地面のグルーヴが、ここだけ違うんだよ
+get     ヘイ、最高だな！ / 一曲踊りたくなってきたぜ！
+encount おいおい、ダンスフロアに乱入か？ / リズムに乗って、噛み付いてやろうぜ！
+after   フゥ、一皮むけたぜ！ / ……いや、マジで皮がむけただけだった
+skip    オーケー、ここは休符だな / 間の取り方ってのは、大事だからよ
+rail    こりゃいい流れだ！ / 身体が勝手にくねっちまうぜ！
+bye     オレは龍穴の水の底で、チルしてるわ / ピース＆ラヴだぜ、ブラザー！
+[en]
+find    Whoa, felt that right in my belly! / The ground's groove is different here, man.
+get     Hey, that's awesome! / Makes me wanna bust a move!
+encount Yo, crashin' the dance floor? / Ride the rhythm, and bite 'em!
+after   Phew, I've shed my old self! / ...Nah, I just literally shed my skin.
+skip    Okay, so this part's a rest. / It's all about the timin', y'know?
+rail    Now this is a sweet flow! / My body's slitherin' all by itself!
+bye     I'll be chillin' at the bottom of the fount. / Peace and love, brother!
+[ko]
+find    오, 내 배에 찌릿하고 왔어! / 땅의 그루브가 여기만 다르다고
+get     헤이, 최고인데! / 한 곡 추고 싶어지네!
+encount 어이어이, 댄스 플로어에 난입이냐? / 리듬을 타고 물어 주자고!
+after   후우, 한 꺼풀 벗었어! / ……아니, 진짜로 허물만 벗은 거였네
+skip    오케이, 여기는 쉼표군 / 박자 타는 건 중요하니까
+rail    이거 좋은 흐름인데! / 몸이 제멋대로 꿈틀거리잖아!
+bye     나는 용혈 물밑에서 느긋하게 쉴게 / 피스 앤드 러브다, 브라더!
+[zh-Hans]
+find    哦，我的肚皮有感觉了！ / 地面的律动，只有这里不一样。
+get     嘿，太棒了！ / 我都想跳上一曲了！
+encount 喂喂，闯进舞池来了？ / 踩着节奏，咬它一口！
+after   呼，我脱胎换骨了！ / ……不，真的只是蜕了层皮。
+skip    OK，这里是休止符。 / 掌握节奏可是很重要的。
+rail    这可真流畅！ / 身体自己就扭起来了！
+bye     我在龙穴的水底放松一下。 / Peace＆Love，兄弟！
+[zh-Hant]
+find    喔，我的肚皮有感覺了！ / 地面的律動，只有這裡不一樣。
+get     嘿，太棒了！ / 我都想跳上一曲了！
+encount 喂喂，闖進舞池來了？ / 踩著節奏，咬牠一口！
+after   呼，我脫胎換骨了！ / ……不，真的只是蛻了層皮。
+skip    OK，這裡是休止符。 / 掌握節奏可是很重要的。
+rail    這可真流暢！ / 身體自己就扭起來了！
+bye     我在龍穴的水底放鬆一下。 / Peace＆Love，兄弟！
+
+== 107 ノズチ (Nozuchi) ==
+[ja]
+find    地脈が、ここでぷくっと膨れとるぞい / 目がなくとも、丸見えぢゃて
+get     うむ、地脈の恵みぢゃ！ / ワシが食う前でよかったのう
+encount うぬ、不味そうなのが来たわい！ / ワシの口が開く前に、片付けるのぢゃ！
+after   げふっ……いや、食っとらんぞ？ / ちょっと、かじっただけぢゃ
+skip    触らんのも賢明ぢゃ / 山のものは、むやみに取るもんではない
+rail    ひえぇ、地脈が切れとる！　何も見えん！ / 目がないと、こういう時に困るのぢゃ！
+bye     ワシは龍穴に潜るぞい / ツチノコと間違えて、写真を撮るでないぞ！
+[en]
+find    The leyline's bulging right here. / I've no eyes, but I see it plain as day.
+get     Aye, a gift of the leylines! / Good thing I didn't eat it first.
+encount Hrm, here come some foul-tasting ones! / Clear them out before I open wide!
+after   Burp... No, I didn't eat it! / I only had a nibble.
+skip    Leaving it is wise. / One shouldn't take from the hills on a whim.
+rail    Eeek, the leyline's gone! I can't see! / This is when I wish I had eyes!
+bye     I'll burrow into the leyline fount. / Don't mistake me for a tsuchinoko, now!
+[ko]
+find    지맥이 여기서 볼록하게 부풀어 있구먼 / 눈이 없어도 훤히 보인다네
+get     음, 지맥의 은혜로구먼! / 내가 먹기 전이라 다행이야
+encount 으음, 맛없어 보이는 게 왔구먼! / 내 입이 열리기 전에 해치우게나!
+after   끄억…… 아니, 안 먹었다네? / 조금 깨문 것뿐이야
+skip    안 만지는 것도 현명하네 / 산의 것은 함부로 가져가는 게 아니지
+rail    히익, 지맥이 끊겼네! 아무것도 안 보여! / 눈이 없으면 이럴 때 곤란하구먼!
+bye     나는 용혈에 파고들겠네 / 츠치노코인 줄 알고 사진 찍지 말게나!
+[zh-Hans]
+find    地脉在这里鼓起来了。 / 老夫没有眼睛，也看得一清二楚。
+get     嗯，是地脉的恩惠！ / 幸好老夫还没吃掉它。
+encount 唔，来了些难吃的家伙！ / 趁老夫还没张嘴，赶紧收拾掉！
+after   嗝……不，老夫没吃哦？ / 只是咬了一小口。
+skip    不碰也很明智。 / 山里的东西，不可随便乱拿。
+rail    哇，地脉断了！什么都看不见！ / 没有眼睛，这种时候真麻烦！
+bye     老夫钻进龙穴了。 / 别把老夫错当成土龙拍照啊！
+[zh-Hant]
+find    地脈在這裡鼓起來了。 / 老夫沒有眼睛，也看得一清二楚。
+get     嗯，是地脈的恩惠！ / 幸好老夫還沒吃掉它。
+encount 唔，來了些難吃的傢伙！ / 趁老夫還沒張嘴，趕緊收拾掉！
+after   嗝……不，老夫沒吃喔？ / 只是咬了一小口。
+skip    不碰也很明智。 / 山裡的東西，不可隨便亂拿。
+rail    哇，地脈斷了！什麼都看不見！ / 沒有眼睛，這種時候真麻煩！
+bye     老夫鑽進龍穴了。 / 別把老夫錯當成土龍拍照啊！
+
+== 108 ヴィーヴル (Vouivre) ==
+[ja]
+find    あ、なんか光った！　宝石かも？ / あたしの瞳ほどじゃないけどねー
+get     へえ、いい輝きじゃん！ / 磨いたら、もっと光るかもよ？
+encount うわ、あたしの宝石狙いでしょ！ / 絶対渡さないし！　やっちゃって！
+after   あーびっくりした、宝石落とすとこだった / ……ちゃんとある？　よかったー
+skip    ふーん、キラキラに興味ないんだ / 珍しいねー、あんたって
+rail    わー、景色全部が宝石箱みたい！ / ……暗いから、ガーネット多めってカンジ？
+bye     じゃ、あたしは龍穴で水浴びしてくるね / 宝石外してる間は、近付いちゃダメだからね！
+[en]
+find    Oh, something sparkled! A gem, maybe? / Not as pretty as my eyes, though~
+get     Heh, that's a nice shine! / Polish it, and it might gleam even more.
+encount Ugh, they're after my gem! / No way I'm giving it up! Get 'em!
+after   Whew, I nearly dropped my gem! / ...It's still here? Thank goodness!
+skip    Hmm, sparkly things don't do it for you? / You're a rare one.
+rail    Wow, the whole view's like a jewelry box! / ...Kinda dark, so mostly garnets, I guess?
+bye     Well, I'm off to bathe at the fount. / My gem's off then, so NO coming near!
+[ko]
+find    아, 뭔가 빛났어! 보석일까? / 내 눈동자만큼은 아니지만
+get     와, 반짝임이 좋잖아! / 닦으면 더 빛날지도 몰라?
+encount 으악, 내 보석 노리는 거지! / 절대 안 줄 거야! 해치워 버려!
+after   아, 깜짝이야, 보석 떨어뜨릴 뻔했어 / ……제대로 있지? 다행이다
+skip    흐음, 반짝이는 거에 관심 없구나 / 너 참 별나네
+rail    와, 경치가 전부 보석함 같아! / ……어두우니까 가닛이 많은 느낌?
+bye     그럼 난 용혈에서 목욕하고 올게 / 보석 빼놓은 동안엔 다가오면 안 돼!
+[zh-Hans]
+find    啊，有东西闪了一下！会是宝石吗？ / 虽然比不上我的眼睛～
+get     哦，光泽不错嘛！ / 打磨一下说不定更闪哦？
+encount 呜哇，是冲着我的宝石来的吧！ / 绝对不给！快解决它们！
+after   啊，吓我一跳，宝石差点掉了。 / ……还在吧？太好了～
+skip    嗯～你对亮晶晶的东西没兴趣啊。 / 你还真少见～
+rail    哇，整片景色就像珠宝盒！ / ……有点暗，算是石榴石偏多？
+bye     那我去龙穴洗个澡。 / 我摘下宝石的时候，不许靠近哦！
+[zh-Hant]
+find    啊，有東西閃了一下！會是寶石嗎？ / 雖然比不上我的眼睛～
+get     喔，光澤不錯嘛！ / 打磨一下說不定更閃喔？
+encount 嗚哇，是衝著我的寶石來的吧！ / 絕對不給！快解決牠們！
+after   啊，嚇我一跳，寶石差點掉了。 / ……還在吧？太好了～
+skip    嗯～你對亮晶晶的東西沒興趣啊。 / 你還真少見～
+rail    哇，整片景色就像珠寶盒！ / ……有點暗，算是石榴石偏多？
+bye     那我去龍穴洗個澡。 / 我摘下寶石的時候，不許靠近喔！

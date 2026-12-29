@@ -1,0 +1,298 @@
+# 妖精 (Fairy) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 51 ティターニア (Titania) ==
+[ja]
+find    あら、花の陰に何か隠れているわ / まったく、パックの悪戯かしら？
+get     まあ、素敵な贈り物ね / オベロンにも、これくらいの気遣いが欲しいわ
+encount 失礼な悪魔ね！ / 女王の機嫌を損ねるとどうなるか、教えてあげて！
+after   もう……私、怒っていないわよ？ / ほら、空も晴れているでしょう？
+skip    見なくていいの？ / 妖精の贈り物は、朝には消えてしまうのに
+rail    まるで真夏の夜の夢ね…… / 目が覚めても、覚えていてちょうだいね
+bye     私は龍穴で、一足先に休ませてもらうわ / オベロンが来たら、留守だと言っておいて
+[en]
+find    Oh? Something's hiding behind the flowers. / Honestly, is this Puck's mischief?
+get     My, what a thoughtful gift. / If only Oberon had such consideration.
+encount What a rude demon! / Show it what comes of vexing a queen!
+after   Honestly... I'm not angry, all right? / See? The sky is still clear.
+skip    You won't look? / Fairy gifts vanish by morning, you know.
+rail    Just like a midsummer night's dream... / Do remember it once you wake.
+bye     I'll go rest at the leyline fount. / If Oberon comes by, tell him I'm out.
+[ko]
+find    어머, 꽃그늘에 뭔가 숨어 있네 / 정말, 퍽의 장난일까?
+get     어머, 멋진 선물이네 / 오베론도 이 정도 배려는 해 줬으면 좋겠어
+encount 무례한 악마네! / 여왕의 심기를 건드리면 어찌 되는지 알려 줘!
+after   정말…… 나, 화나지 않았어? / 봐, 하늘도 맑잖아?
+skip    안 봐도 괜찮아? / 요정의 선물은 아침이면 사라져 버리는데
+rail    마치 한여름 밤의 꿈 같네…… / 깨어나도 기억해 주렴
+bye     나는 용혈에서 먼저 쉬고 있을게 / 오베론이 오면 없다고 전해 줘
+[zh-Hans]
+find    哎呀，花丛后面藏着什么。 / 真是的，是浦克的恶作剧吗？
+get     哎呀，真是贴心的礼物。 / 真希望奥伯隆也能这么体贴。
+encount 真是无礼的恶魔！ / 告诉它惹恼女王会有什么下场！
+after   真是的……我没有生气哦？ / 你看，天空不是还很晴朗吗？
+skip    不看也行吗？ / 妖精的礼物，到早上就会消失呢。
+rail    就像仲夏夜之梦…… / 醒来之后，也要记得哦。
+bye     我先去龙穴休息了。 / 要是奥伯隆来了，就说我不在。
+[zh-Hant]
+find    哎呀，花叢後面藏著什麼。 / 真是的，是帕克的惡作劇嗎？
+get     哎呀，真是貼心的禮物。 / 真希望奧伯隆也能這麼體貼。
+encount 真是無禮的惡魔！ / 告訴牠惹惱女王會有什麼下場！
+after   真是的……我沒有生氣喔？ / 你看，天空不是還很晴朗嗎？
+skip    不看也行嗎？ / 妖精的禮物，到早上就會消失呢。
+rail    就像仲夏夜之夢…… / 醒來之後，也要記得喔。
+bye     我先去龍穴休息了。 / 要是奧伯隆來了，就說我不在。
+
+== 52 オベロン (Oberon) ==
+[ja]
+find    おや、パックに頼んだ品がこんな所に…… / すみませんが、確かめてもらえますか？
+get     おお、有能な方がいると助かりますな！ / 礼として、貴方が受け取ってください
+encount 不埒な悪魔め！ / 妖精王の庭を荒らすとは、許しませんぞ！
+after   パックの奴め、また花を取り違えたな…… / いや、お恥ずかしい所を見せました
+skip    先を急がれるのですね / では、余計な寄り道はやめておきましょう
+rail    これはいい、祭りの山車にしたいくらいだ！ / 妻も喜ぶでしょうな……たぶん
+bye     私は龍穴で、祭りの支度をしています / ティターニアには、真面目に働いていたと……
+[en]
+find    Oh? The thing I sent Puck for is here... / Pardon me, but would you check it?
+get     What a help to have someone capable! / Please, keep it as my thanks.
+encount Insolent demon! / You shall not despoil the Fairy King's land!
+after   That Puck mixed up the flowers again... / Ahem, forgive the embarrassing sight.
+skip    You are in a hurry, I see. / Then we shall make no needless detours.
+rail    Splendid, I'd like one as a festival float! / My wife would be pleased... I think.
+bye     I'll prepare our festival at the fount. / Tell Titania I was hard at work, please...
+[ko]
+find    이런, 퍽에게 부탁한 물건이 이런 곳에…… / 죄송하지만 확인해 주시겠습니까?
+get     오오, 유능한 분이 있으니 도움이 되는군요! / 답례로 당신이 받아 주십시오
+encount 괘씸한 악마 녀석! / 요정왕의 정원을 어지럽히다니 용서 못 합니다!
+after   퍽 녀석, 또 꽃을 착각했군…… / 이거, 부끄러운 모습을 보였습니다
+skip    길을 서두르시는군요 / 그럼 쓸데없는 샛길은 그만두지요
+rail    이거 좋군, 축제 수레로 쓰고 싶을 정도야! / 아내도 기뻐하겠지요…… 아마도
+bye     저는 용혈에서 축제 준비를 하겠습니다 / 티타니아에게는 성실히 일했다고……
+[zh-Hans]
+find    哎呀，托浦克取的东西怎么在这里…… / 不好意思，你能确认一下吗？
+get     哦哦，有能干的人真是帮大忙了！ / 作为谢礼，请你收下吧。
+encount 无礼的恶魔！ / 竟敢糟蹋妖精王的庭院，不可饶恕！
+after   浦克那家伙，又弄错花了…… / 哎，让你见笑了。
+skip    你急着赶路呢。 / 那就不绕多余的路了。
+rail    真不错，真想拿来当祭典的花车！ / 妻子也会高兴吧……大概。
+bye     我就在龙穴准备祭典。 / 请告诉缇坦妮雅，我一直在认真工作……
+[zh-Hant]
+find    哎呀，託帕克取的東西怎麼在這裡…… / 不好意思，您能確認一下嗎？
+get     喔喔，有能幹的人真是幫大忙了！ / 作為謝禮，請您收下吧。
+encount 無禮的惡魔！ / 竟敢糟蹋妖精王的庭院，不可饒恕！
+after   帕克那傢伙，又弄錯花了…… / 哎，讓您見笑了。
+skip    您急著趕路呢。 / 那就不繞多餘的路了。
+rail    真不錯，真想拿來當祭典的花車！ / 妻子也會高興吧……大概。
+bye     我就在龍穴準備祭典。 / 請告訴蒂妲妮亞，我一直在認真工作……
+
+== 53 シルキー (Silky) ==
+[ja]
+find    まあ、こんな所に落とし物が / 片付けませんと。確認をお願いしますね
+get     はい、綺麗になりました！ / 整理整頓は、心の整理ですよ
+encount あらあら、しつこい汚れが…… / ボキッと、お掃除いたしましょうね！
+after   ふぅ、すっきりしました！ / ……コホン。今の雄叫びは、お忘れください
+skip    見て見ぬふりですか？ / ホコリは、放っておくと溜まるのですよ？
+rail    線路に塵ひとつありませんね！ / どなたか存じませんが、良い仕事です
+bye     龍穴のお掃除をしてまいります / 脱いだものは、裏返しにしないでくださいね？
+[en]
+find    My, someone's left something lying about. / It must be tidied. Please check it.
+get     There, all neat and clean! / A tidy space makes for a tidy mind.
+encount Oh dear, what stubborn grime... / Let us clean it up with a nice SNAP!
+after   Phew, that felt wonderful! / ...Ahem. Do forget that battle cry just now.
+skip    Pretending not to see it? / Dust only piles up when ignored, you know.
+rail    Not a speck of dust on these rails! / Whoever they are, they do fine work.
+bye     I shall go clean the leyline fount. / Please don't leave your laundry inside out.
+[ko]
+find    어머, 이런 곳에 떨어진 물건이 / 정리해야겠네요. 확인 부탁드려요
+get     네, 깨끗해졌습니다! / 정리 정돈은 마음의 정리랍니다
+encount 어머나, 끈질긴 얼룩이…… / 뚝 하고 청소해 드릴게요!
+after   후우, 개운해졌습니다! / ……어흠. 방금 고함은 잊어 주세요
+skip    못 본 척하시는 건가요? / 먼지는 내버려 두면 쌓이는 법이랍니다?
+rail    선로에 먼지 하나 없네요! / 누구인지 모르지만 일을 참 잘하시네요
+bye     용혈 청소를 하고 오겠습니다 / 벗은 옷은 뒤집어 두지 말아 주세요?
+[zh-Hans]
+find    哎呀，这种地方有失物。 / 得收拾一下，请你确认。
+get     好了，变干净了！ / 整理房间，也是整理心灵哦。
+encount 哎呀呀，真是顽固的污渍…… / 让我咔嚓一声清扫掉吧！
+after   呼，真痛快！ / ……咳咳，刚才的吼声请你忘掉。
+skip    要视而不见吗？ / 灰尘放着不管可是会越积越多的哦？
+rail    轨道上一尘不染呢！ / 虽不知是哪位，活儿干得真好。
+bye     我去打扫龙穴了。 / 脱下的衣服，请不要里外翻着放哦？
+[zh-Hant]
+find    哎呀，這種地方有失物。 / 得收拾一下，請你確認。
+get     好了，變乾淨了！ / 整理房間，也是整理心靈喔。
+encount 哎呀呀，真是頑固的汙漬…… / 讓我喀嚓一聲清掃掉吧！
+after   呼，真痛快！ / ……咳咳，剛才的吼聲請你忘掉。
+skip    要視而不見嗎？ / 灰塵放著不管可是會越積越多的喔？
+rail    軌道上一塵不染呢！ / 雖不知是哪位，活兒幹得真好。
+bye     我去打掃龍穴了。 / 脫下的衣服，請不要裡外翻著放喔？
+
+== 54 セタンタ (Setanta) ==
+[ja]
+find    止まれ！　番犬の鼻が反応した！ / ここだ、ここを調べてくれ！
+get     よし、よく取ってきたな！ / ……いや、番犬は私の方だったか！
+encount 来たな、侵入者！ / 噛みついたら、離さんぞ！
+after   罠か！　だが勝ったのだから問題ない！ / 師匠には、叱られそうだがな……
+skip    見張りは私がしておく / 気が変わったら、いつでも言ってくれ！
+rail    おお、師匠の橋より爽快だ！ / こっちは、振り落とされる心配もないしな！
+bye     私は龍穴の番をしている！ / 怪しい奴が来たら、吠えて知らせるぞ！
+[en]
+find    Halt! My guard dog's nose is twitching! / Here, search right here!
+get     Good, nice fetch! / ...No, wait, I'm the hound here!
+encount Here they come, intruders! / Once I bite, I don't let go!
+after   A trap! But we won, so no harm done! / My teacher would scold me, though...
+skip    I'll keep watch over it. / If you change your mind, just say so!
+rail    Ha, more fun than my teacher's bridge! / And this one doesn't throw you off!
+bye     I'll stand guard at the leyline fount! / If anyone shady comes, I'll bark!
+[ko]
+find    멈춰라! 번견의 코가 반응했다! / 여기다, 여기를 조사해 줘!
+get     좋아, 잘 물어 왔다! / ……아니, 번견은 내 쪽이었나!
+encount 왔구나, 침입자! / 한번 물면 놓지 않는다!
+after   함정인가! 하지만 이겼으니 문제없다! / 스승님께는 혼날 것 같지만……
+skip    망은 내가 보고 있겠다 / 마음이 바뀌면 언제든 말해 줘!
+rail    오오, 스승님의 다리보다 상쾌하군! / 이쪽은 떨어질 걱정도 없고!
+bye     나는 용혈을 지키고 있겠다! / 수상한 녀석이 오면 짖어서 알리지!
+[zh-Hans]
+find    站住！看门犬的鼻子有反应了！ / 这里，快查查这里！
+get     好，捡得漂亮！ / ……不对，看门犬是我才对！
+encount 来了，入侵者！ / 一旦咬住，我可不会松口！
+after   是陷阱吗！但赢了就没问题！ / 虽然可能会被师父骂……
+skip    我来看守这里。 / 改变主意的话，随时告诉我！
+rail    哦哦，比师父的桥痛快多了！ / 而且不用担心被甩下去！
+bye     我去看守龙穴！ / 有可疑的家伙来，我就叫着通知你！
+[zh-Hant]
+find    站住！看門犬的鼻子有反應了！ / 這裡，快查查這裡！
+get     好，撿得漂亮！ / ……不對，看門犬是我才對！
+encount 來了，入侵者！ / 一旦咬住，我可不會鬆口！
+after   是陷阱嗎！但贏了就沒問題！ / 雖然可能會被師父罵……
+skip    我來看守這裡。 / 改變主意的話，隨時告訴我！
+rail    喔喔，比師父的橋痛快多了！ / 而且不用擔心被甩下去！
+bye     我去看守龍穴！ / 有可疑的傢伙來，我就叫著通知你！
+
+== 55 ケルピー (Kelpie) ==
+[ja]
+find    ぶるる～ん、蹄にコツンって当たった！ / なになに、沈没船とか？
+get     おっ、浮き上がってきたじゃーん！ / あたしの勘も、まだまだ沈んでないね～
+encount うわ、来た来た！ / 蹴っ飛ばして、水底に沈めちゃえ～！
+after   あー、毛並みが砂でバッサバサ…… / 水、水ちょうだ～い！
+skip    パスね、りょーかい！ / そういう潔さ、泳ぎにも大事だし～
+rail    えー、線路に負けるとかムカつくー！ / 今度、水上で勝負だからね！
+bye     じゃ、龍穴でひと泳ぎしてくるね～！ / ……乗せてあげよっか？　溺れても知らないけど！
+[en]
+find    Brrr, my hoof went clunk on something! / What is it, a sunken ship?
+get     Ooh, up it floats! / My hunches haven't sunk yet~
+encount Ugh, here they come! / Kick 'em down to the bottom~!
+after   Aww, my coat's all dry and sandy... / Water! Somebody get me water~!
+skip    A pass, then? Got it! / Knowing when to quit matters in swimming, too~
+rail    Ugh, losing to a RAIL ticks me off! / Next time, we race on water!
+bye     Well, I'm off for a swim at the fount~! / ...Want a ride? If you drown, not my fault!
+[ko]
+find    푸르릉~ 발굽에 툭 하고 닿았어! / 뭐야 뭐야, 침몰선?
+get     오, 떠올랐잖아! / 내 감도 아직 안 가라앉았네~
+encount 으악, 왔다 왔어! / 걷어차서 물밑에 가라앉혀 버려~!
+after   아, 털이 모래로 푸석푸석해…… / 물, 물 좀 줘~!
+skip    패스구나, 알겠어! / 그런 깔끔함, 헤엄칠 때도 중요하거든~
+rail    아, 선로한테 지다니 열받아! / 다음엔 물 위에서 승부야!
+bye     그럼 용혈에서 헤엄 한번 치고 올게~! / ……태워 줄까? 빠져도 난 모르지만!
+[zh-Hans]
+find    噗噜噜～蹄子碰到了什么！ / 什么什么，是沉船吗？
+get     哦，浮上来了嘛！ / 我的直觉还没沉下去呢～
+encount 呜哇，来了来了！ / 把它踢到水底去～！
+after   啊～毛都沾满沙子，乱糟糟的…… / 水，快给我水～！
+skip    不要了吗，收到！ / 这种干脆，对游泳也很重要哦～
+rail    诶～竟然输给轨道，好气哦！ / 下次在水上一决胜负！
+bye     那我去龙穴游一圈啦～！ / ……要载你吗？溺水了我可不管！
+[zh-Hant]
+find    噗嚕嚕～蹄子碰到了什麼！ / 什麼什麼，是沉船嗎？
+get     喔，浮上來了嘛！ / 我的直覺還沒沉下去呢～
+encount 嗚哇，來了來了！ / 把牠踢到水底去～！
+after   啊～毛都沾滿沙子，亂糟糟的…… / 水，快給我水～！
+skip    不要了嗎，收到！ / 這種乾脆，對游泳也很重要喔～
+rail    咦～竟然輸給軌道，好氣喔！ / 下次在水上一決勝負！
+bye     那我去龍穴游一圈囉～！ / ……要載你嗎？溺水了我可不管！
+
+== 56 ハイピクシー (High Pixie) ==
+[ja]
+find    はーい、異常発見でーす！ / 警護担当としては、見とかないとダメっしょ？
+get     おー、いいモン出たじゃん！ / これ、あたしのボーナスってことには……ならない？
+encount 敵襲、敵襲ー！ / もー、残業確定じゃんコレ！
+after   あー疲れた…… / ねえ、今のって危険手当とか出るやつ？
+skip    見ないの？　やった、仕事減ったー！ / ……じゃなくて、了解でーす
+rail    わー、これならハネ使わなくていいじゃん！ / ずーっとコレで通勤したいなー
+bye     んじゃ、あたしは定時なんで！ / 龍穴で待機してるから、用があったら呼んでよねー
+[en]
+find    Security here, reporting an anomaly! / As your guard, I kinda have to check it.
+get     Ooh, we got something nice! / Does this count as my bonus...? No?
+encount Enemies! Enemies! / Ugh, there goes my chance to clock out!
+after   Phew, I'm beat... / So, do I get hazard pay for that?
+skip    We're skipping it? Yes, less work! / ...I mean, roger that!
+rail    Wow, I don't even have to use my wings! / I wish I could commute like this every day.
+bye     Welp, my shift's over! / I'm on standby at the fount if you need me!
+[ko]
+find    네~ 이상 물체 발견했습니다! / 경호 담당으로선 봐 둬야겠지?
+get     오, 좋은 거 나왔잖아! / 이거 내 보너스로 치면…… 안 될까?
+encount 적이다, 적! / 아 정말, 야근 확정이잖아 이거!
+after   아, 피곤해…… / 저기, 방금 건 위험수당 나오는 거야?
+skip    안 봐? 앗싸, 일 줄었다! / ……가 아니라, 알겠습니다~
+rail    와, 이거면 날개 안 써도 되잖아! / 계속 이걸로 출퇴근하고 싶다~
+bye     그럼 난 퇴근 시간이라서! / 용혈에서 대기할 테니까 볼일 있으면 불러!
+[zh-Hans]
+find    是～发现异常！ / 作为护卫，总得检查一下吧？
+get     哦，出好东西了嘛！ / 这个能不能……算我的奖金？
+encount 敌袭，敌袭！ / 讨厌，这下肯定要加班了！
+after   啊，累死了…… / 喂，刚才那个有危险津贴吗？
+skip    不看吗？太好了，工作变少了！ / ……不对，收到～
+rail    哇，这样就不用扇翅膀了！ / 真想每天都坐这个上班啊～
+bye     那我到点下班啦！ / 我在龙穴待命，有事再叫我～
+[zh-Hant]
+find    是～發現異常！ / 作為護衛，總得檢查一下吧？
+get     喔，出好東西了嘛！ / 這個能不能……算我的獎金？
+encount 敵襲，敵襲！ / 討厭，這下肯定要加班了！
+after   啊，累死了…… / 喂，剛才那個有危險津貼嗎？
+skip    不看嗎？太好了，工作變少了！ / ……不對，收到～
+rail    哇，這樣就不用拍翅膀了！ / 真想每天都搭這個上班啊～
+bye     那我準時下班囉！ / 我在龍穴待命，有事再叫我～
+
+== 58 ジャックフロスト (Jack Frost) ==
+[ja]
+find    ヒーホー！ / ここに何かコオリついてる気がするホ！
+get     ピカピカのオタカラだホ！ / オイラのおかげだホー！
+encount ヒホッ！？ / オタカラじゃなくて悪魔だったホ！
+after   ヒヤッとしたホ…… / オイラはいつもヒエヒエだけどホ！
+skip    スルーするホ？ / キミってば、クールだホ……
+rail    マガツロだホ！ / ソリがあったらもっと楽しいホ！
+bye     もうお別れホ？ / とけずに龍穴で待ってるホー！
+[en]
+find    Hee-ho! Something's frozen / stiff right around here, ho!
+get     Treasure, ho! / And it's all thanks to me-hee!
+encount Hee-ho!? / That's no treasure, it's a demon, ho!
+after   That gave me the chills, ho... / Not that I'm ever warm, hee!
+skip    You're just gonna leave it, ho? / That's cold, even for me-hee...
+rail    It's a Magatsu Rail, ho! / It'd be even more fun with a sled, hee!
+bye     Time to go already, ho? / I'll try not to melt by the leyline fount!
+[ko]
+find    히호! / 여기 뭔가 꽁꽁 얼어 있는 것 같아호!
+get     보물 발견이다호! / 다 내 덕분이야호~!
+encount 히호!? / 보물이 아니라 악마였어호!
+after   등골이 서늘했어호…… / 난 원래 차갑지만호!
+skip    그냥 지나갈 거야호? / 너 정말 쿨하구나호……
+rail    마가츠로다호! / 썰매가 있으면 더 신날 텐데호!
+bye     벌써 헤어지는 거야호? / 안 녹고 용혈에서 기다릴게호~!
+[zh-Hans]
+find    嘻吼！ / 咱觉得这里冻着什么东西吼！
+get     发现宝贝了吼！ / 都是咱的功劳吼～！
+encount 嘻吼！？ / 不是宝贝，是恶魔吼！
+after   吓得咱浑身发冷吼…… / 虽然咱本来就冷冰冰的吼！
+skip    不看看就走吼？ / 你可真冷酷吼……
+rail    是祸径吼！ / 要是有雪橇就更好玩了吼！
+bye     这就要分开了吼？ / 咱会在龙穴等你，不会融化的吼～！
+[zh-Hant]
+find    嘻吼！ / 我覺得這裡冰著什麼東西吼！
+get     發現寶物了吼！ / 都是我的功勞吼～！
+encount 嘻吼！？ / 不是寶物，是惡魔吼！
+after   害我嚇得全身發冷吼…… / 雖然我本來就冷冰冰的吼！
+skip    你要直接走掉吼？ / 你還真冷酷吼……
+rail    是禍路吼！ / 如果有雪橇會更好玩吼！
+bye     要說再見了吼？ / 我會在龍穴等你，不會融化的吼～！

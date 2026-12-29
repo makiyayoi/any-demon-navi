@@ -1,0 +1,6 @@
+{
+  "id": "author.my-demons-lines",
+  "name": "Lines for my demons",
+  "version": "1.0.0",
+  "needs": { "makiyayoi.any-demon-navi": "1.0.0", "author.my-demons": "1.0.0" }
+}

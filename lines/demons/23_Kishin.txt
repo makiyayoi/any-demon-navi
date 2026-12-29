@@ -1,0 +1,298 @@
+# 鬼神 (Kishin) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 200 トール (Thor) ==
+[ja]
+find    地の下より、雷に応えるものがある！ / 掘れ！　迷うな！
+get     うむ、豪快なる一撃であった！ / 褒美は汝のものだ！
+encount 来たか！　蛇ではあるまいな！？ / 何であろうと、ミョルニルで叩き潰す！
+after   フン、小細工を！ / さては、ロキの仕業ではあるまいな……？
+skip    退くか！　潔し！ / 迷いなき決断は、雷の如く心地よい！
+rail    我が山羊の戦車にも劣らぬ速さよ！ / 雷鳴を轟かせて進もうぞ！
+bye     我は龍穴にて鉄槌を磨く！ / ミョルニルは……よし、ちゃんとあるな！
+[en]
+find    Something below answers my thunder! / Dig! Do not waver!
+get     Ha, a mighty stroke! / The prize is yours!
+encount They come! It is no serpent, is it!? / Whatever it is, Mjolnir shall crush it!
+after   Hmph, petty tricks! / This had better not be Loki's doing...
+skip    You withdraw! How bold! / A swift choice is as fine as lightning!
+rail    As swift as my goat-drawn chariot! / Let us advance to the roar of thunder!
+bye     I shall polish my hammer at the fount! / Mjolnir is... Good, still here!
+[ko]
+find    땅 밑에서 우레에 답하는 것이 있다! / 파라! 망설이지 마라!
+get     음, 호쾌한 일격이었다! / 포상은 그대의 것이다!
+encount 왔느냐! 설마 뱀은 아니겠지!? / 무엇이든 묠니르로 때려 부수겠다!
+after   흥, 잔재주를! / 설마 로키의 짓은 아니겠지……?
+skip    물러나는가! 깨끗하군! / 망설임 없는 결단은 우레처럼 기분 좋다!
+rail    내 염소 전차에도 뒤지지 않는 속도다! / 천둥을 울리며 나아가자!
+bye     나는 용혈에서 철퇴를 닦겠다! / 묠니르는…… 좋아, 제대로 있군!
+[zh-Hans]
+find    地下有东西在回应雷鸣！ / 挖吧！别犹豫！
+get     嗯，真是豪迈的一击！ / 奖赏归你所有！
+encount 来了吗！该不会是蛇吧！？ / 不管是什么，都用妙尔尼尔砸烂！
+after   哼，雕虫小技！ / 该不会是洛基搞的鬼吧……？
+skip    要撤退吗！干脆！ / 毫不犹豫的决断，像雷电一样痛快！
+rail    速度不逊于吾之山羊战车！ / 伴着雷鸣前进吧！
+bye     吾要在龙穴打磨铁锤！ / 妙尔尼尔……很好，还在！
+[zh-Hant]
+find    地下有東西在回應雷鳴！ / 挖吧！別猶豫！
+get     嗯，真是豪邁的一擊！ / 獎賞歸汝所有！
+encount 來了嗎！該不會是蛇吧！？ / 不管是什麼，都用妙爾尼爾砸爛！
+after   哼，雕蟲小技！ / 該不會是洛基搞的鬼吧……？
+skip    要撤退嗎！乾脆！ / 毫不猶豫的決斷，像雷電一樣痛快！
+rail    速度不輸給吾之山羊戰車！ / 伴著雷鳴前進吧！
+bye     吾要在龍穴打磨鐵鎚！ / 妙爾尼爾……很好，還在！
+
+== 202 アティス (Attis) ==
+[ja]
+find    松の根元のように、何かが眠っている / 君の手で、目覚めさせてくれ
+get     大地からの贈り物だ / 犠牲なく得られるのなら、それが一番いい
+encount 下がるんだ！ / 血を流す役目は、私が引き受けよう！
+after   君が無事でよかった…… / 私か？　春が来れば、また立ち上がるさ
+skip    そうか、眠らせておくのも優しさだな / 芽吹きの時は、まだ先なのだろう
+rail    風に、花の香りが混じっている…… / キュベレにも、この景色を届けたいな
+bye     冬の間、私は龍穴で眠ろう / 別れではない。春の前の、短い休みだ
+[en]
+find    Something sleeps, as if under a pine's roots. / Will you wake it with your hands?
+get     A gift from the earth. / It is best won without sacrifice.
+encount Get back! / If blood must be shed, let it be mine!
+after   I am glad you are safe... / Me? I shall rise again when spring comes.
+skip    Letting it sleep is a kindness, too. / It must not be time to sprout yet.
+rail    The wind carries the scent of flowers... / I wish Cybele could see this view.
+bye     I shall sleep at the fount for the winter. / Not a farewell. Only a rest before spring.
+[ko]
+find    소나무 뿌리 밑처럼 무언가 잠들어 있다 / 네 손으로 깨워 다오
+get     대지가 준 선물이다 / 희생 없이 얻을 수 있다면 그게 제일 좋지
+encount 물러서라! / 피 흘리는 역할은 내가 맡겠다!
+after   네가 무사해서 다행이다…… / 나 말인가? 봄이 오면 다시 일어설 거다
+skip    그래, 재워 두는 것도 다정함이겠지 / 싹틀 때는 아직 먼 모양이다
+rail    바람에 꽃향기가 섞여 있다…… / 키벨레에게도 이 풍경을 전하고 싶군
+bye     겨울 동안 나는 용혈에서 잠들겠다 / 이별이 아니다. 봄을 앞둔 짧은 휴식이다
+[zh-Hans]
+find    就像松树根下，有东西在沉睡。 / 用你的手唤醒它吧。
+get     这是大地的馈赠。 / 不用牺牲就能得到，再好不过。
+encount 退后！ / 流血的任务就交给我吧！
+after   你没事就好…… / 我吗？春天到来，我会再站起来的。
+skip    是啊，让它沉睡也是一种温柔。 / 离发芽的时节还早吧。
+rail    风里夹杂着花香…… / 真想让库柏勒也看看这片景色。
+bye     冬天里，我就在龙穴沉睡。 / 这不是离别，只是春天前的小憩。
+[zh-Hant]
+find    就像松樹根下，有東西在沉睡。 / 用你的手喚醒它吧。
+get     這是大地的餽贈。 / 不用犧牲就能得到，再好不過。
+encount 退後！ / 流血的任務就交給我吧！
+after   你沒事就好…… / 我嗎？春天到來，我會再站起來的。
+skip    是啊，讓它沉睡也是一種溫柔。 / 離發芽的時節還早吧。
+rail    風裡夾雜著花香…… / 真想讓西布莉也看看這片景色。
+bye     冬天裡，我就在龍穴沉睡。 / 這不是離別，只是春天前的小憩。
+
+== 203 ビシャモンテン (Bishamonten) ==
+[ja]
+find    福の気配がするぞ / ただし、掘るのはそなた自身だ！
+get     うむ、これぞ汗の対価！ / そなたの働きに、富は応えた
+encount 来たか、仏敵！ / 我が宝塔と戟にかけて、討ち果たすぞ！
+after   見事な戦いぶりであった！ / 戦勝の加護は、そなたと共にある
+skip    よいのか？ / 福は、己が手で掴むものぞ
+rail    北の守りも、空からならば一望よ！ / いざ参らん！
+bye     我は龍穴にて北方を守護せん / 武運を祈るぞ！
+[en]
+find    I sense good fortune here. / But you must dig for it yourself!
+get     Yes, the reward of honest sweat! / Wealth has answered your labor.
+encount So the foe has come! / By my pagoda and halberd, it shall fall!
+after   You fought splendidly! / The blessing of victory is with you.
+skip    Are you certain? / Fortune is seized by one's own hands.
+rail    From the sky, all the north lies in view! / Come, let us go!
+bye     I shall guard the north from the fount. / May fortune favor you in battle!
+[ko]
+find    복의 기척이 느껴진다 / 단, 파는 것은 그대 자신이다!
+get     음, 이것이야말로 땀의 대가! / 그대의 노력에 부가 응답했다
+encount 왔느냐, 불적! / 내 보탑과 극을 걸고 토벌하겠다!
+after   훌륭한 싸움이었다! / 승전의 가호는 그대와 함께한다
+skip    괜찮겠느냐? / 복은 제 손으로 붙잡는 것이다
+rail    북방의 수비도 하늘에서라면 한눈에 보이는군! / 자, 가자!
+bye     나는 용혈에서 북방을 수호하겠다 / 무운을 빈다!
+[zh-Hans]
+find    吾感到了福气。 / 不过，要由你亲自来挖！
+get     嗯，这正是汗水的回报！ / 财富回应了你的辛劳。
+encount 来了吗，佛敌！ / 吾以宝塔与戟起誓，定将其讨伐！
+after   战得漂亮！ / 胜利的加护与你同在。
+skip    这样好吗？ / 福气要靠自己的双手抓住。
+rail    从空中看，北方的守备一览无遗！ / 出发吧！
+bye     吾将在龙穴守护北方。 / 祝你武运昌隆！
+[zh-Hant]
+find    吾感到了福氣。 / 不過，要由你親自來挖！
+get     嗯，這正是汗水的回報！ / 財富回應了你的辛勞。
+encount 來了嗎，佛敵！ / 吾以寶塔與戟起誓，定將其討伐！
+after   戰得漂亮！ / 勝利的加護與你同在。
+skip    這樣好嗎？ / 福氣要靠自己的雙手抓住。
+rail    從空中看，北方的守備一覽無遺！ / 出發吧！
+bye     吾將在龍穴守護北方。 / 祝你武運昌隆！
+
+== 204 ジコクテン (Jikokuten) ==
+[ja]
+find    この地の守りに、綻びがある / そなたの目で確かめよ
+get     備えあれば憂いなし / そなたの懐に収めておくがよい
+encount 泰平を乱す者め！ / 東方の守護神が許さぬぞ！
+after   油断こそが、国を滅ぼす…… / 我も、そなたも、肝に銘じようぞ
+skip    無用な争いを避けるか / それもまた、安泰への道なり
+rail    領土を巡るには良き道よ / 見回りと参ろうぞ
+bye     我は龍穴にて東方を守護せん / 束の間の平穏に、油断するでないぞ
+[en]
+find    There is a gap in this land's defenses. / See it with your own eyes.
+get     Be prepared, and have no regrets. / Keep it close at hand.
+encount Disturber of the peace! / The guardian of the east forbids it!
+after   Carelessness is the ruin of nations... / Let us both take that to heart.
+skip    You avoid needless strife? / That, too, is a road to peace.
+rail    A fine road for patrolling the realm. / Let us make our rounds.
+bye     I shall guard the east from the fount. / Let not a moment's calm dull your guard.
+[ko]
+find    이 땅의 수비에 빈틈이 있다 / 그대의 눈으로 확인하라
+get     유비무환이다 / 그대의 품에 넣어 두도록 하라
+encount 태평을 어지럽히는 자여! / 동방의 수호신이 용서치 않겠다!
+after   방심이야말로 나라를 멸망시킨다…… / 나도 그대도 명심하도록 하자
+skip    쓸데없는 싸움을 피하는가 / 그 또한 평안으로 가는 길이다
+rail    영토를 돌아보기에 좋은 길이군 / 순찰을 나서자
+bye     나는 용혈에서 동방을 수호하겠다 / 잠깐의 평온에 방심하지 마라
+[zh-Hans]
+find    此地的守备有破绽。 / 用你的双眼确认吧。
+get     有备无患。 / 把它收入怀中吧。
+encount 扰乱太平之徒！ / 东方的守护神绝不允许！
+after   大意足以亡国…… / 吾与你都要铭记于心。
+skip    避开无谓的争斗吗。 / 那也是通往安宁之路。
+rail    很适合用来巡视领土。 / 我们去巡逻吧。
+bye     吾将在龙穴守护东方。 / 切勿因片刻的平静而松懈。
+[zh-Hant]
+find    此地的守備有破綻。 / 用你的雙眼確認吧。
+get     有備無患。 / 把它收入懷中吧。
+encount 擾亂太平之徒！ / 東方的守護神絕不允許！
+after   大意足以亡國…… / 吾與你都要銘記於心。
+skip    避開無謂的爭鬥嗎。 / 那也是通往安泰之路。
+rail    很適合用來巡視領土。 / 我們去巡邏吧。
+bye     吾將在龍穴守護東方。 / 切勿因片刻的平靜而鬆懈。
+
+== 205 コウモクテン (Koumokuten) ==
+[ja]
+find    我が目は見逃さぬ / そこに、何かが隠されておるぞ
+get     見よ、真実は常に足元にあり / そなたの学びとせよ
+encount 隠れても無駄だ、見えておる！ / 西方の守護神が裁いてくれよう！
+after   我が目が曇ったか…… / いや、これも教訓と記しておこう
+skip    見て見ぬふりをするか / 我が目は、それも見ておるぞ……
+rail    高みより見渡せる道か / 監視には、うってつけよ
+bye     我は龍穴にて西方を守護せん / 離れていようと、我は見ておるぞ
+[en]
+find    Nothing escapes my eyes. / Something is concealed there.
+get     See? Truth ever lies at your feet. / Learn from this.
+encount Hiding is futile. I see you! / The guardian of the west shall judge you!
+after   Were my eyes clouded...? / No, I shall record it as a lesson.
+skip    You feign not to see it? / My eyes see that as well...
+rail    A road with a commanding view. / Ideal for keeping watch.
+bye     I shall guard the west from the fount. / However far you go, I am watching.
+[ko]
+find    내 눈은 놓치지 않는다 / 그곳에 무언가 숨겨져 있다
+get     보라, 진실은 항상 발밑에 있다 / 그대의 배움으로 삼아라
+encount 숨어도 소용없다, 다 보인다! / 서방의 수호신이 심판해 주마!
+after   내 눈이 흐려졌나…… / 아니, 이 또한 교훈으로 기록해 두지
+skip    못 본 척하는 것인가 / 내 눈은 그것도 보고 있다……
+rail    높은 곳에서 내려다보는 길인가 / 감시에는 안성맞춤이군
+bye     나는 용혈에서 서방을 수호하겠다 / 떨어져 있어도 나는 보고 있다
+[zh-Hans]
+find    吾眼不会看漏。 / 那里藏着什么东西。
+get     看吧，真实总在脚下。 / 将它化为你的学识吧。
+encount 躲也没用，吾看得见！ / 西方的守护神来制裁你！
+after   吾眼蒙尘了吗…… / 不，就将此记为教训吧。
+skip    要视而不见吗。 / 这也在吾的眼中……
+rail    可以居高远眺的道路吗。 / 最适合用来监视了。
+bye     吾将在龙穴守护西方。 / 即使相隔遥远，吾也注视着你。
+[zh-Hant]
+find    吾眼不會看漏。 / 那裡藏著什麼東西。
+get     看吧，真實總在腳下。 / 將它化為你的學識吧。
+encount 躲也沒用，吾看得見！ / 西方的守護神來制裁你！
+after   吾眼蒙塵了嗎…… / 不，就將此記為教訓吧。
+skip    要視而不見嗎。 / 這也在吾的眼中……
+rail    可以居高遠眺的道路嗎。 / 最適合用來監視了。
+bye     吾將在龍穴守護西方。 / 即使相隔遙遠，吾也注視著你。
+
+== 206 ゾウチョウテン (Zouchouten) ==
+[ja]
+find    砂の下に、実りの兆しあり / 耕すが如く、掘ってみよ
+get     豊作である！ / 恵みに感謝し、受け取るがよい
+encount 作物を荒らす害獣め！ / 南方の守護神が刈り取ってくれよう！
+after   不作の年もあろう / だが、種を蒔き続けることが肝要だ
+skip    まだ熟しておらぬと見たか / 収穫の時を待つのも、また知恵よ
+rail    空より見る大地もまた良し…… / いずれ、緑に染めたいものだ
+bye     我は龍穴にて南方を守護せん / そなたの道に、豊かな実りあれ
+[en]
+find    Beneath the sand, signs of a harvest. / Dig, as though tilling a field.
+get     A bountiful crop! / Receive it, and give thanks.
+encount Vermin that spoils the crops! / The guardian of the south shall reap you!
+after   There are lean years, too. / What matters is to keep on sowing.
+skip    You judge it not yet ripe? / To await the harvest is also wisdom.
+rail    The land is fair from the sky, too... / Someday I would dye it green.
+bye     I shall guard the south from the fount. / May your road bear rich fruit.
+[ko]
+find    모래 아래에 결실의 조짐이 있다 / 밭을 갈듯이 파 보아라
+get     풍작이다! / 은혜에 감사하며 받도록 하라
+encount 작물을 망치는 해수 녀석! / 남방의 수호신이 베어 주마!
+after   흉작인 해도 있는 법 / 허나 씨를 계속 뿌리는 것이 중요하다
+skip    아직 여물지 않았다고 보았는가 / 수확의 때를 기다리는 것 또한 지혜다
+rail    하늘에서 보는 대지도 좋군…… / 언젠가 초록으로 물들이고 싶구나
+bye     나는 용혈에서 남방을 수호하겠다 / 그대의 길에 풍성한 결실이 있기를
+[zh-Hans]
+find    沙土之下，有丰收之兆。 / 像耕作一样挖挖看吧。
+get     大丰收！ / 心怀感激地收下吧。
+encount 糟蹋庄稼的害兽！ / 南方的守护神来收割你！
+after   总有歉收的年头。 / 但重要的是不断播种。
+skip    你认为它尚未成熟吗。 / 等待收获之时，亦是智慧。
+rail    从空中俯瞰大地也不错…… / 真想有朝一日将它染成绿色。
+bye     吾将在龙穴守护南方。 / 愿你的道路硕果累累。
+[zh-Hant]
+find    沙土之下，有豐收之兆。 / 像耕作一樣挖挖看吧。
+get     大豐收！ / 心懷感激地收下吧。
+encount 糟蹋農作物的害獸！ / 南方的守護神來收割你！
+after   總有歉收的年頭。 / 但重要的是不斷播種。
+skip    你認為它尚未成熟嗎。 / 等待收穫之時，亦是智慧。
+rail    從空中俯瞰大地也不錯…… / 真想有朝一日將它染成綠色。
+bye     吾將在龍穴守護南方。 / 願你的道路碩果纍纍。
+
+== 207 マリシテン (Marici) ==
+[ja]
+find    揺らめきの向こうに、何かがあります / ……幻かどうか、触れてみてください
+get     確かな手触りですね / 陽炎の私には、少し羨ましく思えます
+encount 敵には、私たちの姿は見えません / 今のうちに、討つのです！
+after   見えぬものに、惑わされましたね…… / いえ、惑わすのは私の役目ですのに
+skip    見えていても、触れぬ…… / それもまた、陽炎との正しい付き合い方です
+rail    暁に向かって、駆けているようですね / この先に、朝日が待っていますように
+bye     私の姿は消えますが、傍におりますよ / 夜が明ける頃、龍穴でお会いしましょう
+[en]
+find    Something lies beyond the shimmer. / ...Touch it, and see if it is an illusion.
+get     It is solid to the touch. / Being a mirage, I am a little envious.
+encount Our foes cannot see us. / Strike them down now!
+after   We were misled by the unseen... / How strange. That is usually my role.
+skip    Seen, yet left untouched... / The proper way to treat a mirage.
+rail    It is as though we race toward the dawn. / May the morning sun await us ahead.
+bye     I fade from sight, but I am ever near. / Let us meet at the fount as day breaks.
+[ko]
+find    아지랑이 너머에 무언가가 있습니다 / ……환상인지 아닌지 만져 보세요
+get     확실한 감촉이군요 / 아지랑이인 저로서는 조금 부럽습니다
+encount 적에게는 우리의 모습이 보이지 않습니다 / 지금 치는 것입니다!
+after   보이지 않는 것에 현혹되었군요…… / 아니, 현혹하는 것은 제 역할인데요
+skip    보이지만 만지지 않는다…… / 그 또한 아지랑이를 대하는 올바른 방법입니다
+rail    새벽을 향해 달리는 것 같군요 / 이 앞에 아침 해가 기다리고 있기를
+bye     제 모습은 사라지지만 곁에 있습니다 / 날이 밝을 무렵 용혈에서 만나지요
+[zh-Hans]
+find    摇曳的光影之后，有某样东西。 / ……请伸手触摸，看看是不是幻影。
+get     触感很真实呢。 / 身为阳炎的我，有些羡慕。
+encount 敌人看不见我们的身影。 / 趁现在将其讨伐！
+after   我们被无形之物迷惑了…… / 不，迷惑人明明是我的职责。
+skip    虽能看见，却不触碰…… / 这也是与阳炎相处的正确方式。
+rail    就像在奔向黎明一样。 / 愿前方有朝阳在等待。
+bye     我虽会消失，却仍在你身边。 / 天亮之时，在龙穴相见吧。
+[zh-Hant]
+find    搖曳的光影之後，有某樣東西。 / ……請伸手觸摸，看看是不是幻影。
+get     觸感很真實呢。 / 身為陽炎的我，有些羨慕。
+encount 敵人看不見我們的身影。 / 趁現在將其討伐！
+after   我們被無形之物迷惑了…… / 不，迷惑人明明是我的職責。
+skip    雖能看見，卻不觸碰…… / 這也是與陽炎相處的正確方式。
+rail    就像在奔向黎明一樣。 / 願前方有朝陽在等待。
+bye     我雖會消失，卻仍在你身邊。 / 天亮之時，在龍穴相見吧。

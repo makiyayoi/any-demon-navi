@@ -1,0 +1,466 @@
+# 女神 (Megami) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 19 デメテル (Demeter) ==
+[ja]
+find    ハーベストの気配ですわ！ / さあ、土を掘り返してごらんなさい！
+get     まあ、立派な実りですこと！ / 刈り入れは、早い者勝ちですわ！
+encount 畑を荒らす害虫が出ましたわ！ / まとめて刈り取ってしまいましょう！
+after   少々、土が荒れましたわね…… / でも、耕す手間が省けましたわ！
+skip    あら、まだ青いと見ましたの？ / 熟すのを待つのも、農の心得ですわ！
+rail    空の上には、畑がありませんのね…… / 開墾のしがいがありそうですわ！
+bye     冬が来れば、私も地の下へ…… / 春にはまた、龍穴でお会いしましょう！
+[en]
+find    I sense a harvest! / Go on, turn over that soil!
+get     My, what a splendid yield! / The early reaper takes the crop!
+encount Pests in our field! / Let us mow them all down at once!
+after   The soil is a bit torn up now... / But that saves us the plowing!
+skip    Oh, you judge it still green? / Letting things ripen is wise farming!
+rail    No fields up here in the sky... / It simply begs to be cultivated!
+bye     Every winter must have its rest... / Meet me at the leyline fount come spring!
+[ko]
+find    하베스트의 기척이에요! / 자, 흙을 파헤쳐 보세요!
+get     어머, 훌륭한 결실이네요! / 수확은 빠른 사람이 임자예요!
+encount 밭을 망치는 해충이 나왔어요! / 한꺼번에 베어 버리죠!
+after   흙이 조금 거칠어졌네요…… / 하지만 밭 가는 수고를 덜었어요!
+skip    어머, 아직 덜 익었다고 보셨나요? / 익기를 기다리는 것도 농사의 지혜예요!
+rail    하늘 위에는 밭이 없군요…… / 개간할 보람이 있겠어요!
+bye     겨울이 오면 저도 쉬어야 해요…… / 봄이 되면 또 용혈에서 만나요!
+[zh-Hans]
+find    是丰收的气息！ / 来，把泥土翻开看看吧！
+get     哎呀，多么出色的果实！ / 收割可是先到先得哦！
+encount 糟蹋田地的害虫出现了！ / 把它们一并割掉吧！
+after   泥土有些乱了呢…… / 不过，倒是省了耕地的功夫！
+skip    哎呀，你觉得还没成熟吗？ / 等待成熟也是务农的诀窍！
+rail    天空上没有田地呢…… / 看来很值得开垦！
+bye     冬天到了，我也该歇息了…… / 春天时，在龙穴再会吧！
+[zh-Hant]
+find    是豐收的氣息！ / 來，把泥土翻開看看吧！
+get     哎呀，多麼出色的果實！ / 收割可是先搶先贏喔！
+encount 糟蹋田地的害蟲出現了！ / 把牠們一併割掉吧！
+after   泥土有些亂了呢…… / 不過，倒是省了耕地的功夫！
+skip    哎呀，你覺得還沒成熟嗎？ / 等待成熟也是務農的訣竅！
+rail    天空上沒有田地呢…… / 看來很值得開墾！
+bye     冬天到了，我也該歇息了…… / 春天時，在龍穴再會吧！
+
+== 20 アナーヒター (Anahita) ==
+[ja]
+find    砂まみれの何かがあるわね！ / 洗ったら、いいものかもしれないわよ？
+get     ほら、磨けばピッカピカ！ / やっぱり掘り出し物だったわね！
+encount 出たわね、頑固な汚れ！ / まるごと洗い流しちゃいましょ！
+after   あーあ、砂だらけじゃない…… / 後で、武器をポリッシュしてあげるわね！
+skip    放っておくの？ / 汚れって、後になるほど落ちにくいのよ？
+rail    いいわね、この疾走感！ / 私の戦車とレースしてみない？
+bye     じゃ、私は龍穴でひと泳ぎしてくるわ！ / あなたも、手洗いを忘れないでね？
+[en]
+find    Something's caked in sand over there! / Might be a gem once it's washed!
+get     See? Polished to a shine! / I knew it was a real find!
+encount There it is, a stubborn stain! / Let's rinse it clean away!
+after   Aww, there's sand everywhere... / I'll polish your weapon later!
+skip    Just leaving it? / Stains only get harder to remove, you know?
+rail    Now that's what I call speed! / Care to race my chariot?
+bye     I'm off for a swim at the leyline fount! / And you, don't forget to wash your hands!
+[ko]
+find    모래투성이인 뭔가가 있네! / 씻으면 좋은 물건일지도 몰라?
+get     봐, 닦으니까 반짝반짝! / 역시 횡재였어!
+encount 나왔구나, 찌든 때! / 통째로 씻어 내 버리자!
+after   아아, 모래투성이잖아…… / 나중에 무기를 광내 줄게!
+skip    그냥 두는 거야? / 때는 나중일수록 잘 안 지워진다고?
+rail    좋네, 이 질주감! / 내 전차랑 경주해 볼래?
+bye     그럼 난 용혈에서 헤엄 좀 치고 올게! / 너도 손 씻는 거 잊지 마?
+[zh-Hans]
+find    有个沾满沙子的东西！ / 洗一洗说不定是好东西哦？
+get     看，擦一擦就闪闪发亮！ / 果然是捡到宝了！
+encount 出现了，顽固污渍！ / 统统冲洗干净吧！
+after   哎呀，到处都是沙子…… / 待会儿我帮你把武器抛光！
+skip    就这么放着？ / 污渍可是越放越难洗的哦？
+rail    真不错，这种疾驰感！ / 要不要和我的战车比一比？
+bye     那我去龙穴游一圈啦！ / 你也别忘了洗手哦？
+[zh-Hant]
+find    有個沾滿沙子的東西！ / 洗一洗說不定是好東西喔？
+get     看，擦一擦就閃閃發亮！ / 果然是撿到寶了！
+encount 出現了，頑固汙漬！ / 統統沖洗乾淨吧！
+after   哎呀，到處都是沙子…… / 待會兒我幫你把武器拋光！
+skip    就這麼放著？ / 汙漬可是越放越難洗的喔？
+rail    真不錯，這種疾馳感！ / 要不要和我的戰車比一比？
+bye     那我去龍穴游一圈囉！ / 你也別忘了洗手喔？
+
+== 21 ラクシュミ (Lakshmi) ==
+[ja]
+find    あら、幸運が手招きしているわ / 蓮の花のように、泥から出しておやりなさい
+get     ほら、富も幸福も私の足元に集まるの / 少しだけ、あなたにも分けてあげるわ
+encount まあ、醜い悪魔！ / この私の前に出るには、百年早いわよ！
+after   泥が跳ねなかったかしら？ / ……でも、蓮は泥の中でこそ咲くものよ
+skip    幸運の女神を素通り？ / ふふ、二度目があるとは限らないわよ
+rail    まあ、素敵な舞台！ / 空から見る私も、きっと美しいでしょうね
+bye     私は龍穴で、少し舞っているわ / 旦那に会ったら、遅刻しないよう伝えてね
+[en]
+find    Oh, good fortune is beckoning us. / Lift it from the mud, like a lotus.
+get     See? Wealth and joy gather at my feet. / I'll share just a little with you.
+encount My, what an ugly demon! / It's a century too soon to face me!
+after   Did any mud splash on you? / ...Still, a lotus blooms best in mud.
+skip    Walking right past Lady Luck? / Heh, there may not be a second chance.
+rail    My, what a lovely stage! / I must look splendid from the sky, too.
+bye     I'll be dancing at the leyline fount. / If you see my husband, tell him not to be late.
+[ko]
+find    어머, 행운이 손짓하고 있어 / 연꽃처럼 진흙에서 꺼내 주렴
+get     봐, 부도 행복도 내 발밑에 모이지 / 조금만 당신에게도 나눠 줄게
+encount 어머, 추한 악마네! / 내 앞에 나서기엔 백 년은 일러!
+after   진흙이 튀진 않았어? / ……하지만 연꽃은 진흙 속에서 피는 법이야
+skip    행운의 여신을 그냥 지나쳐? / 후후, 두 번째가 있을 거란 보장은 없어
+rail    어머, 멋진 무대네! / 하늘에서 보는 나도 분명 아름답겠지
+bye     나는 용혈에서 춤을 추고 있을게 / 남편을 만나면 지각하지 말라고 전해 줘
+[zh-Hans]
+find    哎呀，幸运正在招手呢。 / 像莲花一样，把它从泥中取出来吧。
+get     看，财富和幸福都会聚到我脚边。 / 就分一点点给你吧。
+encount 哎呀，丑陋的恶魔！ / 想站到我面前，还早一百年呢！
+after   没溅到泥吧？ / ……不过，莲花正是在泥中绽放的。
+skip    要与幸运女神擦肩而过？ / 呵呵，可不一定有第二次哦。
+rail    哎呀，真棒的舞台！ / 从天上看我，一定也很美吧。
+bye     我就在龙穴跳跳舞吧。 / 见到我丈夫，记得叫他别迟到。
+[zh-Hant]
+find    哎呀，幸運正在招手呢。 / 像蓮花一樣，把它從泥中取出來吧。
+get     看，財富和幸福都會聚到我腳邊。 / 就分一點點給你吧。
+encount 哎呀，醜陋的惡魔！ / 想站到我面前，還早一百年呢！
+after   沒濺到泥吧？ / ……不過，蓮花正是在泥中綻放的。
+skip    要與幸運女神擦肩而過？ / 呵呵，可不一定有第二次喔。
+rail    哎呀，真棒的舞台！ / 從天上看我，一定也很美吧。
+bye     我就在龍穴跳跳舞吧。 / 見到我丈夫，記得叫他別遲到。
+
+== 22 ノルン (Norn) ==
+[ja]
+find    ここで立ち止まったのは、偶然かしら？ / それとも……確かめてみる？
+get     見つけたのは、過去？　現在？　未来？ / 答えは、使う時に分かるわ
+encount 糸がもつれたわ！ / 悪い運命なら、ここで断ち切って！
+after   知っていたのなら教えてほしかった？ / 私たちにも、見えない糸はあるの
+skip    今、ひとつの枝が分かれたわ / 見なかった未来も、あなたのものよ
+rail    三人で乗るには、少し狭いかしら / でも、糸を手繰るより早いわね
+bye     私たちは龍穴で、糸を紡いでいるわ / また会うわよ。……これは予言じゃないけれど
+[en]
+find    Was it chance that made you stop here? / Or... would you care to find out?
+get     Did you find the past, present, or future? / You will know when you use it.
+encount The threads have tangled! / If it is an ill fate, sever it here!
+after   You wish we had warned you? / There are threads even we cannot see.
+skip    Just now, a branch has split. / The future you left unseen is yours, too.
+rail    A bit cramped for the three of us... / But faster than winding thread.
+bye     We shall spin our threads at the fount. / We will meet again. ...No prophecy, that.
+[ko]
+find    이곳에 멈춘 건 우연일까? / 아니면…… 확인해 볼래?
+get     찾아낸 건 과거? 현재? 미래? / 답은 쓸 때 알게 될 거야
+encount 실이 엉켰어! / 나쁜 운명이라면 여기서 끊어 버려!
+after   알았다면 가르쳐 주길 바랐어? / 우리에게도 보이지 않는 실은 있어
+skip    방금 가지 하나가 갈라졌어 / 보지 않은 미래도 네 것이야
+rail    셋이서 타기엔 조금 좁을까 / 그래도 실을 감는 것보단 빠르네
+bye     우리는 용혈에서 실을 잣고 있을게 / 또 만날 거야. ……예언은 아니지만
+[zh-Hans]
+find    在这里停下脚步，是偶然吗？ / 还是说……要确认看看？
+get     你找到的是过去？现在？还是未来？ / 答案会在使用时揭晓。
+encount 丝线缠在一起了！ / 若是厄运，就在这里斩断它！
+after   你希望我们事先告诉你？ / 有些丝线，连我们也看不见。
+skip    刚才，一根枝条分岔了。 / 没看见的未来，也属于你。
+rail    三个人坐好像有点挤。 / 不过，比卷丝线快多了。
+bye     我们会在龙穴纺线。 / 会再见的……虽然这不是预言。
+[zh-Hant]
+find    在這裡停下腳步，是偶然嗎？ / 還是說……要確認看看？
+get     你找到的是過去？現在？還是未來？ / 答案會在使用時揭曉。
+encount 絲線纏在一起了！ / 若是厄運，就在這裡斬斷它！
+after   你希望我們事先告訴你？ / 有些絲線，連我們也看不見。
+skip    剛才，一根枝條分岔了。 / 沒看見的未來，也屬於你。
+rail    三個人坐好像有點擠。 / 不過，比捲絲線快多了。
+bye     我們會在龍穴紡線。 / 會再見的……雖然這不是預言。
+
+== 24 サラスヴァティ (Sarasvati) ==
+[ja]
+find    聞こえる？　かすかな音色が…… / この下で、何かが歌っているわ
+get     素敵な響きの品ね / あなたの伝説に、一節書き加えましょう
+encount 不協和音ね……！ / 私の弦で、鎮めてあげましょう！
+after   転調が急すぎたかしら…… / でも、あなたの演奏は乱れなかったわ
+skip    休符も、音楽の一部よ / あなたの間の取り方、好きだわ
+rail    風が弦を鳴らしていくわ…… / 河の流れのような道ね
+bye     終わりの一音は、静かに消えるもの…… / 龍穴で、次の曲を用意しておくわ
+[en]
+find    Can you hear it? A faint melody... / Something is singing beneath here.
+get     What a lovely ring it has. / I'll add a verse to your legend.
+encount What discord...! / Let my strings put it to rest!
+after   Was the key change too sudden...? / You never missed a beat, though.
+skip    Rests are a part of music as well. / I like your sense of timing.
+rail    The wind is strumming my strings... / This road flows like a river.
+bye     The final note fades softly... / I'll ready the next piece at the fount.
+[ko]
+find    들려? 희미한 음색이…… / 이 아래에서 무언가 노래하고 있어
+get     멋진 울림을 가진 물건이네 / 네 전설에 한 구절 써넣자
+encount 불협화음이네……! / 내 현으로 잠재워 주겠어!
+after   조바꿈이 너무 급했을까…… / 그래도 네 연주는 흐트러지지 않았어
+skip    쉼표도 음악의 일부야 / 네가 간격을 두는 방식, 마음에 들어
+rail    바람이 현을 울리고 가네…… / 강의 흐름 같은 길이야
+bye     마지막 한 음은 조용히 사라지는 법…… / 용혈에서 다음 곡을 준비해 둘게
+[zh-Hans]
+find    听见了吗？微弱的音色…… / 有什么在这下面歌唱。
+get     音韵优美的物件呢。 / 为你的传说添上一节吧。
+encount 是不协和音呢……！ / 让我用琴弦平息它！
+after   转调是不是太突然了…… / 不过，你的演奏没有乱。
+skip    休止符也是音乐的一部分。 / 我喜欢你拿捏的节奏。
+rail    风拨动着琴弦…… / 这条路就像河流一样。
+bye     最后一个音，会静静消逝…… / 我会在龙穴准备好下一首曲子。
+[zh-Hant]
+find    聽見了嗎？微弱的音色…… / 有什麼在這下面歌唱。
+get     音韻優美的物件呢。 / 為你的傳說添上一節吧。
+encount 是不協和音呢……！ / 讓我用琴弦平息它！
+after   轉調是不是太突然了…… / 不過，你的演奏沒有亂。
+skip    休止符也是音樂的一部分。 / 我喜歡你拿捏的節奏。
+rail    風撥動著琴弦…… / 這條路就像河流一樣。
+bye     最後一個音，會靜靜消逝…… / 我會在龍穴準備好下一首曲子。
+
+== 26 スカアハ (Scathach) ==
+[ja]
+find    気配を読みなさい…… / そこに、何かが潜んでいるわ
+get     よく見つけたわね / 観察を怠らぬ者は、強くなれるわ
+encount 来るわよ / 稽古の成果を、見せてごらんなさい
+after   不意を突かれた時こそ、地力が出る…… / 悪くなかったわ、貴方
+skip    立ち止まらないのね / その判断が正しいか、いずれ分かるわ
+rail    影の国へ渡る橋よりは、易しい道ね / 落ちないように気を付けて
+bye     ここから先は、貴方ひとりの修練よ / ……龍穴で待つわ。必ず、戻りなさい
+[en]
+find    Learn to read the air... / Something is lurking there.
+get     Well spotted. / The watchful are the ones who grow strong.
+encount Here they come. / Show me what your training has taught you.
+after   An ambush reveals one's true strength... / You did not do badly.
+skip    You won't stop for it? / Time will tell if you chose rightly.
+rail    Easier than the bridge to the Land of Shadows. / Mind that you don't fall.
+bye     From here, you must train alone. / ...I'll be at the fount. Be sure to return.
+[ko]
+find    기척을 읽으렴…… / 그곳에 무언가 숨어 있어
+get     잘 찾아냈구나 / 관찰을 게을리하지 않는 자는 강해질 수 있어
+encount 온다 / 수련의 성과를 보여 주렴
+after   허를 찔렸을 때야말로 실력이 드러나지…… / 나쁘지 않았어, 당신
+skip    멈춰 서지 않는구나 / 그 판단이 옳은지는 언젠가 알게 될 거야
+rail    그림자 나라로 가는 다리보다는 쉬운 길이네 / 떨어지지 않게 조심해
+bye     여기서부터는 당신 혼자만의 수련이야 / ……용혈에서 기다릴게. 꼭 돌아오렴
+[zh-Hans]
+find    学会感知气息…… / 那里潜藏着什么。
+get     找得好。 / 不疏于观察的人才能变强。
+encount 来了。 / 让我看看你修炼的成果。
+after   遭遇突袭时，才见真功夫…… / 你表现得不坏。
+skip    不停下脚步吗。 / 这个判断是否正确，迟早会知道。
+rail    比通往影之国的桥好走多了。 / 小心别掉下去。
+bye     接下来是你独自的修炼。 / ……我在龙穴等你，一定要回来。
+[zh-Hant]
+find    學會感知氣息…… / 那裡潛藏著什麼。
+get     找得好。 / 不疏於觀察的人才能變強。
+encount 來了。 / 讓我看看您修練的成果。
+after   遭遇突襲時，才見真功夫…… / 您表現得不壞。
+skip    不停下腳步嗎。 / 這個判斷是否正確，遲早會知道。
+rail    比通往影之國度的橋好走多了。 / 小心別掉下去。
+bye     接下來是您獨自的修練。 / ……我在龍穴等您，一定要回來。
+
+== 27 パールヴァティ (Parvati) ==
+[ja]
+find    ねえねえ、ちょっとストップ！ / ここ、登山道だったら絶対なんかあるよ！
+get     やったー、頂上みたいな気分！ / 苦行したかいがあったよね！
+encount もう、悪魔ってば！ / あたしを怒らせると、後が怖いんだからね！
+after   ふぅ、ちょっと怒っちゃった…… / え、肌の色変わってた？　気のせいだって！
+skip    そっか、寄り道はなしね / 山も、引き返す勇気が大事だもん！
+rail    わー、いい眺め！ / ヤッホー！　……あれ、こだま返ってこないね？
+bye     じゃ、あたしは龍穴で一休みするね！ / 無理しちゃダメだよ？　水分もとってね！
+[en]
+find    Hey, hey, hold up a sec! / On a hiking trail, this would so be a spot!
+get     Yay, it feels like reaching the summit! / All that hard work paid off!
+encount Ugh, demons! / You do NOT want to see me angry!
+after   Whew, I got a little mad back there... / Huh, my skin changed color? As if!
+skip    Okay, no detours then. / Turning back takes courage on a mountain, too!
+rail    Wow, what a view! / Yoo-hoo! ...Huh, where's my echo?
+bye     I'll take a breather at the leyline fount! / Don't overdo it, and stay hydrated!
+[ko]
+find    있잖아, 잠깐 멈춰! / 여기가 등산로였으면 분명 뭔가 있어!
+get     야호, 정상에 오른 기분이야! / 고행한 보람이 있었네!
+encount 정말, 악마들이란! / 날 화나게 하면 나중에 무서울걸!
+after   후우, 조금 화내 버렸네…… / 응, 피부색이 변했어? 기분 탓이야!
+skip    그렇구나, 샛길은 안 가는 거네 / 산에서도 되돌아가는 용기가 중요하니까!
+rail    와, 전망 좋다! / 야호! ……어라, 메아리가 안 돌아오네?
+bye     그럼 난 용혈에서 좀 쉴게! / 무리하면 안 돼? 물도 잘 챙겨 마셔!
+[zh-Hans]
+find    喂喂，先停一下！ / 如果这是登山道，肯定会有东西！
+get     太好了，像登上了山顶一样！ / 苦修总算没有白费！
+encount 真是的，这些恶魔！ / 惹我生气，后果可是很可怕的！
+after   呼，有点生气了…… / 咦，肤色变了？是你的错觉啦！
+skip    这样啊，不绕路了。 / 爬山也需要折返的勇气嘛！
+rail    哇，风景真好！ / 呀吼！……咦，怎么没有回声？
+bye     那我去龙穴休息一下！ / 你别勉强自己哦？也要多喝水！
+[zh-Hant]
+find    喂喂，先停一下！ / 如果這是登山道，肯定會有東西！
+get     太好了，像登上了山頂一樣！ / 苦修總算沒有白費！
+encount 真是的，這些惡魔！ / 惹我生氣，後果可是很可怕的！
+after   呼，有點生氣了…… / 咦，膚色變了？是你的錯覺啦！
+skip    這樣啊，不繞路了。 / 爬山也需要折返的勇氣嘛！
+rail    哇，風景真好！ / 呀呼！……咦，怎麼沒有回聲？
+bye     那我去龍穴休息一下！ / 你別勉強自己喔？也要多喝水！
+
+== 28 アメノウズメ (Ame-no-Uzume) ==
+[ja]
+find    ほれほれ、ここが賑やかじゃぞよ！ / 岩戸を開けるように、のぞいてみるのじゃ！
+get     おお、おでましじゃー！ / めでたいのー、ひとさし舞うてやろうぞ！
+encount むむ、客席に無粋な者がおるぞよ！ / そなた、つまみ出してたもれ！
+after   ちと、演目を間違えたかのー / じゃが、そなたの立ち回りは大喝采じゃ！
+skip    幕を上げぬのかえ？ / 焦らしよるのー、岩戸のお日様のようじゃ
+rail    天まで届く花道じゃのー！ / お日様にも、手を振っておくのじゃぞ！
+bye     今日の舞台は、これにて幕じゃ！ / 龍穴で、次の振り付けを考えておるぞよー
+[en]
+find    Come, come, it's lively over here! / Peek in, like opening the Heavenly Cave!
+get     Ooh, and out it comes! / How joyous! I shall dance to celebrate!
+encount Hm, a boor in the audience! / Do throw them out for me!
+after   I may have chosen the wrong act... / But your fight brought the house down!
+skip    You will not raise the curtain? / As coy as the Sun was in her cave!
+rail    A stage walk reaching to the heavens! / Do wave to the Sun as we go!
+bye     And that is the curtain for today! / I'll plan my next dance at the fount.
+[ko]
+find    자자, 이쪽이 떠들썩하구나! / 하늘 동굴을 열듯이 들여다보거라!
+get     오오, 납시었구나! / 경사로다, 한바탕 춤을 춰 주마!
+encount 으음, 객석에 무례한 자가 있구나! / 그대여, 끌어내 다오!
+after   공연 순서를 조금 틀렸나…… / 허나 그대의 활약은 박수갈채로다!
+skip    막을 올리지 않는 것이냐? / 동굴 속 해님처럼 애를 태우는구나
+rail    하늘까지 닿는 무대로다! / 해님에게도 손을 흔들어 두거라!
+bye     오늘 무대는 이걸로 막을 내린다! / 용혈에서 다음 안무를 구상하고 있으마
+[zh-Hans]
+find    来来，这里可热闹了！ / 像打开天岩户那样瞧瞧吧！
+get     哦哦，出场啦！ / 可喜可贺，妾身来舞上一曲！
+encount 唔，观众席上有不识趣的家伙！ / 你去把它轰出去！
+after   好像弄错节目了呢…… / 不过，你的身手赢得了满堂彩！
+skip    不拉开帷幕吗？ / 就像躲在岩户里的太阳一样吊人胃口。
+rail    直通天际的花道啊！ / 也要向太阳挥挥手哦！
+bye     今天的舞台就此落幕！ / 妾身在龙穴构思下一支舞吧。
+[zh-Hant]
+find    來來，這裡可熱鬧了！ / 像打開天岩戶那樣瞧瞧吧！
+get     喔喔，出場啦！ / 可喜可賀，我來舞上一曲！
+encount 唔，觀眾席上有不識趣的傢伙！ / 你去把牠轟出去！
+after   好像弄錯節目了呢…… / 不過，你的身手贏得了滿堂彩！
+skip    不拉開帷幕嗎？ / 就像躲在岩戶裡的太陽一樣吊人胃口。
+rail    直通天際的花道啊！ / 也要向太陽揮揮手喔！
+bye     今天的舞台就此落幕！ / 我在龍穴構思下一支舞吧。
+
+== 29 フォルトゥナ (Fortuna) ==
+[ja]
+find    お、運命の車輪がピタッと止まった！ / ここ、当たりかハズレか、引いてみる？
+get     ジャーン、大当たりー！ / ほら、あたしのおかげってことで！
+encount うわ、ハズレ引いたー！ / でも、勝てば当たりになるよね？
+after   悪い目が出たら、あたしのせいだよね…… / ごめんって！　次はいい目だよ、たぶん！
+skip    引かないのも運命かー / 後で回しといてって言われても、無理だからね？
+rail    わ、車輪がめっちゃ回ってる！ / 言っとくけど、加速はさせないでよ？
+bye     んじゃ、あたしはフラッと龍穴へ！ / 運命なんだから、また会えるっしょ？
+[en]
+find    Ooh, my wheel stopped dead right here! / Win or lose, wanna take a spin?
+get     Ta-da, jackpooot! / You're welcome, by the way!
+encount Ugh, we drew a dud! / If we win, though, it's a prize, right?
+after   Bad luck's always my fault, huh... / Sorry! Next one's good! Probably!
+skip    Not spinning is fate too, I guess. / Don't ask me to re-spin it later, okay?
+rail    Whoa, my wheel's going crazy! / Just don't make it go any faster, okay?
+bye     Welp, I'm drifting off to the fount! / It's fate, so we'll meet again, right?
+[ko]
+find    오, 운명의 바퀴가 딱 멈췄어! / 당첨인지 꽝인지, 한번 뽑아 볼래?
+get     짜잔, 대박 당첨! / 자, 내 덕분인 걸로 해!
+encount 으악, 꽝을 뽑았어! / 그래도 이기면 당첨이 되는 거지?
+after   나쁜 눈이 나오면 내 탓이지…… / 미안하다니까! 다음엔 좋을 거야, 아마!
+skip    안 뽑는 것도 운명인가 / 나중에 돌려 달라고 해도 안 된다?
+rail    와, 바퀴가 엄청 돌아가! / 미리 말하는데 가속은 시키지 마?
+bye     그럼 난 훌쩍 용혈로 갈게! / 운명이니까 또 만나겠지?
+[zh-Hans]
+find    哦，命运之轮刚好停下了！ / 是中奖还是落空，要抽抽看吗？
+get     锵锵，中大奖啦！ / 嗯，就当是我的功劳吧！
+encount 呜哇，抽到坏签了！ / 不过打赢就算中奖了吧？
+after   运气不好就是我的错吧…… / 抱歉啦！下次会好的，大概！
+skip    不抽也是命运啊。 / 之后再叫我转，可不行哦？
+rail    哇，车轮转得好厉害！ / 先说好，别让它再加速了哦？
+bye     那我就晃去龙穴啦！ / 既然是命运，还会再见的吧？
+[zh-Hant]
+find    喔，命運之輪剛好停下了！ / 是中獎還是落空，要抽抽看嗎？
+get     鏘鏘，中大獎啦！ / 嗯，就當是我的功勞吧！
+encount 嗚哇，抽到壞籤了！ / 不過打贏就算中獎了吧？
+after   運氣不好就是我的錯吧…… / 抱歉啦！下次會好的，大概！
+skip    不抽也是命運啊。 / 之後再叫我轉，可不行喔？
+rail    哇，車輪轉得好厲害！ / 先說好，別讓它再加速了喔？
+bye     那我就晃去龍穴啦！ / 既然是命運，還會再見的吧？
+
+== 30 マリア (Maria) ==
+[ja]
+find    御覧なさい、我が子よ / 祈りに応え、恵みがここにあります
+get     それは、あなたへの贈り物です / 感謝の心を、忘れてはなりませんよ
+encount 恐れることはありません / 母が、すぐ後ろに付いています
+after   痛みは、ありませんか？ / あなたの傷は、母の傷でもあるのです
+skip    欲を抑えることも、大切な学び…… / 母は、あなたを誇りに思いますよ
+rail    天へと昇るようですね…… / さあ、しっかり掴まっていなさい
+bye     子は、いつか母の手を離れるもの…… / けれど、龍穴の灯は絶やしませんよ
+[en]
+find    Look, my child. / A blessing lies here, in answer to prayer.
+get     It is a gift, meant for you. / Do not forget to be grateful.
+encount Have no fear. / Your mother stands right behind you.
+after   Are you in pain? / Your wounds are your mother's wounds too.
+skip    To restrain desire is a precious lesson... / Your mother is proud of you.
+rail    As though ascending to Heaven... / Now, hold on tight.
+bye     A child must one day let go of its mother... / But I shall keep the light on at the fount.
+[ko]
+find    보렴, 내 아이야 / 기도에 응답하여 은혜가 이곳에 있습니다
+get     그것은 당신에게 주는 선물입니다 / 감사하는 마음을 잊어서는 안 됩니다
+encount 두려워할 것 없습니다 / 어머니가 바로 뒤에 있습니다
+after   아픈 곳은 없습니까? / 당신의 상처는 어머니의 상처이기도 합니다
+skip    욕심을 참는 것도 소중한 배움…… / 어머니는 당신이 자랑스럽습니다
+rail    하늘로 오르는 것 같군요…… / 자, 꼭 잡고 있으세요
+bye     아이는 언젠가 어머니의 손을 떠나는 법…… / 하지만 용혈의 등불은 꺼뜨리지 않겠습니다
+[zh-Hans]
+find    看啊，我的孩子。 / 恩惠回应了祈祷，就在这里。
+get     这是给你的礼物。 / 不要忘记感恩之心。
+encount 无需害怕。 / 母亲就在你的身后。
+after   有没有哪里疼？ / 你的伤，也是母亲的伤。
+skip    克制欲望，也是重要的一课…… / 母亲为你感到骄傲。
+rail    仿佛升上天国一般…… / 来，要抓紧了。
+bye     孩子终有一天会离开母亲…… / 但我不会让龙穴的灯火熄灭。
+[zh-Hant]
+find    看啊，我的孩子。 / 恩惠回應了祈禱，就在這裡。
+get     這是給你的禮物。 / 不要忘記感恩之心。
+encount 無需害怕。 / 母親就在你的身後。
+after   有沒有哪裡疼？ / 你的傷，也是母親的傷。
+skip    克制慾望，也是重要的一課…… / 母親為你感到驕傲。
+rail    彷彿升上天國一般…… / 來，要抓緊了。
+bye     孩子終有一天會離開母親…… / 但我不會讓龍穴的燈火熄滅。
+
+== 31 アルテミス (Artemis) ==
+[ja]
+find    しっ、静かに…… / 獲物の気配がするぞ、そなたも見てみろ
+get     見事に仕留めたな！ / 今日の狩りは上々だ
+encount 現れたな、獣め！ / 私の矢からは逃れられぬぞ！
+after   むぅ、獲物を見誤るとは不覚…… / アポロンには言うなよ？
+skip    見逃すのか / まあ、狩りには忍耐も必要だからな
+rail    おお、マガツロだ！ / 風を切って駆けるのは、好きだぞ！
+bye     今日の狩りはここまでだ / 私は龍穴で弓の手入れをしている。またな！
+[en]
+find    Shh, quietly now... / I sense our quarry. See for yourself.
+get     A clean kill! / Today's hunt goes well.
+encount There you are, beast! / You shall not escape my arrows!
+after   Hrm, to misjudge my prey... For shame. / Not a word of this to Apollo.
+skip    You would let it go? / Well, a hunt does demand patience.
+rail    Ooh, a Magatsu Rail! / I do love the wind against my face!
+bye     That ends today's hunt. / I shall tend my bow at the leyline fount!
+[ko]
+find    쉿, 조용히…… / 사냥감의 기척이 느껴진다, 그대도 보아라
+get     훌륭하게 잡았구나! / 오늘 사냥은 성공적이다
+encount 나타났구나, 짐승 녀석! / 내 화살에선 벗어날 수 없다!
+after   으음, 사냥감을 잘못 보다니 불찰이군…… / 아폴론에게는 말하지 마라?
+skip    놓아주는 것인가 / 뭐, 사냥에는 인내도 필요하니까
+rail    오오, 마가츠로다! / 바람을 가르며 달리는 건 좋아한다!
+bye     오늘 사냥은 여기까지다 / 나는 용혈에서 활을 손질하겠다. 또 보자!
+[zh-Hans]
+find    嘘，安静…… / 有猎物的气息，你也看看。
+get     漂亮地拿下了！ / 今天的狩猎很顺利。
+encount 出现了，野兽！ / 休想逃过我的箭！
+after   唔，居然看错猎物，真丢脸…… / 可别告诉阿波罗哦？
+skip    要放过它吗。 / 也罢，狩猎也需要耐心。
+rail    哦哦，是祸径！ / 我喜欢乘风疾驰！
+bye     今天的狩猎到此为止。 / 我在龙穴保养弓箭，回头见！
+[zh-Hant]
+find    噓，安靜…… / 有獵物的氣息，你也看看。
+get     漂亮地拿下了！ / 今天的狩獵很順利。
+encount 出現了，野獸！ / 休想逃過我的箭！
+after   唔，竟然看錯獵物，真丟臉…… / 可別告訴阿波羅喔？
+skip    要放過牠嗎。 / 也罷，狩獵也需要耐心。
+rail    喔喔，是禍路！ / 我喜歡乘風疾馳！
+bye     今天的狩獵到此為止。 / 我在龍穴保養弓箭，回頭見！

@@ -1,0 +1,214 @@
+# 妖獣 (Wilder) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 141 ドアマース (Dormarth) ==
+[ja]
+find    ちょっとストップ！ / 門番の鼻が、ここ怪しいって言ってる！
+get     おー、いいじゃん！ / グウィン様にも、見せてあげたいなー
+encount はい、通行止めー！ / 無断で通る悪い子は、噛んじゃうよー？
+after   ふー、勤務外なのに働いちゃった / ……「お手」とか言ったら、怒るからね？
+skip    見ないのね、りょーかい / 門番的には、手間が省けて助かるわー
+rail    うわ、鼻先に風がすっごい！ / ……舌出しちゃうのは、犬だからじゃないし！
+bye     じゃ、あたしは龍穴の門番に戻るね / シフト交代の時間なんで、よろしくー！
+[en]
+find    Hold on a sec! / My gatekeeper's nose says this is fishy!
+get     Ooh, not bad! / I wish I could show Lord Gwyn.
+encount Okay, road closed! / Bad kids who sneak through get bitten~
+after   Phew, and I'm not even on the clock. / ...Say "shake" and I WILL get mad, 'kay?
+skip    Not looking? Gotcha. / Less work for us gatekeepers, thanks.
+rail    Whoa, the wind's right in my face! / ...My tongue's NOT out because I'm a dog!
+bye     Well, back to guarding the leyline fount. / It's time for a shift change, so see ya!
+[ko]
+find    잠깐 스톱! / 문지기의 코가 여기 수상하다고 말하고 있어!
+get     오, 좋은데! / 그윈 님께도 보여 드리고 싶네
+encount 네, 통행금지! / 무단으로 지나가는 나쁜 아이는 물어 버린다?
+after   후우, 근무 시간도 아닌데 일해 버렸네 / ……「손」 같은 소리 하면 화낼 거야?
+skip    안 보는구나, 알겠어 / 문지기로서는 일이 줄어서 고맙지
+rail    우와, 코끝에 바람이 굉장해! / ……혀 내미는 건 개라서가 아니거든!
+bye     그럼 난 용혈 문지기로 돌아갈게 / 교대 시간이라서, 잘 부탁해!
+[zh-Hans]
+find    先停一下！ / 看门人的鼻子说，这里很可疑！
+get     哦，不错嘛！ / 真想让葛温大人也看看～
+encount 好，禁止通行——！ / 擅自闯入的坏孩子，可是要挨咬的哦～？
+after   呼，明明不在班上，却干活了。 / ……敢叫我「握手」，我会生气的哦？
+skip    不看啊，收到。 / 对看门人来说，省事了呢～
+rail    呜哇，风直往鼻尖吹！ / ……我吐舌头才不是因为我是狗！
+bye     那我回去给龙穴看门了。 / 到换班时间了，拜托啦～！
+[zh-Hant]
+find    先停一下！ / 看門人的鼻子說，這裡很可疑！
+get     喔，不錯嘛！ / 真想讓格溫大人也看看～
+encount 好，禁止通行──！ / 擅自闖入的壞孩子，可是要挨咬的喔～？
+after   呼，明明不在班上，卻幹活了。 / ……敢叫我「握手」，我會生氣的喔？
+skip    不看啊，收到。 / 對看門人來說，省事了呢～
+rail    嗚哇，風直往鼻尖吹！ / ……我吐舌頭才不是因為我是狗！
+bye     那我回去給龍穴看門了。 / 到換班時間了，拜託囉～！
+
+== 145 ヌエ (Nue) ==
+[ja]
+find    コノ下、ショウタイフメイ！ / オレサマト、オナジダ！
+get     ショウタイ、ワカッタ！ / ムウ、チョット残念……
+encount ヒョーヒョー！　鳴キ声ニ、オビエロ！ / 敵モ、オレサマガ何カワカラナイ！
+after   イマノ、猿ノアタマガマチガエタ！ / 虎ノ足ト蛇ノシッポハ、悪クナイ！
+skip    ワカラナイママガ、一番オソロシイ…… / ソレモイイ！
+rail    オレサマ、雲ニ乗ルノナレテル！ / ダガ、弓ヲ持ッタ奴ニハ気ヲツケロ！
+bye     オレサマ、龍穴デ夜ヲ待ツ / ヨナカニ変ナ声シタラ、オレサマカモナ！
+[en]
+find    WHAT IS UNDER HERE? UNKNOWN! / JUST LIKE ME!
+get     NOW WE KNOW WHAT IT IS! / HRM, A LITTLE DISAPPOINTING...
+encount HYOO, HYOO! FEAR MY CRY! / THE ENEMY CANNOT TELL WHAT I AM, EITHER!
+after   THE MONKEY HEAD MADE THAT MISTAKE! / TIGER LEGS AND SNAKE TAIL ARE INNOCENT!
+skip    NOT KNOWING IS THE SCARIEST THING... / THAT IS FINE, TOO!
+rail    I AM USED TO RIDING CLOUDS! / BUT BEWARE OF ANYONE WITH A BOW!
+bye     I WILL WAIT FOR NIGHT AT THE FOUNT. / A STRANGE CRY AT MIDNIGHT MAY BE ME!
+[ko]
+find    이 아래, 정체불명! / 이 몸과 똑같다!
+get     정체, 알았다! / 흠, 조금 아쉽다……
+encount 효오효오! 울음소리에 떨어라! / 적도 이 몸이 뭔지 모른다!
+after   방금은 원숭이 머리가 틀린 거다! / 호랑이 다리와 뱀 꼬리는 잘못 없다!
+skip    모르는 채가 제일 무섭다…… / 그것도 좋다!
+rail    이 몸, 구름 타는 거 익숙하다! / 하지만 활 가진 놈은 조심해라!
+bye     이 몸, 용혈에서 밤을 기다린다 / 한밤중에 이상한 소리 나면 이 몸일지도!
+[zh-Hans]
+find    这下面，真身不明！ / 和老子，一样！
+get     真身，知道了！ / 唔，有点，遗憾……
+encount 咻——咻——！害怕，老子的，叫声吧！ / 敌人，也不知道，老子是什么！
+after   刚才，是猴子的头，弄错了！ / 老虎的脚，和蛇的尾巴，没有错！
+skip    不知道，才最，可怕…… / 这样，也好！
+rail    老子，习惯，乘云！ / 但是，小心，拿弓的家伙！
+bye     老子，在龙穴，等待夜晚。 / 半夜有怪声，说不定，是老子！
+[zh-Hant]
+find    這下面真身不明！ / 和老子一樣！
+get     真身知道了！ / 唔，有點遺憾……
+encount 咻──咻──！害怕老子的叫聲吧！ / 敵人也不知道老子是什麼！
+after   剛才是猴子的頭弄錯了！ / 老虎的腳和蛇的尾巴沒有錯！
+skip    不知道才最可怕…… / 這樣也好！
+rail    老子習慣乘雲！ / 但是小心拿弓的傢伙！
+bye     老子在龍穴等待夜晚。 / 半夜有怪聲，說不定是老子！
+
+== 146 バイコーン (Bicorn) ==
+[ja]
+find    ツノガ二本トモ、反応シタ！ / ゆにこーんノ、二倍タシカ！
+get     オレサマ、二倍エライ！ / ダカラ、二倍ホメロ！
+encount 敵、来タ！ / 二本ノツノデ、二回刺ス！
+after   泥ダラケニナッタ…… / ドウセ邪悪、気ニシナイ！　……チョット気ニスル
+skip    見ナイノカ / 欲ガナイ、清ラカ。オレサマ、ニガテナタイプ！
+rail    速イ！　ナメラカナ曲線ダ！ / ……オレサマノ名前ノ曲線、コレカ？
+bye     オレサマ、龍穴デ水飲ム / ゆにこーんガ来タラ、水ニゴシテヤル！
+[en]
+find    BOTH MY HORNS REACTED! / TWICE AS CERTAIN AS A UNICORN!
+get     I AM TWICE AS GREAT! / SO PRAISE ME TWICE!
+encount ENEMIES! / I STAB TWICE WITH MY TWO HORNS!
+after   I AM ALL MUDDY... / I AM WICKED, I DO NOT CARE! ...MAYBE A LITTLE.
+skip    YOU WILL NOT LOOK? / NO GREED, SO PURE. I DO NOT DO WELL WITH THAT!
+rail    FAST! WHAT A SMOOTH CURVE! / ...IS THIS THE CURVE NAMED AFTER ME?
+bye     I WILL DRINK WATER AT THE FOUNT. / IF UNICORN COMES, I WILL MUDDY IT!
+[ko]
+find    뿔이 두 개 다 반응했다! / 유니콘보다 두 배 확실하다!
+get     이 몸, 두 배로 훌륭하다! / 그러니 두 배로 칭찬해라!
+encount 적 왔다! / 두 뿔로 두 번 찌른다!
+after   진흙투성이 됐다…… / 어차피 사악하니 신경 안 쓴다! ……조금 신경 쓴다
+skip    안 보는 거냐 / 욕심 없다, 깨끗하다. 이 몸이 어려워하는 타입!
+rail    빠르다! 매끄러운 곡선이다! / ……이 몸 이름의 곡선, 이거냐?
+bye     이 몸, 용혈에서 물 마신다 / 유니콘이 오면 물 흐려 놓겠다!
+[zh-Hans]
+find    两根角，都有，反应！ / 比独角兽，准确，两倍！
+get     老子，两倍，了不起！ / 所以，要夸，两倍！
+encount 敌人，来了！ / 用两根角，刺两次！
+after   浑身，是泥…… / 反正，老子邪恶，不在乎！……有点，在乎。
+skip    不看吗。 / 没有欲望，很纯洁。老子，不擅长，这种类型！
+rail    好快！真是，光滑的，曲线！ / ……老子名字的，曲线，是这个吗？
+bye     老子，在龙穴，喝水。 / 独角兽，来了，就把水，弄浑！
+[zh-Hant]
+find    兩根角都有反應！ / 比獨角獸準確兩倍！
+get     老子兩倍了不起！ / 所以要誇兩倍！
+encount 敵人來了！ / 用兩根角刺兩次！
+after   渾身是泥…… / 反正老子邪惡，不在乎！……有點在乎。
+skip    不看嗎。 / 沒有慾望，很純潔。老子不擅長這種類型！
+rail    好快！真是光滑的曲線！ / ……老子名字的曲線是這個嗎？
+bye     老子在龍穴喝水。 / 獨角獸來了，就把水弄濁！
+
+== 148 フェンリル (Fenrir) ==
+[ja]
+find    オレサマ、匂イ嗅ギツケタ！ / おーでぃんカ！？　掘レ、掘レ！
+get     おーでぃん、違ッタ…… / デモオマエ喜ブ、オレサマモ嬉シイ
+encount エモノ！　エモノ！ / オレサマ、アタマカラマルカジリ！
+after   マダ足リナイ……オレサマハラペコ / らぐなろく、早ク来ナイカ……
+skip    オマエ、食ワナイノカ？ / オレサマ、理解デキナイ……
+rail    速イ！　コレナラ太陽ニモ追イツク！ / 太陽、マルカジリ！
+bye     オレサマ、龍穴デ待ツ…… / オマエ以外ニハ、尻尾振ラナイ！
+[en]
+find    I CAUGHT A SCENT! / IS IT ODIN!? DIG, DIG!
+get     IT WAS NOT ODIN... / BUT YOU ARE HAPPY, SO I AM HAPPY.
+encount PREY! PREY! / I WILL EAT IT WHOLE, HEAD FIRST!
+after   NOT ENOUGH... I AM STILL HUNGRY. / WILL RAGNAROK NOT COME SOON...?
+skip    YOU WILL NOT EAT IT? / I DO NOT UNDERSTAND...
+rail    FAST! I COULD CATCH THE SUN! / I WILL EAT THE SUN WHOLE!
+bye     I WILL WAIT AT THE LEYLINE FOUNT... / I WAG MY TAIL ONLY FOR YOU!
+[ko]
+find    이 몸, 냄새 맡았다! / 오딘인가!? 파라, 파라!
+get     오딘 아니었다…… / 하지만 너 기쁘면 이 몸도 기쁘다
+encount 사냥감! 사냥감! / 이 몸, 머리부터 통째로 먹는다!
+after   아직 부족하다…… 이 몸 배고프다 / 라그나로크 빨리 안 오나……
+skip    너, 안 먹는 거냐? / 이 몸, 이해 안 된다……
+rail    빠르다! 이거면 태양도 따라잡는다! / 태양, 한입에 먹는다!
+bye     이 몸, 용혈에서 기다린다…… / 너 말고는 꼬리 안 흔든다!
+[zh-Hans]
+find    老子，闻到了，气味！ / 是奥丁吗！？挖，快挖！
+get     不是，奥丁…… / 但是，你高兴，老子，也高兴。
+encount 猎物！猎物！ / 老子，要从头，整个吞下！
+after   还不够……老子，肚子饿。 / 诸神黄昏，还不来吗……
+skip    你，不吃吗？ / 老子，不能理解……
+rail    好快！这样，连太阳，都能追上！ / 把太阳，一口吞掉！
+bye     老子，在龙穴，等你…… / 除了你，老子，不对别人，摇尾巴！
+[zh-Hant]
+find    老子聞到氣味了！ / 是奧汀嗎！？挖，快挖！
+get     不是奧汀…… / 但是你高興，老子也高興。
+encount 獵物！獵物！ / 老子要從頭一口吃掉！
+after   還不夠……老子肚子餓。 / 諸神黃昏還不來嗎……
+skip    你不吃嗎？ / 老子不能理解……
+rail    好快！這樣連太陽都能追上！ / 把太陽一口吃掉！
+bye     老子在龍穴等你…… / 除了你，老子不對別人搖尾巴！
+
+== 149 ピアレイ (Peallaidh) ==
+[ja]
+find    あぁ～、見つけましたよぉ～！ / 褒めてくださぁ～い、撫でてくださぁ～い！
+get     お役に立てましたねぇ！ / これはもう、一生お側に置くしかありませんねぇ～
+encount ひぃっ、敵ですぅ～！ / 貴方の背中に、隠れさせてくださぁ～い！
+after   怖かったですよぉ～！ / ……あ、今、私を避けませんでした？
+skip    え～、見ないんですかぁ～？ / 私のことは、見捨てないでくださいねぇ～？
+rail    毛がぁ、毛が風で絡まりますぅ～！ / 後で、一緒にほどきましょうねぇ～
+bye     お別れなんて、嫌ですぅ～！ / ……でも水気が恋しいので、龍穴で待ってますぅ
+[en]
+find    Aahh, I found something~! / Praise meee, pet meee~!
+get     I was useful, wasn't I~? / Now you simply must keep me forever~
+encount Eeek, enemies~! / Let me hide behind your back~!
+after   That was so scary~! / ...Um, did you just step away from me?
+skip    Aww, you're not going to look~? / Please don't abandon ME, okay~?
+rail    My hair, the wind's tangling my hair~! / We'll comb it out together later, right~?
+bye     I don't want to say goodbye~! / ...But I miss the water. I'll be at the fount~
+[ko]
+find    아아~ 찾았어요~! / 칭찬해 주세요~ 쓰다듬어 주세요~!
+get     도움이 됐군요~! / 이건 이제 평생 곁에 두실 수밖에 없겠네요~
+encount 히익, 적이에요~! / 당신 등 뒤에 숨게 해 주세요~!
+after   무서웠어요~! / ……아, 방금 저를 피하지 않으셨어요?
+skip    에이~ 안 보시는 거예요~? / 저는 버리지 말아 주세요~?
+rail    털이, 털이 바람에 엉켜요~! / 나중에 같이 풀어요~
+bye     헤어지다니 싫어요~! / ……하지만 물기가 그리우니 용혈에서 기다릴게요
+[zh-Hans]
+find    啊～我找到了～！ / 夸夸我～摸摸我～！
+get     我派上用场了呢～！ / 这下您只能把我留在身边一辈子了～
+encount 噫，是敌人～！ / 请让我躲在您背后～！
+after   好可怕啊～！ / ……咦，您刚才是不是躲开我了？
+skip    诶～您不看吗～？ / 请不要抛弃我哦～？
+rail    毛、我的毛被风缠住了～！ / 之后一起解开吧～
+bye     我不要分别啦～！ / ……不过我想念水汽，就在龙穴等您吧～
+[zh-Hant]
+find    啊～我找到了～！ / 誇誇我～摸摸我～！
+get     我派上用場了呢～！ / 這下您只能把我留在身邊一輩子了～
+encount 噫，是敵人～！ / 請讓我躲在您背後～！
+after   好可怕啊～！ / ……咦，您剛才是不是躲開我了？
+skip    咦～您不看嗎～？ / 請不要拋棄我喔～？
+rail    毛、我的毛被風纏住了～！ / 之後一起解開吧～
+bye     我不要分別啦～！ / ……不過我想念水氣，就在龍穴等您吧～

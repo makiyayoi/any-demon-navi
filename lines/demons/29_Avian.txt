@@ -1,0 +1,214 @@
+# 霊鳥 (Avian) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 278 ガルーダ (Garuda) ==
+[ja]
+find    高みより、何かが光って見えた / 蛇ならば、即刻落としてやるのだが……
+get     蛇ではなかったか。ならばよし / 汝の獲物だ、受け取れ
+encount 来たか！　蛇はおらぬだろうな！ / おれば、我が爪の餌食よ！
+after   他愛もない / 神々の軍勢を退けた、あの日に比べればな
+skip    見過ごすか / よかろう。蛇の巣であったやもしれぬ
+rail    フン、我が翼の方が速いわ！ / ……だが、背に乗せてやれぬのは詫びておこう
+bye     我は龍穴へ飛び去る / ヴィシュヌ神がお呼びとあらば、そちらが先だがな
+[en]
+find    I saw something gleam from on high. / Were it a snake, I would drop it at once...
+get     So it was no snake. Good. / The prey is yours. Take it.
+encount They come! There are no snakes, I trust! / If there are, my talons shall have them!
+after   A trifle, compared to the day / I drove back the armies of the gods.
+skip    You let it pass? / Very well. It may have been a snake's nest.
+rail    Hmph, my wings are swifter! / ...I do apologize that I cannot carry you.
+bye     I fly now to the leyline fount. / But if Lord Vishnu calls, he comes first.
+[ko]
+find    높은 곳에서 뭔가 빛나는 것이 보였다 / 뱀이라면 당장 떨어뜨려 줄 텐데……
+get     뱀이 아니었나. 그렇다면 됐다 / 그대의 사냥감이다, 받아라
+encount 왔는가! 뱀은 없겠지! / 있다면 내 발톱의 먹이다!
+after   시시하군 / 신들의 군세를 물리친 그날에 비하면 말이다
+skip    지나치는가 / 좋다. 뱀 굴이었을지도 모르지
+rail    흥, 내 날개가 더 빠르다! / ……허나 등에 태워 줄 수 없는 것은 사과하마
+bye     나는 용혈로 날아가겠다 / 비슈누 신께서 부르신다면 그쪽이 먼저지만
+[zh-Hans]
+find    自高处望见有物闪光。 / 若是蛇，吾定立刻将其摔下……
+get     不是蛇吗，那便好。 / 这是汝之猎物，收下吧。
+encount 来了吗！该不会有蛇吧！ / 若有，便成为吾爪下之食！
+after   不值一提。 / 比起吾击退诸神大军的那天，差远了。
+skip    要放过吗。 / 也罢，说不定是个蛇窝。
+rail    哼，吾之双翼更快！ / ……不过，不能载汝，吾深表歉意。
+bye     吾要飞往龙穴了。 / 但若毗湿奴神召唤，便以他为先。
+[zh-Hant]
+find    自高處望見有物閃光。 / 若是蛇，吾定立刻將其摔下……
+get     不是蛇嗎，那便好。 / 這是汝之獵物，收下吧。
+encount 來了嗎！該不會有蛇吧！ / 若有，便成為吾爪下之食！
+after   不值一提。 / 比起吾擊退諸神大軍的那天，差遠了。
+skip    要放過嗎。 / 也罷，說不定是個蛇窩。
+rail    哼，吾之雙翼更快！ / ……不過，不能載汝，吾深表歉意。
+bye     吾要飛往龍穴了。 / 但若毗濕奴神召喚，便以祂為先。
+
+== 279 スザク (Zhuque) ==
+[ja]
+find    むむっ、熱い！　ここが熱いぞい！ / オヌシの情熱で、掘り当てるのぢゃ！
+get     燃えたのう！　実に燃えた！ / 祝いに、ワシの美声を聞かせてやろうかの！
+encount 来たな！　燃えろ、ワシの闘魂！ / 熱血ろうじんを舐めるでないぞぉ！
+after   ふぅ、ふぅ……まだまだ燃え足りんわ！ / ちと、息は切れたがのう……
+skip    なんぢゃ、冷めとるのう！ / ま、涼む時間も必要ぢゃて
+rail    南へ飛べば、常夏の島ぢゃ！ / いやあ、青春が甦るのう！
+bye     ワシは龍穴で、喉を休めるぞい / よいか、ホウオウと間違えて呼ぶでないぞ！
+[en]
+find    Whoa, hot! It's hot right here! / Dig it up with all your passion!
+get     That had fire! Real fire! / I'll sing in my lovely voice to celebrate!
+encount Here they come! Burn, my fighting spirit! / Don't underestimate a hot-blooded geezer!
+after   Huff, puff... I've still got plenty of fire! / Though I am a bit out of breath...
+skip    What, gone cold on me? / Well, a body does need to cool off.
+rail    Fly south for the isles of endless summer! / Ah, it brings my youth right back!
+bye     I'll rest my voice at the leyline fount. / Now, don't you go calling me Feng Huang!
+[ko]
+find    으음, 뜨겁구먼! 여기가 뜨거워! / 자네의 정열로 파내는 걸세!
+get     불타올랐구먼! 실로 불타올랐어! / 축하로 내 미성을 들려줄까!
+encount 왔구나! 불타올라라, 나의 투혼! / 열혈 노인을 얕보지 말게나!
+after   후우, 후우…… 아직 덜 탔구먼! / 숨은 좀 찼지만……
+skip    뭔가, 식어 있구먼! / 뭐, 열을 식힐 시간도 필요하지
+rail    남쪽으로 날면 늘 여름인 섬이라네! / 이야, 청춘이 되살아나는구먼!
+bye     나는 용혈에서 목을 쉬게 하겠네 / 알겠나, 봉황이랑 헷갈려서 부르지 말게!
+[zh-Hans]
+find    唔，好热！这里热得很！ / 用你的热情把它挖出来吧！
+get     燃起来了！真是燃啊！ / 为了庆祝，老夫来献上美妙歌喉吧！
+encount 来了！燃烧吧，老夫的斗魂！ / 别小看热血老人啊！
+after   呼、呼……老夫还没燃够呢！ / 虽然有点喘不过气来……
+skip    什么嘛，真冷淡！ / 也罢，乘凉的时间也是必要的。
+rail    往南飞就是永夏之岛！ / 哎呀，青春又回来了！
+bye     老夫在龙穴让嗓子歇歇。 / 听好了，可别错叫成凤凰！
+[zh-Hant]
+find    唔，好熱！這裡熱得很！ / 用你的熱情把它挖出來吧！
+get     燃起來了！真是燃啊！ / 為了慶祝，老夫來獻上美妙歌喉吧！
+encount 來了！燃燒吧，老夫的鬥魂！ / 別小看熱血老人啊！
+after   呼、呼……老夫還沒燃夠呢！ / 雖然有點喘不過氣來……
+skip    什麼嘛，真冷淡！ / 也罷，乘涼的時間也是必要的。
+rail    往南飛就是永夏之島！ / 哎呀，青春又回來了！
+bye     老夫在龍穴讓嗓子歇歇。 / 聽好了，可別錯叫成鳳凰！
+
+== 281 ジャターユ (Jatayu) ==
+[ja]
+find    待て、我が眼に何かが留まった / 奪われしものが、隠されておるやもしれぬ
+get     取り戻したな / 今度こそ、誰にも奪われるでないぞ
+encount 略奪者どもめ！ / この翼ある限り、指一本触れさせぬ！
+after   古き傷が疼くわ…… / だが今日は、守り抜いたぞ
+skip    見送るか / 守るべきものは、他にあるということだな
+rail    太陽へ近付きすぎるなよ / 翼を焼いた兄を、我は知っておる
+bye     我は龍穴へ戻るが、案ずるな / 汝の危機には、命を賭して舞い戻ろう
+[en]
+find    Wait, something has caught my eye. / Perhaps a stolen thing lies hidden here.
+get     You have reclaimed it. / This time, let no one take it from you.
+encount Plunderers! / While I have wings, you shall touch nothing!
+after   My old wounds ache... / But today, I have kept you safe.
+skip    You let it pass? / Then what you must protect lies elsewhere.
+rail    Do not fly too near the sun. / I have a brother who burned his wings.
+bye     I return to the fount, but do not worry. / In your peril, I shall stake my life for you.
+[ko]
+find    기다려라, 내 눈에 뭔가 들어왔다 / 빼앗긴 것이 감춰져 있을지도 모른다
+get     되찾았구나 / 이번에야말로 누구에게도 빼앗기지 마라
+encount 약탈자들이여! / 이 날개가 있는 한 손끝 하나 대지 못한다!
+after   오랜 상처가 쑤시는구나…… / 허나 오늘은 지켜 냈다
+skip    지나치는가 / 지켜야 할 것은 따로 있다는 뜻이군
+rail    태양에 너무 다가가지 마라 / 날개를 태운 형을 나는 알고 있다
+bye     나는 용혈로 돌아가지만 걱정 마라 / 그대의 위기에는 목숨을 걸고 날아오겠다
+[zh-Hans]
+find    等等，有物映入吾之眼帘。 / 或许藏着被夺走之物。
+get     夺回来了。 / 这一次，切勿再让人抢走。
+encount 掠夺者们！ / 只要这双翼尚在，休想碰一根手指！
+after   旧伤隐隐作痛…… / 但今日，吾守护到底了。
+skip    要放过吗。 / 看来汝该守护之物，另在他处。
+rail    切勿过于接近太阳。 / 吾有一位兄长，便是因此烧毁了翅膀。
+bye     吾虽回龙穴，但不必担心。 / 汝若有难，吾必舍命飞回。
+[zh-Hant]
+find    等等，有物映入吾之眼簾。 / 或許藏著被奪走之物。
+get     奪回來了。 / 這一次，切勿再讓人搶走。
+encount 掠奪者們！ / 只要這雙翼尚在，休想碰一根手指！
+after   舊傷隱隱作痛…… / 但今日，吾守護到底了。
+skip    要放過嗎。 / 看來汝該守護之物，另在他處。
+rail    切勿過於接近太陽。 / 吾有一位兄長，便是因此燒毀了翅膀。
+bye     吾雖回龍穴，但不必擔心。 / 汝若有難，吾必捨命飛回。
+
+== 282 ホウオウ (Feng Huang) ==
+[ja]
+find    ここに、良い気が集まっていますね / 私が降り立つに足る場所かもしれません
+get     まあ、上品な品ですこと / 竹の実があれば、なおよかったのですが
+encount 下がりなさい、無作法者 / ……聞こえぬか！　妾の御前じゃぞ！！
+after   こほん、失礼しました…… / 今、何か聞こえましたか？　気のせいですよ
+skip    選ばないことも、こだわりのうちです / あなたとは、気が合いそうですね
+rail    鳥たちも、道を空けてくれています / 平和な空ですね……
+bye     私は龍穴で、羽を整えています / よい桐の木を見つけたら、教えてくださいね
+[en]
+find    Good energy gathers in this place. / It may be worthy of my landing.
+get     My, what an elegant piece. / Bamboo fruit would have been nicer still.
+encount Stand back, you ill-mannered thing. / ...ART THOU DEAF!? KNEEL TO THINE EMPRESS!
+after   Ahem, pardon me... / Did you hear something? You must be mistaken.
+skip    To choose nothing is also good taste. / I think we shall get along.
+rail    Even the birds are making way for us. / What a peaceful sky...
+bye     I shall preen my feathers at the fount. / Tell me if you find a good paulownia tree.
+[ko]
+find    이곳에 좋은 기운이 모여 있군요 / 제가 내려앉을 만한 곳일지도 모릅니다
+get     어머, 고상한 물건이네요 / 대나무 열매라면 더 좋았겠지만요
+encount 물러서세요, 무례한 자여 / ……들리지 않느냐! 여제의 앞이니라!!
+after   흠흠, 실례했습니다…… / 방금 뭔가 들렸나요? 기분 탓이에요
+skip    고르지 않는 것도 취향의 일부입니다 / 당신과는 마음이 맞을 것 같군요
+rail    새들도 길을 비켜 주고 있습니다 / 평화로운 하늘이네요……
+bye     저는 용혈에서 깃털을 다듬고 있겠습니다 / 좋은 오동나무를 찾으면 알려 주세요
+[zh-Hans]
+find    此处聚集着祥和之气呢。 / 或许配得上让我落脚。
+get     哎呀，真是高雅的物件。 / 要是有竹实就更好了。
+encount 请退下，不懂礼数之人。 / ……听不见吗！这可是本宫驾前！！
+after   咳咳，失礼了…… / 刚才听见什么了吗？是错觉哦。
+skip    不做选择，也是一种讲究。 / 我与你似乎很合得来。
+rail    连鸟儿们都在为我们让路。 / 真是和平的天空……
+bye     我在龙穴整理羽毛。 / 若找到上好的梧桐树，请告诉我。
+[zh-Hant]
+find    此處聚集著祥和之氣呢。 / 或許配得上讓我落腳。
+get     哎呀，真是高雅的物件。 / 要是有竹實就更好了。
+encount 請退下，不懂禮數之人。 / ……聽不見嗎！還不拜見女帝！！
+after   咳咳，失禮了…… / 剛才聽見什麼了嗎？是錯覺喔。
+skip    不做選擇，也是一種講究。 / 我與你似乎很合得來。
+rail    連鳥兒們都在為我們讓路。 / 真是和平的天空……
+bye     我在龍穴整理羽毛。 / 若找到上好的梧桐樹，請告訴我。
+
+== 283 サンダーバード (Thunderbird) ==
+[ja]
+find    ビリビリ、キタ！ / オレサマノ羽、ココデ逆立ツ！
+get     大当タリ！　カミナリノゴホウビ！ / オマエ、シビレルヤツ！
+encount 敵、発見！　電圧アゲル！ / ドカーン！　バリバリー！
+after   オレサマ、チョット放電シスギタ…… / 充電、必要！
+skip    ミナイノカ！ / ジャア、電光石火デ次イク！
+rail    空！　オレサマノ家！ / 雲アツメテ、祝イノカミナリ鳴ラスゾ！
+bye     オレサマ、龍穴デ充電スル！ / 雨ガホシイトキ、ヨベ！　嵐ゴト、イク！
+[en]
+find    ZAP, ZAP! IT CAME! / MY FEATHERS STAND ON END HERE!
+get     JACKPOT! A REWARD FROM THE THUNDER! / YOU ARE ELECTRIFYING!
+encount ENEMY SPOTTED! RAISING VOLTAGE! / KABOOM! CRACKLE CRACKLE!
+after   I DISCHARGED A LITTLE TOO MUCH... / I NEED TO RECHARGE!
+skip    YOU WILL NOT LOOK! / THEN WE GO ON, QUICK AS LIGHTNING!
+rail    THE SKY! MY HOME! / I WILL GATHER CLOUDS AND THUNDER WITH JOY!
+bye     I WILL CHARGE UP AT THE LEYLINE FOUNT! / CALL IF YOU WANT RAIN! I BRING THE STORM!
+[ko]
+find    찌릿찌릿, 왔다! / 이 몸의 깃털, 여기서 곤두선다!
+get     대박이다! 번개의 상이다! / 너, 짜릿한 녀석!
+encount 적 발견! 전압 올린다! / 콰광! 찌지직!
+after   이 몸, 조금 방전 너무 했다…… / 충전 필요하다!
+skip    안 보는 거냐! / 그럼 전광석화로 다음 간다!
+rail    하늘! 이 몸의 집! / 구름 모아서 축하 번개 울리겠다!
+bye     이 몸, 용혈에서 충전한다! / 비가 필요할 땐 불러라! 폭풍째로 간다!
+[zh-Hans]
+find    噼里啪啦，来电了！ / 老子的，羽毛，在这里，竖起来了！
+get     中大奖！雷电的，奖赏！ / 你，真是，让人触电！
+encount 发现，敌人！提升，电压！ / 轰隆！噼啪噼啪！
+after   老子，放电，有点过头…… / 需要，充电！
+skip    不看吗！ / 那就，电光石火，去下一个！
+rail    天空！老子的，家！ / 聚集，云朵，鸣雷，庆祝！
+bye     老子，在龙穴，充电！ / 想要，下雨时，就叫老子！连暴风雨，一起带来！
+[zh-Hant]
+find    劈里啪啦，來電了！ / 老子的羽毛在這裡豎起來了！
+get     中大獎！雷電的獎賞！ / 你真是讓人觸電！
+encount 發現敵人！提升電壓！ / 轟隆！劈啪劈啪！
+after   老子放電有點過頭…… / 需要充電！
+skip    不看嗎！ / 那就電光石火去下一個！
+rail    天空！老子的家！ / 聚集雲朵，鳴雷慶祝！
+bye     老子在龍穴充電！ / 想要下雨時就叫老子！連暴風雨一起帶來！

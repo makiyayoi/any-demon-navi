@@ -1,0 +1,508 @@
+# 大天使 (Herald) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 240 アブディエル (Abdiel) ==
+[ja]
+find    ナホビノ、足を止めろ / ここに、何者かの企みを感じる
+get     秩序を守る力となるなら、受け取るがいい
+encount やはり悪魔か！ / 神の名の下に、滅びよ！
+after   穢れた罠だ…… / だが、我らの歩みを止めるには至らん
+skip    賢明だ / 誘惑に手を伸ばさぬのも、信仰の証よ
+rail    天へ昇る道……ではないか / だが、使えるものは使わせてもらう
+bye     私は龍穴で祈りを捧げる / ナホビノ、道を違えるなよ
+[en]
+find    Nahobino, halt. / I sense someone's scheme here.
+get     If it will serve to uphold order, / then take it.
+encount A demon, as I thought! / In the name of God, perish!
+after   A filthy trap... / Yet it could not halt our march.
+skip    Wise. / To resist temptation is proof of faith.
+rail    Not a road to Heaven, it seems. / Still, I shall make use of it.
+bye     I shall offer prayers at the leyline fount. / Nahobino, do not stray from the path.
+[ko]
+find    나호비노, 멈춰라 / 여기에 누군가의 계략이 느껴진다
+get     질서를 지키는 힘이 된다면 / 받아 두도록 해라
+encount 역시 악마인가! / 신의 이름 아래 멸하라!
+after   더러운 함정이다…… / 하지만 우리의 걸음을 멈추진 못한다
+skip    현명하군 / 유혹에 손을 뻗지 않는 것도 신앙의 증거다
+rail    하늘로 오르는 길……은 아닌가 / 하지만 쓸 수 있는 것은 쓰도록 하지
+bye     나는 용혈에서 기도를 올리겠다 / 나호비노, 길을 그르치지 마라
+[zh-Hans]
+find    创毘，停下。 / 我感到这里有某人的企图。
+get     若能成为守护秩序的力量， / 那就收下吧。
+encount 果然是恶魔！ / 以神之名，毁灭吧！
+after   污秽的陷阱…… / 但还不足以阻挡我们的步伐。
+skip    明智之举。 / 不向诱惑伸手，亦是信仰的证明。
+rail    并非通往天界的道路…… / 不过，能用的就该利用。
+bye     我将在龙穴献上祈祷。 / 创毘，不要走错了路。
+[zh-Hant]
+find    創毘，停下。 / 我感到這裡有某人的企圖。
+get     若能成為守護秩序的力量， / 那就收下吧。
+encount 果然是惡魔！ / 以神之名，毀滅吧！
+after   汙穢的陷阱…… / 但還不足以阻擋我們的步伐。
+skip    明智之舉。 / 不向誘惑伸手，亦是信仰的證明。
+rail    並非通往天界的道路…… / 不過，能用的就該利用。
+bye     我將在龍穴獻上祈禱。 / 創毘，不要走錯了路。
+
+== 241 メタトロン (Metatron) ==
+[ja]
+find    汝よ、見よ / 神の記録に漏れしものが、ここにある
+get     受け取るがよい / 汝の働き、我が天の書に記しておこう
+encount 神に背く者よ！ / その罪、柱なす炎にて焼き尽くさん！
+after   裁きは下された / 嘆く必要はない。すべては神のご意志なり
+skip    触れぬか / 理由は問わぬ。ただ、記録するのみ
+rail    天に通ずる道にあらず…… / だが、主の御業に無駄なものなし
+bye     我は龍穴より、三十六万余の眼で見る / 汝が務めを、怠ることなかれ
+[en]
+find    Behold. / Here lies what God's records have omitted.
+get     Receive it. / I shall enter your deed in Heaven's book.
+encount You who defy God! / A pillar of flame shall burn away your sin!
+after   Judgment has been passed. / Do not lament. All is the will of God.
+skip    You leave it untouched? / I ask not why. I merely record.
+rail    This is no road to Heaven... / Yet nothing the Lord wrought is in vain.
+bye     My myriad eyes shall watch from the fount. / Do not neglect your duty.
+[ko]
+find    그대여, 보라 / 신의 기록에서 빠진 것이 여기 있다
+get     받도록 하라 / 그대의 공적을 하늘의 책에 적어 두겠다
+encount 신을 거스르는 자여! / 그 죄를 불기둥으로 태워 없애리라!
+after   심판은 내려졌다 / 한탄할 필요 없다. 모든 것은 신의 뜻이다
+skip    손대지 않는가 / 이유는 묻지 않겠다. 그저 기록할 뿐
+rail    하늘로 통하는 길은 아니군…… / 허나 주께서 하신 일에 헛된 것은 없다
+bye     나는 용혈에서 무수한 눈으로 지켜보겠다 / 그대의 책무를 게을리하지 마라
+[zh-Hans]
+find    汝啊，看吧。 / 神之记录所遗漏之物，就在此处。
+get     收下吧。 / 吾会将汝之功绩记入天书。
+encount 悖逆神之人！ / 吾将以火柱焚尽其罪！
+after   审判已下。 / 无需叹息，一切皆是神的旨意。
+skip    不去触碰吗。 / 吾不问缘由，只负责记录。
+rail    这并非通天之路…… / 然而，主之所为绝无徒劳。
+bye     吾将以无数之眼，自龙穴注视。 / 汝切勿怠慢职责。
+[zh-Hant]
+find    汝啊，看吧。 / 神之記錄所遺漏之物，就在此處。
+get     收下吧。 / 吾會將汝之功績記入天書。
+encount 悖逆神之人！ / 吾將以火柱焚盡其罪！
+after   審判已下。 / 無需嘆息，一切皆是神的旨意。
+skip    不去觸碰嗎。 / 吾不問緣由，只負責記錄。
+rail    這並非通天之路…… / 然而，主之所為絕無徒勞。
+bye     吾將以無數之眼，自龍穴注視。 / 汝切勿怠慢職責。
+
+== 242 ミカエル (Michael) ==
+[ja]
+find    立ち止まれ / 主の御光が、ここを照らしておる
+get     良し / 正しき者の手に渡るは、道理である
+encount 悪しき者よ、頭を垂れよ！ / 我が剣が、汝の終わりである！
+after   踏み越えた敵の数だけ、勝利は輝く / 立て。まだ、道半ばである
+skip    過ぎるか / 天秤は、欲深き者へは傾かぬものよ
+rail    天の軍勢が駆ける道としては…… / いささか、品位に欠けるな
+bye     我は龍穴にて剣を掲げる / たとえ離れようと、汝の勝利を疑わぬ
+[en]
+find    Halt. / The Lord's light shines upon this place.
+get     Good. / It is just that it falls to righteous hands.
+encount Bow your head, wicked one! / My sword is your end!
+after   Each foe surpassed makes victory shine. / Rise. Your road is but half traveled.
+skip    You pass it by? / The scales never tip toward the greedy.
+rail    As a road for the hosts of Heaven... / it is somewhat lacking in dignity.
+bye     I shall hold my sword high at the fount. / Though apart, I do not doubt your victory.
+[ko]
+find    멈춰 서라 / 주님의 빛이 이곳을 비추고 있다
+get     좋다 / 올바른 자의 손에 넘어가는 것이 도리다
+encount 사악한 자여, 고개를 숙여라! / 내 검이 너의 최후다!
+after   넘어선 적의 수만큼 승리는 빛난다 / 일어서라. 아직 길은 절반이다
+skip    지나치는가 / 저울은 욕심 많은 자에게 기울지 않는 법이다
+rail    하늘의 군세가 달릴 길로서는…… / 다소 품위가 부족하군
+bye     나는 용혈에서 검을 치켜들겠다 / 떨어져 있어도 그대의 승리를 의심치 않는다
+[zh-Hans]
+find    停下脚步。 / 主之光芒正照耀此地。
+get     很好。 / 落入正义之人手中，乃是理所当然。
+encount 邪恶之徒，低下头颅！ / 吾剑便是你的末日！
+after   跨越的敌人越多，胜利越是闪耀。 / 起身吧，路途尚且过半。
+skip    要走过吗。 / 天秤从不偏向贪婪之人。
+rail    作为天军驰骋之路…… / 稍欠格调。
+bye     吾将在龙穴高举此剑。 / 即使分离，吾也不疑汝之胜利。
+[zh-Hant]
+find    停下腳步。 / 主之光芒正照耀此地。
+get     很好。 / 落入正義之人手中，乃是理所當然。
+encount 邪惡之徒，低下頭顱！ / 吾劍便是你的末日！
+after   跨越的敵人越多，勝利越是閃耀。 / 起身吧，路途尚且過半。
+skip    要走過嗎。 / 天秤從不偏向貪婪之人。
+rail    作為天軍馳騁之路…… / 稍欠格調。
+bye     吾將在龍穴高舉此劍。 / 即使分離，吾也不疑汝之勝利。
+
+== 243 ガブリエル (Gabriel) ==
+[ja]
+find    良い知らせがあります / ここに、神の恵みが隠されていますよ
+get     告げた通りでしょう？ / 信じる者にこそ、恵みは訪れるのです
+encount 悪魔が出ました / ……悪い知らせも、告げねばなりませんね
+after   汚れは、はらわれました / この白百合のように、清くありなさい
+skip    信じられませんか？ / では、しばらく口を閉じて考えなさい
+rail    翼なき者をも、天へ近付ける道…… / これも、神のお計らいでしょうか
+bye     次に告げる言葉は、龍穴で預かりましょう / あなたに、神の祝福があらんことを
+[en]
+find    I bring good tidings. / God's blessing lies hidden here.
+get     Was it not just as I told you? / Blessings come to those who believe.
+encount A demon has appeared. / ...I must bring ill tidings as well, it seems.
+after   The defilement is cleansed. / Be pure, like this white lily.
+skip    You do not believe me? / Then be silent for a time, and reflect.
+rail    A road lifting even the wingless heavenward... / Perhaps this, too, is God's design.
+bye     I shall await my next message at the fount. / May God's blessing be upon you.
+[ko]
+find    좋은 소식이 있습니다 / 이곳에 신의 은혜가 숨겨져 있습니다
+get     알려 드린 대로지요? / 믿는 자에게야말로 은혜가 찾아옵니다
+encount 악마가 나타났습니다 / ……나쁜 소식도 전해야만 하겠군요
+after   더러움은 씻겼습니다 / 이 흰 백합처럼 깨끗하도록 하세요
+skip    믿을 수 없습니까? / 그럼 잠시 입을 다물고 생각해 보세요
+rail    날개 없는 자도 하늘에 다가가게 하는 길…… / 이 또한 신의 배려일까요
+bye     다음에 전할 말은 용혈에서 받아 두겠습니다 / 당신에게 신의 축복이 있기를
+[zh-Hans]
+find    我有好消息要告诉你。 / 神的恩惠就藏在这里。
+get     正如我所告知的吧？ / 恩惠只会降临于相信之人。
+encount 恶魔出现了。 / ……看来我也不得不传达坏消息。
+after   污秽已被驱除。 / 要像这白百合一样纯洁。
+skip    你不相信吗？ / 那么，闭口反省片刻吧。
+rail    让无翼者也能接近天空的道路…… / 这也是神的安排吗。
+bye     下一个讯息，我会在龙穴领受。 / 愿神的祝福与你同在。
+[zh-Hant]
+find    我有好消息要告訴你。 / 神的恩惠就藏在這裡。
+get     正如我所告知的吧？ / 恩惠只會降臨於相信之人。
+encount 惡魔出現了。 / ……看來我也不得不傳達壞消息。
+after   汙穢已被驅除。 / 要像這白百合一樣純潔。
+skip    你不相信嗎？ / 那麼，閉口反省片刻吧。
+rail    讓無翼者也能接近天空的道路…… / 這也是神的安排嗎。
+bye     下一個訊息，我會在龍穴領受。 / 願神的祝福與你同在。
+
+== 244 スラオシャ (Sraosha) ==
+[ja]
+find    聞こえぬか？ / 地の下より、かすかな声がする
+get     汝の耳は、確かに聞き届けたのだ / その声に、報いるがよい
+encount 聞くに堪えぬ呻きよ…… / 悪よ、沈黙せよ！
+after   静寂が戻った…… / 汝の鼓動は、乱れておらぬようだな
+skip    答えぬか / ……それが汝の答えであると、聞いておこう
+rail    風の音に、祈りの声が混じるかと…… / いや、気のせいであったか
+bye     我は龍穴にて、耳を澄ませていよう / 呼べば必ず聞こえる。小さき声でも構わぬ
+[en]
+find    Do you not hear it? / A faint voice, from below the earth.
+get     Your ears heard it true. / Now, honor that voice.
+encount What unbearable groaning... / Evil, be silent!
+after   Silence has returned... / Your heartbeat, I hear, is steady.
+skip    You do not answer. / ...I shall take that as your answer.
+rail    I thought I heard prayers in the wind... / No, it was only my fancy.
+bye     I shall listen from the leyline fount. / Call, and I will hear. Even a whisper.
+[ko]
+find    들리지 않는가? / 땅 밑에서 희미한 목소리가 들린다
+get     그대의 귀는 분명히 들어 주었다 / 그 목소리에 보답하도록 하라
+encount 차마 듣기 힘든 신음이군…… / 악이여, 침묵하라!
+after   정적이 돌아왔다…… / 그대의 고동은 흐트러지지 않은 듯하군
+skip    대답하지 않는가 / ……그것이 그대의 답이라 들어 두겠다
+rail    바람 소리에 기도 소리가 섞였나 했더니…… / 아니, 기분 탓이었나
+bye     나는 용혈에서 귀를 기울이고 있겠다 / 부르면 반드시 들린다. 작은 목소리라도 좋다
+[zh-Hans]
+find    汝听不见吗？ / 地下传来了微弱的声音。
+get     汝之耳确实听见了。 / 回报那个声音吧。
+encount 不堪入耳的呻吟…… / 邪恶啊，沉默吧！
+after   寂静归来…… / 汝之心跳，似乎并未紊乱。
+skip    不回答吗。 / ……吾便将此当作汝之回答。
+rail    风声之中，似乎夹杂着祈祷…… / 不，是吾听错了吗。
+bye     吾将在龙穴侧耳倾听。 / 只要呼唤，吾必听见，低声亦无妨。
+[zh-Hant]
+find    汝聽不見嗎？ / 地下傳來了微弱的聲音。
+get     汝之耳確實聽見了。 / 回報那個聲音吧。
+encount 不堪入耳的呻吟…… / 邪惡啊，沉默吧！
+after   寂靜歸來…… / 汝之心跳，似乎並未紊亂。
+skip    不回答嗎。 / ……吾便將此當作汝之回答。
+rail    風聲之中，似乎夾雜著祈禱…… / 不，是吾聽錯了嗎。
+bye     吾將在龍穴側耳傾聽。 / 只要呼喚，吾必聽見，低聲亦無妨。
+
+== 245 ラファエル (Raphael) ==
+[ja]
+find    旅人よ、足元を見てごらん / 主は、時に恵みを道端へ置かれるのだ
+get     うむ、良い品だ / 魚であれば、なお良かったのだがな
+encount 悪魔か！ / 川魚の胆があれば、いぶして追い払うのだが……！
+after   傷を見せてごらん / 癒しは主に。手当ては、私に任せたまえ
+skip    先を急ぐのだな / 無理はするなよ。旅は、身体が資本だ
+rail    これなら、足にまめもできぬな！ / トビアスにも、使わせてやりたかった
+bye     私はここまでだが、旅は続く / 食事と睡眠を、おろそかにしないことだぞ
+[en]
+find    Look down at your feet, traveler. / The Lord sometimes leaves gifts by the road.
+get     Mm, a fine thing. / Though a fish would have been finer still.
+encount A demon! / If only I had fish gall to smoke it out...!
+after   Let me see your wounds. / The Lord heals. I merely dress them.
+skip    In a hurry, are you? / Mind yourself. Health carries a traveler.
+rail    No blisters for us today! / I wish Tobias could have used this.
+bye     I stop here, but your journey goes on. / Do not neglect your meals or your sleep.
+[ko]
+find    여행자여, 발밑을 보렴 / 주님은 때로 은혜를 길가에 놓아두신단다
+get     음, 좋은 물건이다 / 물고기였다면 더 좋았을 텐데
+encount 악마인가! / 물고기 쓸개가 있다면 태워서 쫓아낼 텐데……!
+after   상처를 보여 다오 / 치유는 주님께, 처치는 나에게 맡겨라
+skip    갈 길이 급하구나 / 무리하지 마라. 여행은 몸이 밑천이다
+rail    이거라면 발에 물집도 안 생기겠군! / 토비아스에게도 태워 주고 싶었다
+bye     나는 여기까지지만 여행은 계속된다 / 식사와 수면을 소홀히 하지 말도록
+[zh-Hans]
+find    旅人啊，看看脚下。 / 主有时会将恩惠放在路边。
+get     嗯，是件好东西。 / 若是鱼的话就更好了。
+encount 是恶魔！ / 要是有鱼胆，就能用烟熏走它了……！
+after   让我看看你的伤。 / 治愈在于主，包扎就交给我吧。
+skip    要赶路啊。 / 别勉强，旅行最重要的是身体。
+rail    这样脚就不会起水泡了！ / 真想让多俾亚也坐坐看。
+bye     我就到此为止，但旅途还会继续。 / 别忽视了饮食和睡眠哦。
+[zh-Hant]
+find    旅人啊，看看腳下。 / 主有時會將恩惠放在路邊。
+get     嗯，是件好東西。 / 若是魚的話就更好了。
+encount 是惡魔！ / 要是有魚膽，就能用煙燻走牠了……！
+after   讓我看看你的傷。 / 治癒在於主，包紮就交給我吧。
+skip    要趕路啊。 / 別勉強，旅行最重要的是身體。
+rail    這樣腳就不會起水泡了！ / 真想讓多俾亞也坐坐看。
+bye     我就到此為止，但旅途還會繼續。 / 別忽視了飲食和睡眠喔。
+
+== 246 サンダルフォン (Sandalphon) ==
+[ja]
+find    我が高みより、はっきりと見えておる / 汝の足元に、小さきものがあるぞ
+get     ふむ…… / 我が本来の身では、摘まむことも叶わぬな
+encount 小さき悪魔どもよ、うごめくか！ / 汝らの悲鳴、我が旋律に加えよう！
+after   静まったか…… / 今の戦い、なかなかの調べであった
+skip    捨て置くか / 汝の祈りがなくば、我が歌も始まらぬ
+rail    この高さでも、我が膝にすら届かぬ / だが、眺めは悪くないぞ
+bye     我は龍穴にて歌を紡がん / 汝の祈り、必ずや天へ届けようぞ
+[en]
+find    I see it plainly from my height. / Something small lies by your feet.
+get     Hmm... / In my true form, I could not even pinch it.
+encount Tiny demons, do you squirm! / I shall weave your screams into my melody!
+after   All is still... / That battle made for a fine tune.
+skip    You leave it be? / Without your prayer, my song cannot begin.
+rail    Even this height falls short of my knee. / Yet the view is not poor.
+bye     I shall weave songs at the leyline fount. / Your prayers shall surely reach Heaven.
+[ko]
+find    나의 높이에서는 똑똑히 보인다 / 그대 발밑에 작은 것이 있다
+get     흠…… / 내 본래의 몸으로는 집을 수도 없겠군
+encount 작은 악마들이여, 꿈틀대는가! / 너희의 비명을 내 선율에 더하겠다!
+after   고요해졌는가…… / 방금 싸움은 꽤 괜찮은 가락이었다
+skip    내버려 두는가 / 그대의 기도가 없으면 내 노래도 시작되지 않는다
+rail    이 높이도 내 무릎에조차 닿지 않는다 / 허나 전망은 나쁘지 않군
+bye     나는 용혈에서 노래를 짓겠다 / 그대의 기도를 반드시 하늘에 전하마
+[zh-Hans]
+find    从吾之高处看得一清二楚。 / 汝的脚边有个小东西。
+get     嗯…… / 若是吾原本之身，恐怕连捏都捏不住。
+encount 渺小的恶魔们，在蠕动吗！ / 吾要将你们的惨叫编入旋律！
+after   安静下来了吗…… / 方才的战斗，倒是首不错的曲子。
+skip    放着不管吗。 / 没有汝的祈祷，吾之歌便无从开始。
+rail    这般高度，连吾的膝盖都不到。 / 不过，景色倒是不坏。
+bye     吾将在龙穴编织歌曲。 / 汝之祈祷，吾必送达天上。
+[zh-Hant]
+find    從吾之高處看得一清二楚。 / 汝的腳邊有個小東西。
+get     嗯…… / 若是吾原本之身，恐怕連捏都捏不住。
+encount 渺小的惡魔們，在蠕動嗎！ / 吾要將你們的慘叫編入旋律！
+after   安靜下來了嗎…… / 方才的戰鬥，倒是首不錯的曲子。
+skip    放著不管嗎。 / 沒有汝的祈禱，吾之歌便無從開始。
+rail    這般高度，連吾的膝蓋都不到。 / 不過，景色倒是不壞。
+bye     吾將在龍穴編織歌曲。 / 汝之祈禱，吾必送達天上。
+
+== 247 ウリエル (Uriel) ==
+[ja]
+find    我が神の炎が照らし出しました / 闇に隠されしものが、ここに！
+get     神に感謝を！ / 貴方の光が、これを導いたのです
+encount 冒涜者め！ / 神の炎に焼かれ、悔い改めよ！！
+after   燃やし尽くしてもなお、穢れは残る…… / ですが、我が炎は消えません！
+skip    触れぬのですね / ならば、せめて焼き清めて参りましょう
+rail    おお、天の星々が近い！ / あの光こそ、我らの目指す所です！
+bye     私は龍穴にて、門の番をいたします / 闇に迷われた時は、炎を目印に！
+[en]
+find    The fire of my God has revealed it. / Here lies what the darkness hid!
+get     Thanks be to God! / Your light has led us to this.
+encount Blasphemer! / Burn in God's fire, and repent!!
+after   Though I burn it all, some filth remains... / But my flame shall never die!
+skip    You will not touch it? / Then let me at least purify it by fire.
+rail    Oh, the stars of heaven are near! / That light is where we are bound!
+bye     I shall stand guard at the leyline fount. / If you are lost in the dark, seek my flame!
+[ko]
+find    나의 신의 불꽃이 비추어 냈습니다 / 어둠에 감춰진 것이 이곳에!
+get     신께 감사를! / 당신의 빛이 이것을 인도한 것입니다
+encount 모독자여! / 신의 불꽃에 타며 회개하라!!
+after   다 불태워도 여전히 더러움은 남는다…… / 하지만 저의 불꽃은 꺼지지 않습니다!
+skip    손대지 않으시는군요 / 그럼 하다못해 불로 정화하고 가지요
+rail    오오, 하늘의 별들이 가깝다! / 저 빛이야말로 우리가 향할 곳입니다!
+bye     저는 용혈에서 문을 지키겠습니다 / 어둠 속에서 헤맬 때는 불꽃을 표지로!
+[zh-Hans]
+find    我神之火焰已将其照亮。 / 隐于黑暗之物，就在这里！
+get     感谢神！ / 是您的光芒指引了它。
+encount 亵渎者！ / 在神之火焰中焚烧，悔改吧！！
+after   纵使烧尽，污秽依然残留…… / 但是，我的火焰永不熄灭！
+skip    您不去碰它吗。 / 那么，至少让我以火净化它吧。
+rail    哦哦，天上的群星近在眼前！ / 那道光芒，正是我们的目标！
+bye     我将在龙穴看守大门。 / 若在黑暗中迷途，请以火焰为记！
+[zh-Hant]
+find    我神之火焰已將其照亮。 / 隱於黑暗之物，就在這裡！
+get     感謝神！ / 是您的光芒指引了它。
+encount 褻瀆者！ / 在神之火焰中焚燒，悔改吧！！
+after   縱使燒盡，汙穢依然殘留…… / 但是，我的火焰永不熄滅！
+skip    您不去碰它嗎。 / 那麼，至少讓我以火淨化它吧。
+rail    喔喔，天上的群星近在眼前！ / 那道光芒，正是我們的目標！
+bye     我將在龍穴看守大門。 / 若在黑暗中迷途，請以火焰為記！
+
+== 248 カマエル (Camael) ==
+[ja]
+find    ここに、神の面影が残っています / 確かめてみるとよいでしょう
+get     戦利品だ / 正義を為す者には、当然の報酬です
+encount 待ちかねたぞ、悪魔ども！ / 懲罰の時だ！　震えて待つがよい！
+after   ……もう終わりか / 私ひとりで、十分だったようですね
+skip    見逃すというのですか / 私ならば、砕いてでも確かめますが
+rail    火の星へ帰る道のようだ…… / いや、感傷に浸っている暇はありません
+bye     私は龍穴にて、戦火を絶やさずにおく / 破壊が必要ならば、いつでも命じなさい
+[en]
+find    A trace of God's visage remains here. / You would do well to look.
+get     Spoils of war. / A fitting reward for one who does justice.
+encount I have been waiting for you, demons! / The hour of punishment! Tremble!
+after   ...Over already? / It seems I alone was more than enough.
+skip    You would overlook it? / I would smash it open to be sure.
+rail    Like a road home to the red star... / No, there is no time for sentiment.
+bye     I shall keep the war-fire lit at the fount. / When you need destruction, but say the word.
+[ko]
+find    이곳에 신의 자취가 남아 있습니다 / 확인해 보는 것이 좋겠지요
+get     전리품이다 / 정의를 행하는 자에게는 당연한 보수입니다
+encount 기다리다 지쳤다, 악마들이여! / 징벌의 때다! 떨면서 기다려라!
+after   ……벌써 끝인가 / 저 혼자로 충분했던 모양이군요
+skip    못 본 척하시는 겁니까 / 저라면 부수어서라도 확인하겠습니다만
+rail    불의 별로 돌아가는 길 같군…… / 아니, 감상에 젖을 틈은 없습니다
+bye     저는 용혈에서 전화를 지키고 있겠습니다 / 파괴가 필요하다면 언제든 명하십시오
+[zh-Hans]
+find    这里残留着神的面影。 / 您不妨确认一下。
+get     这是战利品。 / 是行正义者应得的报酬。
+encount 等候多时了，恶魔们！ / 惩罚的时刻到了！颤抖吧！
+after   ……这就结束了吗。 / 看来有我一个就足够了。
+skip    您要视而不见吗。 / 换作是我，砸碎了也要确认。
+rail    仿佛是回归火之星的路…… / 不，没有时间沉浸于感伤。
+bye     我会在龙穴让战火永不熄灭。 / 若需要破坏，请随时下令。
+[zh-Hant]
+find    這裡殘留著神的面影。 / 您不妨確認一下。
+get     這是戰利品。 / 是行正義者應得的報酬。
+encount 等候多時了，惡魔們！ / 懲罰的時刻到了！顫抖吧！
+after   ……這就結束了嗎。 / 看來有我一個就足夠了。
+skip    您要視而不見嗎。 / 換作是我，砸碎了也要確認。
+rail    彷彿是回歸火之星的路…… / 不，沒有時間沉浸於感傷。
+bye     我會在龍穴讓戰火永不熄滅。 / 若需要破壞，請隨時下令。
+
+== 249 メルキセデク (Melchizedek) ==
+[ja]
+find    待った！　救世主の勘が働いたぞ！ / ここは、私が先に見つけたからな！
+get     むむ、君の方が一歩早かったか！ / だが、パンを分ける心は忘れるなよ！
+encount 言って分からん奴のお出ましだ！ / よし、殴って平和を説くぞ！
+after   今日も平和が守られた！ / ……拳が少々痛むが、平和の痛みだ！
+skip    見ないのか？　ならば私の勝ちだな！ / 救世ポイント、一点先取だ！
+rail    おお、速い！　これなら / 一日に何回も救世できるではないか！
+bye     一時休戦だ、ライバルよ！ / 龍穴で腹ごしらえをして、次の救世に備える！
+[en]
+find    Wait! My savior's instinct is at work! / And I found this first, all right!?
+get     Hrm, so you were one step ahead! / But do not forget to share your bread!
+encount Here come some who will not listen! / Right, let us preach peace with our fists!
+after   Peace is preserved once more! / ...My knuckles hurt, but it's peaceful pain!
+skip    Not looking? Then I win! / That's one salvation point for me!
+rail    Oh, so fast! At this rate, / I could save the world many times a day!
+bye     A truce for now, my rival! / I'll eat at the fount and prepare to save more!
+[ko]
+find    잠깐! 구세주의 감이 작동했다! / 여기는 내가 먼저 찾은 거다!
+get     음, 네가 한발 빨랐나! / 하지만 빵을 나누는 마음은 잊지 마라!
+encount 말로 해선 모르는 녀석들이 납셨군! / 좋아, 주먹으로 평화를 설파하자!
+after   오늘도 평화가 지켜졌다! / ……주먹이 좀 아프지만 평화의 아픔이다!
+skip    안 보는 거냐? 그럼 내가 이겼군! / 구세 포인트, 선취점이다!
+rail    오오, 빠르다! 이거라면 / 하루에 몇 번이고 세상을 구할 수 있겠군!
+bye     일시 휴전이다, 라이벌이여! / 용혈에서 배를 채우고 다음 구세에 대비하겠다!
+[zh-Hans]
+find    等等！救世主的直觉启动了！ / 这里可是我先发现的！
+get     唔，还是你快了一步吗！ / 不过，别忘了分享面包之心！
+encount 说不通的家伙登场了！ / 好，用拳头来宣扬和平！
+after   今天和平也得到了守护！ / ……拳头有点疼，但这是和平之痛！
+skip    不看吗？那就算我赢了！ / 救世积分，我先得一分！
+rail    哦哦，好快！这样的话， / 一天岂不是能救世好几次！
+bye     暂时休战吧，对手！ / 我去龙穴填饱肚子，准备下一次救世！
+[zh-Hant]
+find    等等！救世主的直覺啟動了！ / 這裡可是我先發現的！
+get     唔，還是你快了一步嗎！ / 不過，別忘了分享麵包之心！
+encount 說不通的傢伙登場了！ / 好，用拳頭來宣揚和平！
+after   今天和平也得到了守護！ / ……拳頭有點疼，但這是和平之痛！
+skip    不看嗎？那就算我贏了！ / 救世積分，我先得一分！
+rail    喔喔，好快！這樣的話， / 一天豈不是能救世好幾次！
+bye     暫時休戰吧，對手！ / 我去龍穴填飽肚子，準備下一次救世！
+
+== 250 マンセマット (Mastema) ==
+[ja]
+find    おや、神が何かを隠されたようですよ / 暴いてみたくはありませんか？
+get     神の思し召し…… / とでも言っておきましょうか、フフフ
+encount おお、なんと嘆かわしい！ / 悪魔が貴方を狙っているではありませんか！
+after   罠と知っていたのでは、と？ / まさか……私を疑うのですか？
+skip    誘惑に負けませんでしたね / ええ、もちろん試したのですとも
+rail    天へ至る道か、地に堕ちる道か…… / 乗ってみれば分かりますよ
+bye     私の役目は、ひとまずここまで / 龍穴より、貴方を見ていますよ……フフフ
+[en]
+find    It seems God has hidden something here. / Would you not like to expose it?
+get     The will of God... / or so I shall say. Hahaha.
+encount Oh, how deplorable! / A demon has its sights set on you!
+after   Did I know it was a trap? / Perish the thought... Do you doubt me?
+skip    You resisted temptation, I see. / Yes, I was testing you, of course.
+rail    Does it rise to Heaven or fall to earth...? / You will know once you ride it.
+bye     My role ends here for now. / I will be watching you... Hahaha.
+[ko]
+find    이런, 신께서 무언가를 숨기신 모양이군요 / 밝혀내고 싶지 않으십니까?
+get     신의 뜻…… / 이라고나 해 둘까요, 후후후
+encount 오오, 이 얼마나 통탄스러운 일입니까! / 악마가 당신을 노리고 있지 않습니까!
+after   함정인 걸 알고 있었던 것 아니냐고요? / 설마…… 저를 의심하십니까?
+skip    유혹에 넘어가지 않으셨군요 / 네, 물론 시험한 것이고말고요
+rail    하늘에 이르는 길일까, 땅에 떨어지는 길일까…… / 타 보면 알 수 있습니다
+bye     제 역할은 일단 여기까지 / 용혈에서 당신을 지켜보고 있겠습니다…… 후후후
+[zh-Hans]
+find    哎呀，神似乎藏起了什么。 / 你不想揭开看看吗？
+get     这是神的旨意…… / 姑且就这么说吧，呵呵呵。
+encount 哦哦，何其可悲！ / 恶魔不是盯上你了吗！
+after   你问我是不是早就知道是陷阱？ / 怎么会……你在怀疑我吗？
+skip    没有输给诱惑呢。 / 是的，我当然是在考验你。
+rail    是通往天界之路，还是坠落大地之路…… / 坐上去就知道了。
+bye     我的职责暂且到此为止。 / 我会在龙穴看着你的……呵呵呵。
+[zh-Hant]
+find    哎呀，神似乎藏起了什麼。 / 您不想揭開看看嗎？
+get     這是神的旨意…… / 姑且就這麼說吧，呵呵呵。
+encount 喔喔，何其可悲！ / 惡魔不是盯上您了嗎！
+after   您問我是不是早就知道是陷阱？ / 怎麼會……您在懷疑我嗎？
+skip    沒有輸給誘惑呢。 / 是的，我當然是在考驗您。
+rail    是通往天界之路，還是墜落大地之路…… / 搭上去就知道了。
+bye     我的職責暫且到此為止。 / 我會在龍穴看著您的……呵呵呵。
+
+== 251 アールマティ (Armaiti) ==
+[ja]
+find    この先に、何かの気配を感じます / 確かめてみませんか？
+get     良いものが見つかりましたね / あなたの歩みの助けとなりますように
+encount お気をつけください / 隠れていたのは、悪魔のようです！
+after   危険な目に遭わせてしまいましたね…… / ご無事で何よりです
+skip    わかりました / 慎重であることも、大切な心がけです
+rail    これは、隠されたマガツロ…… / 新たな道が開けるかもしれません
+bye     ここまでご一緒できて光栄でした / 龍穴にて、再びお会いしましょう
+[en]
+find    I sense something hidden just ahead. / Shall we see what it is?
+get     What a fine discovery. / May it aid you on your journey.
+encount Please, be careful! / It was a demon that lay in hiding!
+after   Forgive me for leading you into danger. / I am relieved to see you unharmed.
+skip    I understand. / Caution, too, is a virtue.
+rail    A hidden Magatsu Rail... / Perhaps it will open a new path for you.
+bye     It was an honor to walk beside you. / Let us meet again at the leyline fount.
+[ko]
+find    이 앞에서 무언가의 기척이 느껴집니다 / 확인해 보시겠습니까?
+get     좋은 것을 찾았군요 / 당신의 여정에 도움이 되기를 바랍니다
+encount 조심하세요! / 숨어 있던 것은 악마인 것 같습니다!
+after   위험에 빠지게 해서 죄송합니다…… / 무사하셔서 다행입니다
+skip    알겠습니다 / 신중함 또한 소중한 마음가짐이지요
+rail    이것은 숨겨진 마가츠로…… / 새로운 길이 열릴지도 모르겠군요
+bye     함께할 수 있어 영광이었습니다 / 용혈에서 다시 만나요
+[zh-Hans]
+find    我感觉到前方有什么气息。 / 要不要去确认一下？
+get     找到了好东西呢。 / 愿它能助你前行。
+encount 请小心！ / 藏在这里的似乎是恶魔！
+after   让你遭遇危险了…… / 你平安无事就好。
+skip    我明白了。 / 谨慎也是一种可贵的品质。
+rail    这是隐藏的祸径…… / 或许能为你开辟新的道路。
+bye     能与你同行，是我的荣幸。 / 让我们在龙穴再会吧。
+[zh-Hant]
+find    我感覺到前方有某種氣息。 / 要不要去確認看看呢？
+get     找到了好東西呢。 / 願它能成為你旅途上的助力。
+encount 請小心！ / 躲在這裡的似乎是惡魔！
+after   讓你遭遇危險了…… / 你平安無事真是太好了。
+skip    我明白了。 / 謹慎也是很重要的。
+rail    這是隱藏的禍路…… / 或許能為你開啟新的道路。
+bye     能與你同行是我的榮幸。 / 讓我們在龍穴再會吧。

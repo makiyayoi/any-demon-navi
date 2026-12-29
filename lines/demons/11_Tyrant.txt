@@ -1,0 +1,550 @@
+# 魔王 (Tyrant) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 76 アモン (Amon) ==
+[ja]
+find    アー！　モー！　何かあるぞ！ / 我がクチバシで、つついてくれようか！
+get     アー！　これは上物である！ / アメンも羨むであろうよ！
+encount モー！　不埒な輩め！ / 我が炎で、こんがり焼いてくれる！
+after   アー……羽根が何枚か抜けたのである / まあ、確かなものなど何もないからな！
+skip    モー！　行くのであるか？ / 未来は不確か。それもまた良し！
+rail    アー！　これは楽である！ / だが、我には自前の翼があるのだぞ？
+bye     アー！　モー！　しばしの別れである！ / 龍穴で羽繕いでもしておるぞ！
+[en]
+find    Ah! Mon! There is something here! / Shall I peck at it with my beak?
+get     Ah! A fine specimen indeed! / Amun himself would be envious!
+encount Mon! Insolent wretch! / My flames shall roast you to a crisp!
+after   Ah... I have lost a few feathers. / Well, nothing in this world is certain!
+skip    Mon! You are leaving it? / The future is unsure. So be it!
+rail    Ah! Now this is comfortable! / Though I do have wings of my own, you know?
+bye     Ah! Mon! We part for a while! / I shall be preening at the leyline fount!
+[ko]
+find    아! 몬! 뭔가 있도다! / 내 부리로 쪼아 볼까!
+get     아! 이건 상등품이로다! / 아멘도 부러워하겠구나!
+encount 몬! 발칙한 녀석! / 내 불꽃으로 노릇노릇 구워 주마!
+after   아…… 깃털이 몇 장 빠졌도다 / 뭐, 확실한 것 따위는 아무것도 없으니까!
+skip    몬! 가는 것인가? / 미래는 불확실하다. 그 또한 좋지!
+rail    아! 이건 편하도다! / 하지만 나에겐 내 날개가 있단 말이다?
+bye     아! 몬! 잠시 이별이로다! / 용혈에서 깃털이나 다듬고 있겠다!
+[zh-Hans]
+find    啊！蒙！那里有东西！ / 让吾用鸟喙啄啄看吧！
+get     啊！这可是上等货色！ / 连阿蒙也会羡慕的！
+encount 蒙！无礼之徒！ / 吾之火焰会把你烤得外焦里嫩！
+after   啊……掉了几根羽毛。 / 也罢，世上本就没有确定之事！
+skip    蒙！要走了吗？ / 未来难料，这样也好！
+rail    啊！这可真轻松！ / 不过，吾可是有自己的翅膀哦？
+bye     啊！蒙！暂且告别了！ / 吾就在龙穴梳理羽毛吧！
+[zh-Hant]
+find    啊！蒙！那裡有東西！ / 讓吾用鳥喙啄啄看吧！
+get     啊！這可是上等貨色！ / 連阿蒙也會羨慕的！
+encount 蒙！無禮之徒！ / 吾之火焰會把你烤得外酥內嫩！
+after   啊……掉了幾根羽毛。 / 也罷，世上本就沒有確定之事！
+skip    蒙！要走了嗎？ / 未來難料，這樣也好！
+rail    啊！這可真輕鬆！ / 不過，吾可是有自己的翅膀喔？
+bye     啊！蒙！暫且告別了！ / 吾就在龍穴梳理羽毛吧！
+
+== 78 メフィスト (Mephisto) ==
+[ja]
+find    おや、何やら匂いますねえ / 覗いてみるかね？　代価は要りませんとも！
+get     おめでとう、実に結構な品だ！ / ああ、魂で払えとは言いませんよ……今はね
+encount おやおや、悪魔が潜んでいたとは！ / ……私のことではありませんよ？
+after   いやあ、残念無念！ / これは契約外の事故、というやつですな
+skip    見ないのですか？ / 好奇心こそ、人を高みへ導くというのに！
+rail    これは快適な旅路だ！ / 行き先が天か地獄かは、お楽しみですよ
+bye     では、契約に従い一旦失礼しますよ / ご用命は、龍穴まで……ククク！
+[en]
+find    My, my, something smells enticing! / Care for a peek? It's free of charge!
+get     Congratulations, a splendid article! / Oh, I won't ask for your soul... yet.
+encount Good heavens, a demon was lurking here! / ...No, no, I don't mean me.
+after   Oh, what a pity! / Call it an accident, not covered by contract.
+skip    You won't look? / But curiosity is what lifts man higher!
+rail    What a pleasant way to travel! / Heaven or hell? That's half the fun.
+bye     As per our contract, I take my leave. / Inquire at the leyline fount... Heheheh!
+[ko]
+find    이런, 뭔가 냄새가 나는군요 / 들여다보시겠습니까? 대가는 필요 없습니다!
+get     축하합니다, 실로 훌륭한 물건이군요! / 아, 영혼으로 갚으라곤 안 합니다…… 지금은요
+encount 이런 이런, 악마가 도사리고 있었군요! / ……제 이야기가 아닙니다?
+after   이야, 아쉽고 원통하군요! / 이건 계약에 없는 사고라는 겁니다
+skip    안 보시는 겁니까? / 호기심이야말로 인간을 높은 곳으로 이끄는데!
+rail    이거 쾌적한 여행길이군요! / 행선지가 천국일지 지옥일지는 기대하시지요
+bye     그럼 계약에 따라 일단 실례하겠습니다 / 용무는 용혈까지…… 크크크!
+[zh-Hans]
+find    哎呀，有股诱人的气味呢。 / 您要瞧瞧吗？不收代价哦！
+get     恭喜，真是件上好的东西！ / 啊，我不会要您用灵魂支付的……目前是。
+encount 哎呀呀，居然有恶魔潜伏！ / ……我可不是在说自己哦？
+after   唉，真是遗憾！ / 这就叫作合同之外的意外。
+skip    您不看吗？ / 好奇心才能引领人类登上高峰啊！
+rail    真是舒适的旅途！ / 目的地是天堂还是地狱，敬请期待。
+bye     那么，依照契约，我先告辞了。 / 有何吩咐，请到龙穴……呵呵呵！
+[zh-Hant]
+find    哎呀，有股誘人的氣味呢。 / 您要瞧瞧嗎？不收代價喔！
+get     恭喜，真是件上好的東西！ / 啊，我不會要您用靈魂支付的……目前是。
+encount 哎呀呀，竟然有惡魔潛伏！ / ……我可不是在說自己喔？
+after   唉，真是遺憾！ / 這就叫作契約之外的意外。
+skip    您不看嗎？ / 好奇心才能引領人類登上高峰啊！
+rail    真是舒適的旅途！ / 目的地是天堂還是地獄，敬請期待。
+bye     那麼，依照契約，我先告辭了。 / 有何吩咐，請到龍穴……呵呵呵！
+
+== 79 シュウ (Chi You) ==
+[ja]
+find    鉄の匂いがする…… / 武器か、さもなくば武器となるものぞ
+get     鍛えれば、刃となろう / 使う者次第でな
+encount 戦だ！　霧を呼べ！ / 敵の目を奪い、一息に討て！
+after   兵は倒れても、戦は終わらぬ…… / 我が乱も、いまだ続いておる
+skip    退くか / 天下を狙う者は、時を見るものよ
+rail    指南車などなくとも、道は一筋か / 黄帝が見れば、悔しがろうな！
+bye     我は龍穴にて、新たな武器を鍛えておく / 汝の乱に、足りぬものがあれば申せ
+[en]
+find    I smell iron... / A weapon, or something that shall become one.
+get     Forge it, and it will be a blade. / It all depends on who wields it.
+encount War! Call forth the fog! / Blind them, and strike them down at once!
+after   Soldiers fall, yet war does not end... / My own rebellion rages on still.
+skip    You withdraw? / He who seeks the realm must bide his time.
+rail    A straight road, with no need of a compass! / How the Yellow Emperor would fume!
+bye     I shall forge new weapons at the fount. / Tell me what your own rebellion lacks.
+[ko]
+find    쇠 냄새가 난다…… / 무기이거나, 무기가 될 것이다
+get     벼리면 칼날이 되리라 / 쓰는 자 하기에 달렸지
+encount 전쟁이다! 안개를 불러라! / 적의 눈을 빼앗고 단숨에 쳐라!
+after   병사는 쓰러져도 전쟁은 끝나지 않는다…… / 내 반란 또한 아직 이어지고 있다
+skip    물러나는가 / 천하를 노리는 자는 때를 보는 법이다
+rail    지남차 따위 없어도 길은 외줄기인가 / 황제가 보면 분해하겠군!
+bye     나는 용혈에서 새 무기를 벼려 두겠다 / 그대의 반란에 부족한 것이 있으면 말하라
+[zh-Hans]
+find    有铁的气味…… / 是兵器，或是将成为兵器之物。
+get     经过锻造，便能化为利刃。 / 就看使用者如何了。
+encount 开战！唤来浓雾！ / 夺去敌人的视线，一举讨伐！
+after   士兵虽倒，战争不息…… / 吾之叛乱，至今仍在继续。
+skip    要撤退吗。 / 觊觎天下之人，当审时度势。
+rail    无需指南车，道路亦是笔直吗。 / 黄帝见了，定会懊恼！
+bye     吾在龙穴锻造新的兵器。 / 汝之叛乱若有所缺，尽管说来。
+[zh-Hant]
+find    有鐵的氣味…… / 是兵器，或是將成為兵器之物。
+get     經過鍛造，便能化為利刃。 / 就看使用者如何了。
+encount 開戰！喚來濃霧！ / 奪去敵人的視線，一舉討伐！
+after   士兵雖倒，戰爭不息…… / 吾之叛亂，至今仍在繼續。
+skip    要撤退嗎。 / 覬覦天下之人，當審時度勢。
+rail    無需指南車，道路亦是筆直嗎。 / 黃帝見了，定會懊惱！
+bye     吾在龍穴鍛造新的兵器。 / 汝之叛亂若有所缺，儘管說來。
+
+== 80 スルト (Surt) ==
+[ja]
+find    この下に、熱を帯びたものがある！ / 掘り起こせ、焼いてしまう前にな！
+get     燃え残ったか、運の良い宝よ！ / 汝にくれてやろう
+encount 敵か！　面白い！ / 我がレーヴァテインの薪としてくれる！
+after   ぬるい！　ぬるすぎる！ / 準備運動にもならぬわ！
+skip    捨て置くなら、燃やすか？ / ……冗談だ
+rail    空を走る道か！ / 炎をまとって駆け抜けようぞ！
+bye     我は龍穴の底で燻っていよう / 戦の火が上がれば、いつでも呼べ！
+[en]
+find    Something hot lies beneath! / Dig it up before I burn it!
+get     It survived the flames! Lucky treasure! / I shall let you have it.
+encount A foe! Splendid! / It shall be kindling for Laevateinn!
+after   Lukewarm! Far too lukewarm! / That was hardly a warm-up!
+skip    If you will not take it, shall I burn it? / ...I jest.
+rail    A road through the sky! / Let us tear across it wreathed in flame!
+bye     I shall smolder beneath the leyline fount. / Call me when the fires of war are lit!
+[ko]
+find    이 아래에 열을 띤 것이 있다! / 파내라, 태워 버리기 전에!
+get     타지 않고 남았나, 운 좋은 보물이군! / 그대에게 주마
+encount 적인가! 재미있군! / 내 레바테인의 장작으로 삼아 주마!
+after   미지근하다! 너무 미지근해! / 준비 운동도 안 되는군!
+skip    버려둘 거라면 태울까? / ……농담이다
+rail    하늘을 달리는 길인가! / 불꽃을 두르고 내달리자!
+bye     나는 용혈 밑바닥에서 연기나 피우고 있겠다 / 전쟁의 불길이 오르면 언제든 불러라!
+[zh-Hans]
+find    这下面有炽热之物！ / 趁吾还没烧掉它，挖出来！
+get     没被烧光吗，真是走运的宝物！ / 就给汝吧。
+encount 是敌人！有意思！ / 让它成为吾之雷瓦汀的柴薪！
+after   温吞！太温吞了！ / 连热身都算不上！
+skip    若要丢下它，不如烧了？ / ……说笑而已。
+rail    在空中奔驰的道路吗！ / 裹着火焰冲过去吧！
+bye     吾就在龙穴底下闷烧着。 / 战火燃起时，随时唤吾！
+[zh-Hant]
+find    這下面有熾熱之物！ / 趁吾還沒燒掉它，挖出來！
+get     沒被燒光嗎，真是走運的寶物！ / 就給汝吧。
+encount 是敵人！有意思！ / 讓牠成為吾之雷瓦汀的柴薪！
+after   溫吞！太溫吞了！ / 連熱身都算不上！
+skip    若要丟下它，不如燒了？ / ……說笑罷了。
+rail    在空中奔馳的道路嗎！ / 裹著火焰衝過去吧！
+bye     吾就在龍穴底下悶燒著。 / 戰火燃起時，隨時喚吾！
+
+== 81 ベルゼブブ (Beelzebub) ==
+[ja]
+find    我が蠅どもが騒いでおる…… / この地に、甘き香りのものがあるぞ
+get     ほう、腐ってはおらぬな / ならば汝が持つがよい
+encount ジュジュ……羽音に釣られて出たか / 汝よ、喰らい尽くせ！
+after   後に残るは骸のみ…… / 蠅どもが喜んでおるわ、ジュジュジュ！
+skip    手を付けぬのか / いずれ腐り果て、蠅の苗床となろうぞ
+rail    宙を翔ける道か / 蠅の王には、もとより不要のものよ
+bye     我は龍穴に巣を張ろう / 汝の周りに、常に一匹は残しておくぞ……
+[en]
+find    My flies are astir... / Something sweet-scented lies here.
+get     Oh? It has not rotted. / Then you may keep it.
+encount Bzzzt... Drawn out by the buzzing? / Devour it whole!
+after   Only a carcass remains... / My flies are delighted. Bzzz-zzz!
+skip    You will not touch it? / Then it shall rot, and cradle my maggots.
+rail    A road that soars through the air. / The Lord of Flies has no need of one.
+bye     I shall nest at the leyline fount. / One fly will always stay by your side...
+[ko]
+find    내 파리들이 소란스럽군…… / 이 땅에 달콤한 향기가 나는 것이 있다
+get     호오, 썩지는 않았군 / 그렇다면 그대가 가지도록 하라
+encount 쉬쉭…… 날갯짓 소리에 이끌려 나왔나 / 그대여, 모조리 먹어 치워라!
+after   남는 것은 시체뿐…… / 파리들이 기뻐하는구나, 쉬쉬쉭!
+skip    손대지 않는 것인가 / 언젠가 썩어 문드러져 파리의 모판이 되리라
+rail    허공을 나는 길인가 / 파리의 왕에게는 애초에 필요 없는 것이다
+bye     나는 용혈에 둥지를 틀겠다 / 그대 곁에 항상 한 마리는 남겨 두마……
+[zh-Hans]
+find    吾之苍蝇们躁动起来了…… / 此处有散发甜香之物。
+get     哦，还没有腐烂。 / 那么汝就拿着吧。
+encount 嗡嗡……被振翅声引出来了吗。 / 汝啊，将其吞噬殆尽！
+after   只剩下尸骸了…… / 苍蝇们很高兴呢，嗡嗡嗡！
+skip    不去碰它吗。 / 它终将腐烂，成为苍蝇的苗床。
+rail    翱翔空中的道路吗。 / 对苍蝇之王来说，本就无此必要。
+bye     吾将在龙穴筑巢。 / 汝的身边，永远会留有一只苍蝇……
+[zh-Hant]
+find    吾之蒼蠅們躁動起來了…… / 此處有散發甜香之物。
+get     哦，還沒有腐爛。 / 那麼汝就拿著吧。
+encount 嘖嘖……被振翅聲引出來了嗎。 / 汝啊，將其吞噬殆盡！
+after   只剩下屍骸了…… / 蒼蠅們很高興呢，嘖嘖嘖！
+skip    不去碰它嗎。 / 它終將腐爛，成為蒼蠅的苗床。
+rail    翱翔空中的道路嗎。 / 對蒼蠅之王來說，本就無此必要。
+bye     吾將在龍穴築巢。 / 汝的身邊，永遠會留有一隻蒼蠅……
+
+== 82 アリオク (Arioch) ==
+[ja]
+find    獲物の匂いだ…… / 獅子の鼻は、欺けぬぞ
+get     獅子の分け前だ、受け取れ / 復讐の糧とするがよい
+encount 我が牙の前に立つか！ / その血と涙、残らず啜ってくれよう！
+after   仕掛けた者の恨み、確かに喰らった…… / 美味であったぞ
+skip    見逃すか / 復讐なき心とは、静かなものよな
+rail    風に、血の匂いが混じっておる…… / 駆けるぞ、獅子の如く！
+bye     我は龍穴にて牙を研ぐ / 復讐の相手が現れたなら、我が名を呼べ
+[en]
+find    The scent of prey... / None can deceive a lion's nose.
+get     The lion's share. Take it. / Let it feed your vengeance.
+encount You stand before my fangs! / I shall drink your blood and tears dry!
+after   I have devoured the grudge laid here... / It was delicious.
+skip    You let it go? / How quiet is a heart without vengeance.
+rail    The wind carries the scent of blood... / Let us run, as lions do!
+bye     I shall whet my fangs at the leyline fount. / Call me when you find one to avenge.
+[ko]
+find    사냥감의 냄새다…… / 사자의 코는 속일 수 없다
+get     사자의 몫이다, 받아라 / 복수의 양식으로 삼아라
+encount 내 송곳니 앞에 서는가! / 그 피와 눈물을 남김없이 마셔 주마!
+after   덫을 놓은 자의 원한, 확실히 먹어 치웠다…… / 맛이 좋았다
+skip    놓아주는가 / 복수 없는 마음이란 고요한 것이군
+rail    바람에 피 냄새가 섞여 있다…… / 달리자, 사자처럼!
+bye     나는 용혈에서 송곳니를 갈겠다 / 복수할 상대가 나타나면 내 이름을 불러라
+[zh-Hans]
+find    是猎物的气味…… / 休想瞒过狮子的鼻子。
+get     这是狮子的份，拿去。 / 作为复仇的食粮吧。
+encount 竟敢站在吾之獠牙前！ / 吾要饮尽你的血与泪！
+after   设下埋伏者的怨恨，吾确实吞下了…… / 甚是美味。
+skip    要放过它吗。 / 没有复仇之念的心，真是平静。
+rail    风中夹杂着血腥味…… / 奔跑吧，像狮子一样！
+bye     吾将在龙穴磨砺獠牙。 / 若复仇的对象出现，便唤吾之名。
+[zh-Hant]
+find    是獵物的氣味…… / 休想瞞過獅子的鼻子。
+get     這是獅子的份，拿去。 / 作為復仇的食糧吧。
+encount 竟敢站在吾之獠牙前！ / 吾要飲盡你的血與淚！
+after   設下埋伏者的怨恨，吾確實吞下了…… / 甚是美味。
+skip    要放過它嗎。 / 沒有復仇之念的心，真是平靜。
+rail    風中夾雜著血腥味…… / 奔跑吧，像獅子一樣！
+bye     吾將在龍穴磨礪獠牙。 / 若復仇的對象出現，便喚吾之名。
+
+== 83 ベリアル (Belial) ==
+[ja]
+find    無価値なる地に、何かが埋もれておる / 値打ちは、汝が決めるがよい
+get     ほう、価値を見出したか / ならばそれは、もはや石くれではない
+encount よく燃えそうな輩が来た / 我が炎の美しさ、骨の髄まで味わわせよう
+after   灰となれば、皆等しく無価値…… / 公平なものであろう？
+skip    汝には、価値なきものと映ったか / 我も、よくそう言われたものだ……
+rail    天を翔けるとは、堕ちた我への皮肉か / ククク……嫌いではない
+bye     我は龍穴へ去る / 無価値なる我を、惜しむか？　……物好きめ
+[en]
+find    Something is buried in this worthless land. / You may decide its value.
+get     Oh? You have found worth in it. / Then it is no longer a mere stone.
+encount Here comes good kindling. / My fair flames shall sear it to the marrow.
+after   As ash, all are equally worthless... / Quite fair, would you not say?
+skip    So you saw no value in it. / I was often told the same...
+rail    To soar the heavens, fallen as I am... / What irony. I do not dislike it.
+bye     I depart for the leyline fount. / You would miss one so worthless? How odd.
+[ko]
+find    무가치한 땅에 무언가 묻혀 있다 / 값어치는 그대가 정하도록 하라
+get     호오, 가치를 찾아냈는가 / 그렇다면 그것은 더 이상 돌멩이가 아니다
+encount 잘 탈 것 같은 놈이 왔군 / 내 불꽃의 아름다움을 뼛속까지 맛보게 하마
+after   재가 되면 모두 똑같이 무가치…… / 공평하지 않은가?
+skip    그대에겐 가치 없는 것으로 보였는가 / 나도 자주 그런 말을 들었지……
+rail    하늘을 날다니 타락한 나에 대한 비아냥인가 / 크크크…… 싫지는 않군
+bye     나는 용혈로 떠난다 / 무가치한 나를 아쉬워하느냐? ……별난 놈
+[zh-Hans]
+find    无价值之地，埋藏着某物。 / 其价值，由汝来定。
+get     哦，发现其价值了吗。 / 那么它便不再是顽石。
+encount 来了个很好烧的家伙。 / 让它彻骨品尝吾之美丽火焰吧。
+after   化为灰烬后，众生同样毫无价值…… / 很公平吧？
+skip    在汝眼中，它毫无价值吗。 / 吾也常被人这么说……
+rail    让堕落的吾翱翔天际，是在讽刺吗。 / 呵呵呵……吾倒不讨厌。
+bye     吾要去往龙穴了。 / 汝会惋惜无价值的吾吗？……真是怪人。
+[zh-Hant]
+find    無價值之地，埋藏著某物。 / 其價值，由汝來定。
+get     哦，發現其價值了嗎。 / 那麼它便不再是頑石。
+encount 來了個很好燒的傢伙。 / 讓牠徹骨品嚐吾之美麗火焰吧。
+after   化為灰燼後，眾生同樣毫無價值…… / 很公平吧？
+skip    在汝眼中，它毫無價值嗎。 / 吾也常被人這麼說……
+rail    讓墮落的吾翱翔天際，是在諷刺嗎。 / 呵呵呵……吾倒不討厭。
+bye     吾要去往龍穴了。 / 汝會惋惜無價值的吾嗎？……真是怪人。
+
+== 84 アバドン (Abaddon) ==
+[ja]
+find    イヒッ！　土ノ中かラ、ウマそウな匂いダァ！ / 早クしねェと、オレ様ガ呑ンじまうゼェ！
+get     チェッ、食イ物じャねェのカヨォ…… / イヒッ、オマエにやルぜェ！
+encount イナゴどモ、メシの時間ダァー！ / 骨モ残すンじゃネェぞォ！
+after   ゲプッ…… / 罠ごト喰っテやっタゼェ、イヒヒッ！
+skip    残しモンは、イけネェんダゼェ！？ / ……オレ様、行儀ハいイんダァ
+rail    空カラ見りャア、丸ゴと喰えソうダァ！ / ジョ、冗談だヨォ……見ルだケだヨォ……
+bye     龍穴モ底ナシ、オレ様モ底ナシ！ / イヒッ、覗キ込ンだラ呑まレるゼェ？
+[en]
+find    EhEhE! sOMeTHinG yUMmY iN tHe diRT! / HuRRy Up oR i'LL gULp iT dOWn!
+get     Tch, iT's NoT fOOd... / eHeHe, YoU cAN hAVe iT!
+encount LoCuSTs, iT's DiNNeR tIMe! / DoN't LeAVe a SiNGLe bOnE!
+after   uRRRp... / i aTE tHe wHOLe tRAp, eHeHeHe!
+skip    yOU sHOuLDn't LeAVe LeFToVERs! / ...i hAVe gOOd mANNeRs, sEE?
+rail    fROm hERe i COuLD eAT iT aLL! / J-jUsT kIDDiNG... i'M oNLy LoOKiNG...
+bye     tHE FoUNT's bOtTOmLEsS, jUSt LiKE mE! / eHeHe, PEeK iN aND gET sWALLoWED!
+[ko]
+find    이힛! 흙 속에서 맛있는 냄새가 난다! / 서두르지 않으면 이 몸이 삼켜 버린다!
+get     쳇, 먹을 게 아니잖아…… / 이힛, 너나 줄게!
+encount 메뚜기들아, 밥 먹을 시간이다! / 뼈도 남기지 마라!
+after   꺼억…… / 함정째로 먹어 치웠다고, 이히힛!
+skip    음식을 남기면 안 된다고!? / ……이 몸은 예의가 바르단 말이다
+rail    하늘에서 보니 통째로 먹을 수 있겠다! / 노, 농담이야…… 보기만 하는 거라고……
+bye     용혈도 밑바닥이 없고 이 몸도 없지! / 이힛, 들여다보면 삼켜진다?
+[zh-Hans]
+find    咿嘻！土里有好吃的味道——！ / 再不快点，老子就把它吞了——！
+get     啧，又不是吃的…… / 咿嘻，就给你吧——！
+encount 蝗虫们，开饭了——！ / 骨头也别剩下——！
+after   嗝…… / 连陷阱也一起吃掉了，咿嘻嘻！
+skip    剩下东西可不行——！？ / ……老子可是很有礼貌的。
+rail    从空中看，好像能整个吞下去——！ / 开、开玩笑的……只是看看而已……
+bye     龙穴没有底，老子也没有底！ / 咿嘻，往里看可是会被吞掉的哦？
+[zh-Hant]
+find    咿嘻！土裡有好吃的味道──！ / 再不快點，老子就把它吞了──！
+get     嘖，又不是吃的…… / 咿嘻，就給你吧──！
+encount 蝗蟲們，開飯了──！ / 骨頭也別剩下──！
+after   嗝…… / 連陷阱也一起吃掉了，咿嘻嘻！
+skip    剩下東西可不行──！？ / ……老子可是很有禮貌的。
+rail    從空中看，好像能整個吞下去──！ / 開、開玩笑的……只是看看而已……
+bye     龍穴沒有底，老子也沒有底！ / 咿嘻，往裡看可是會被吞掉的喔？
+
+== 85 モロク (Moloch) ==
+[ja]
+find    熱い……！　我が腹の炎が騒いでおる / そこに、燃え残りしものがあるぞ
+get     良き供物よ！ / だが此度は、汝に譲るとしよう
+encount 太鼓を鳴らせ！　笛を吹け！ / 我が炉に、新たなる薪が来たぞ！
+after   燃え尽きるのが早すぎる…… / 我が炉は、まだ温まってすらおらぬ
+skip    くべぬのか / その冷えた判断もまた、火加減のうちよ
+rail    風が、炎を煽りよるわ！ / この勢い、止められるものなら止めてみよ！
+bye     我は龍穴にて、火を落とそう / ……焼き肉の支度ではないぞ。断じて違うぞ
+[en]
+find    Hot...! The fire in my belly stirs. / Something unburnt lies there.
+get     A fine offering! / But this time, I shall leave it to you.
+encount Beat the drums! Blow the flutes! / Fresh kindling has come to my furnace!
+after   It burned out far too quickly... / My furnace is not even warm yet.
+skip    You will not feed it to the flames? / A cool head, too, is part of tending fire.
+rail    The wind fans my flames! / Let any who would stop us try!
+bye     I shall bank my fires at the leyline fount. / ...NOT for a barbecue. Most certainly not.
+[ko]
+find    뜨겁다……! 내 배 속의 불꽃이 들끓는다 / 그곳에 타다 남은 것이 있다
+get     좋은 공물이다! / 허나 이번에는 그대에게 양보하지
+encount 북을 울려라! 피리를 불어라! / 내 화로에 새 장작이 왔다!
+after   너무 빨리 타 버리는군…… / 내 화로는 아직 데워지지도 않았다
+skip    넣지 않는 것인가 / 그 차가운 판단 또한 불 조절의 일부다
+rail    바람이 불꽃을 부채질하는구나! / 이 기세, 막을 수 있다면 막아 보아라!
+bye     나는 용혈에서 불을 줄이겠다 / ……고기 구울 준비가 아니다. 절대 아니다
+[zh-Hans]
+find    好热……！吾腹中之火正在躁动。 / 那里有未燃尽之物。
+get     不错的供品！ / 不过这次，就让给汝吧。
+encount 敲响大鼓！吹起笛子！ / 吾之熔炉来了新的柴薪！
+after   烧尽得太快了…… / 吾之熔炉还没热起来。
+skip    不投入火中吗。 / 冷静的判断，也是控制火候的一环。
+rail    风在煽动火焰！ / 这股势头，挡得住就来试试！
+bye     吾将在龙穴熄火。 / ……不是在准备烤肉，绝对不是。
+[zh-Hant]
+find    好熱……！吾腹中之火正在躁動。 / 那裡有未燃盡之物。
+get     不錯的供品！ / 不過這次，就讓給你吧。
+encount 敲響大鼓！吹起笛子！ / 吾之熔爐來了新的柴薪！
+after   燒盡得太快了…… / 吾之熔爐還沒熱起來。
+skip    不投入火中嗎。 / 冷靜的判斷，也是控制火候的一環。
+rail    風在煽動火焰！ / 這股勢頭，擋得住就來試試！
+bye     吾將在龍穴熄火。 / ……不是在準備烤肉，絕對不是。
+
+== 86 ベルフェゴール (Belphegor) ==
+[ja]
+find    座っておると、床下の音がよう聞こえるわ / オヌシ、代わりに掘っとくれ
+get     おお、見つけたか！ / ワシは座ったままで大助かりぢゃ
+encount こりゃ、取り込み中ぢゃぞ！ / ノックくらい、せんかい！
+after   ふぅ、腰が浮くかと思ったわい…… / 働くのは、体に毒ぢゃな
+skip    それでよい、それでよい / サボるのも、立派な才能ぢゃて
+rail    おお、座ったまま進むとは！ / これぞ、ワシが発明したかったものぢゃ！
+bye     ワシは龍穴で、のんびり座っとるぞい / 用がある時は……紙を持ってきてくれんか
+[en]
+find    Sitting here, I hear what's under the floor. / Be a dear and dig for me.
+get     Oh, you found it! / And I never had to get up. Marvelous.
+encount Hey now, I'm occupied here! / Have you never heard of knocking?
+after   Phew, I nearly had to stand up... / Work is bad for one's health.
+skip    That's the way, that's the way. / Slacking off is a fine talent, too.
+rail    Oh, moving along while seated! / This is what I should have invented!
+bye     I'll be sitting around at the leyline fount. / If you come by... would you bring some paper?
+[ko]
+find    앉아 있으면 바닥 밑 소리가 잘 들린다네 / 자네가 대신 파 주게
+get     오오, 찾았는가! / 나는 앉은 채로 큰 도움을 받았구먼
+encount 이봐, 사용 중이라네! / 노크 정도는 하게나!
+after   후우, 엉덩이가 뜨는 줄 알았네…… / 일하는 건 몸에 해롭구먼
+skip    그걸로 됐네, 그걸로 됐어 / 게으름도 훌륭한 재능이라네
+rail    오오, 앉은 채로 나아가다니! / 이거야말로 내가 발명하고 싶던 걸세!
+bye     나는 용혈에서 느긋하게 앉아 있겠네 / 볼일이 있으면…… 휴지 좀 갖다주겠나
+[zh-Hans]
+find    坐在这里，能听清地板下的声音。 / 你替老夫挖一挖吧。
+get     哦哦，找到了吗！ / 老夫坐着不动就行，真是帮大忙了。
+encount 喂，里面有人！ / 好歹敲个门啊！
+after   呼，差点得站起来了…… / 工作真是有害健康。
+skip    这样就好，这样就好。 / 偷懒也是了不起的才能。
+rail    哦哦，坐着就能前进！ / 这才是老夫想发明的东西！
+bye     老夫就在龙穴悠闲地坐着。 / 有事来找的话……顺便带点纸吧。
+[zh-Hant]
+find    坐在這裡，能聽清地板下的聲音。 / 你替老夫挖一挖吧。
+get     喔喔，找到了嗎！ / 老夫坐著不動就行，真是幫大忙了。
+encount 喂，裡面有人！ / 好歹敲個門啊！
+after   呼，差點得站起來了…… / 工作真是有害健康。
+skip    這樣就好，這樣就好。 / 偷懶也是了不起的才能。
+rail    喔喔，坐著就能前進！ / 這才是老夫想發明的東西！
+bye     老夫就在龍穴悠閒地坐著。 / 有事來找的話……順便帶點紙吧。
+
+== 87 キングフロスト (King Frost) ==
+[ja]
+find    ホーウ！　キングのカンがつげてるホ！ / ここに、ケンジョウヒンがあるホー！
+get     うむ、くるしゅうないホ！ / ケライのキミに、とくべつにさずけるホー！
+encount ぶれいものだホ！ / キングのゴゼンであばれるとは、いいドキョウだホ！
+after   キ、キングはまちがえないホ…… / オヤツがたりなくて、カンがにぶったんだホ！
+skip    見ないのかホ？ / ケライのきまぐれも、キングはゆるすホー
+rail    ホーウホーウ！　キングのおとおりだホ！ / おもくて、おちたりしないホ……？
+bye     キングは龍穴のギョクザでおやすみだホ / キミも、ミンシュウのクレームにまけるなホ！
+[en]
+find    Hooo! My kingly hunch is tingling! / A royal tribute lies here, ho!
+get     Very good, ho! We are pleased! / I grant it to you, my loyal subject, ho!
+encount How rude, ho! / Acting up before the King takes guts!
+after   K-Kings are never wrong, ho... / I was just low on snacks, that's all!
+skip    You're not looking, ho? / A good King forgives his subject's whims.
+rail    Hoo-hoo! Make way for the King, ho! / I'm not too hee-heavy for it, am I...?
+bye     The King shall rest on his throne, ho. / Don't let the people's complaints beat you!
+[ko]
+find    호~! 킹의 직감이 말하고 있다호! / 여기에 헌상품이 있다호~!
+get     음, 아주 좋다호! / 신하인 너에게 특별히 내리겠다호~!
+encount 무엄하구나호! / 킹 앞에서 날뛰다니 배짱도 좋다호!
+after   키, 킹은 틀리지 않는다호…… / 간식이 모자라서 감이 둔해진 거야호!
+skip    안 보는 거야호? / 신하의 변덕도 킹은 용서한다호~
+rail    호~호~! 킹님 행차시다호! / 무거워서 떨어지진 않겠지호……?
+bye     킹은 용혈의 옥좌에서 쉬겠다호 / 너도 민중의 불평에 지지 마라호!
+[zh-Hans]
+find    吼～！国王的直觉告诉咱吼！ / 这里有贡品吼～！
+get     嗯，甚好吼！ / 特别赏赐给你这位家臣吼～！
+encount 放肆吼！ / 敢在国王面前撒野，胆子不小吼！
+after   国、国王是不会出错的吼…… / 只是点心不够，直觉变迟钝了吼！
+skip    不看吗吼？ / 家臣的任性，国王也会原谅吼～
+rail    吼～吼～！国王驾到吼！ / 咱这么重，不会掉下去吧吼……？
+bye     国王要在龙穴的宝座上休息了吼。 / 你也别输给民众的牢骚吼！
+[zh-Hant]
+find    吼～！國王的直覺告訴我吼！ / 這裡有貢品吼～！
+get     嗯，甚好吼！ / 特別賞賜給你這位家臣吼～！
+encount 放肆吼！ / 敢在國王面前撒野，膽子不小吼！
+after   國、國王是不會出錯的吼…… / 只是點心不夠，直覺變遲鈍了吼！
+skip    不看嗎吼？ / 家臣的任性，國王也會原諒吼～
+rail    吼～吼～！國王駕到吼！ / 我這麼重，不會掉下去吧吼……？
+bye     國王要在龍穴的寶座上休息了吼。 / 你也別輸給民眾的抱怨吼！
+
+== 88 ミトラス (Mithras) ==
+[ja]
+find    地下にこそ、秘密は眠るものです…… / 我が神殿も、洞窟の中にありましてね
+get     これは秘儀にも使えそうだ…… / おっと、使い道は聞かないでください
+encount 牡牛よりは、手応えがありましょうか！ / いざ、不敗の太陽の下に！
+after   ご覧なさい、陽は沈みません / 不敗とは、こういうことですよ
+skip    秘密は、秘密のままに / ええ、実に心得ていらっしゃる
+rail    太陽に、手が届きそうですな！ / ……おや、この魔界にはないのでしたか
+bye     私は龍穴の奥で、信者を待ちます / 合言葉は……貴方なら、もうご存じでしょう
+[en]
+find    Secrets sleep below the ground... / My own temples lie within caves, you see.
+get     This could be of use in our mysteries... / Ah, please do not ask how.
+encount Will it put up more of a fight than a bull? / Come, beneath the unconquered sun!
+after   Behold, the sun does not set. / This is what it means to be unconquered.
+skip    Let secrets remain secrets. / Yes, you understand perfectly.
+rail    I could almost touch the sun! / ...Ah, but this netherworld has none.
+bye     I await my faithful deep in the fount. / The password is... Well, you must know it.
+[ko]
+find    비밀은 지하에 잠드는 법입니다…… / 제 신전도 동굴 안에 있답니다
+get     이건 비밀 의식에도 쓸 수 있겠군요…… / 이런, 용도는 묻지 말아 주십시오
+encount 황소보다는 상대할 맛이 있을까요! / 자, 불패의 태양 아래로!
+after   보십시오, 해는 지지 않습니다 / 불패란 이런 것입니다
+skip    비밀은 비밀인 채로 / 네, 실로 잘 아시는군요
+rail    태양에 손이 닿을 것 같군요! / ……아, 이 마계에는 없었던가요
+bye     저는 용혈 깊은 곳에서 신자를 기다리겠습니다 / 암호는…… 당신이라면 이미 아시겠지요
+[zh-Hans]
+find    秘密总是沉睡在地下…… / 我的神殿也建在洞窟之中。
+get     这似乎也能用于秘仪…… / 哦，请别问用途。
+encount 会比公牛更有挑战性吗！ / 来吧，站到不败的太阳之下！
+after   您看，太阳不会落下。 / 所谓不败，便是如此。
+skip    就让秘密继续成为秘密吧。 / 是的，您真是深谙此道。
+rail    仿佛伸手就能触到太阳！ / ……哦，这个魔界没有太阳啊。
+bye     我将在龙穴深处等待信徒。 / 暗号是……您应该已经知道了吧。
+[zh-Hant]
+find    秘密總是沉睡在地下…… / 我的神殿也建在洞窟之中。
+get     這似乎也能用於秘儀…… / 哦，請別問用途。
+encount 會比公牛更有挑戰性嗎！ / 來吧，站到不敗的太陽之下！
+after   您看，太陽不會落下。 / 所謂不敗，便是如此。
+skip    就讓秘密繼續成為秘密吧。 / 是的，您真是深諳此道。
+rail    彷彿伸手就能觸到太陽！ / ……哦，這個魔界沒有太陽啊。
+bye     我將在龍穴深處等待信徒。 / 暗號是……您應該已經知道了吧。
+
+== 89 ロキ (Loki) ==
+[ja]
+find    おっ、いいモン見っけたぜ / 罠かって？　さあ、どうだろうな！
+get     な？　たまにはホントのことも言うんだよ / おい、何だよその顔は！
+encount ハッ、お客さんのお出ましだ！ / 言っとくが、オレが呼んだんじゃねぇぞ！
+after   いや、今のはマジで知らなかったんだって！ / ……日頃の行いって、大事だよな
+skip    信用されてねぇなァ、オレも / ま、正解だったかもしれねぇぜ？
+rail    こりゃ便利だ、逃げる時にも使えるな / ……いや、例えばの話だぜ？
+bye     んじゃ、オレは龍穴で昼寝だ / トールには、オレの居場所を言うなよ！
+[en]
+find    Hey, found us something good. / Is it a trap? Well now, who can say!
+get     See? I tell the truth now and then. / Hey, what's with that face!?
+encount Hah, we've got company! / For the record, I didn't invite 'em!
+after   No, I seriously didn't know that time! / ...A good reputation sure helps, huh?
+skip    Man, nobody trusts me. / Eh, that might've been the right call.
+rail    Handy for a quick getaway, too. / ...Hypothetically speaking, of course.
+bye     Well, I'm off to nap at the fount. / Don't tell Thor where I am!
+[ko]
+find    오, 좋은 거 찾았다 / 함정이냐고? 글쎄, 어떨까나!
+get     그렇지? 가끔은 진짜도 말한다고 / 야, 그 표정은 뭐냐!
+encount 핫, 손님이 납셨군! / 말해 두는데 내가 부른 거 아니다!
+after   아니, 방금 건 진짜 몰랐다니까! / ……평소 행실이란 게 중요하구나
+skip    나도 참 신용이 없네 / 뭐, 정답이었을지도 모르지?
+rail    이거 편리하네, 도망칠 때도 쓰겠어 / ……아니, 예를 들면 말이야?
+bye     그럼 난 용혈에서 낮잠이나 잔다 / 토르한테는 내가 있는 곳 말하지 마라!
+[zh-Hans]
+find    哦，发现好东西了。 / 是不是陷阱？谁知道呢！
+get     对吧？我偶尔也会说真话的。 / 喂，你那是什么表情！
+encount 哈，客人来了！ / 先说好，可不是我叫来的！
+after   不，刚才我是真的不知道啊！ / ……平时的品行果然很重要。
+skip    看来我不受信任啊。 / 不过，也许你猜对了哦？
+rail    这可真方便，逃跑时也能用。 / ……我只是打个比方哦？
+bye     那我去龙穴睡午觉了。 / 别告诉托尔我在哪儿！
+[zh-Hant]
+find    喔，發現好東西了。 / 是不是陷阱？誰知道呢！
+get     對吧？我偶爾也會說真話的。 / 喂，你那是什麼表情！
+encount 哈，客人來了！ / 先說好，可不是我叫來的！
+after   不，剛才我是真的不知道啊！ / ……平時的品行果然很重要。
+skip    看來我不受信任啊。 / 不過，也許你猜對了喔？
+rail    這可真方便，逃跑時也能用。 / ……我只是打個比方喔？
+bye     那我去龍穴睡午覺了。 / 別告訴托爾我在哪裡！

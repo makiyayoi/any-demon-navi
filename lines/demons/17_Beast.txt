@@ -1,0 +1,340 @@
+# 魔獣 (Beast) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 134 ケルベロス (Cerberus) ==
+[ja]
+find    クンクン……ニオウゾ！ / オマエ、ココシラベロ！
+get     エモノ見ツケタ！ / オレサマノ鼻、スゴイダロ！
+encount グルル……！ / ワナダ！　敵ノニオイ！
+after   ウマソウナニオイ、敵ダッタ…… / デモ、オマエ無事！
+skip    イカナイノカ？ / オレサマ、鼻ムズムズスル……
+rail    マガツロ見ツケタ！ / オレサマトオマエ、ヒトットビ！
+bye     オレサマ、龍穴デ番ヲスル！ / オマエ、マタ来イ！
+[en]
+find    SNIFF, SNIFF... I SMELL SOMETHING! / YOU, LOOK HERE!
+get     I FOUND PREY! / MY NOSE IS VERY GOOD!
+encount GRRR...! TRAP! / I SMELL ENEMY!
+after   IT SMELLED TASTY. IT WAS AN ENEMY... / BUT YOU ARE STILL ALIVE!
+skip    YOU WILL NOT LOOK? / MY NOSE STILL ITCHES...
+rail    I FOUND A MAGATSU RAIL! / YOU AND I GO IN ONE LEAP!
+bye     I WILL GUARD THE LEYLINE FOUNT! / COME BACK TO ME!
+[ko]
+find    킁킁…… 냄새난다! / 너, 여기 조사해라!
+get     사냥감 찾았다! / 이 몸의 코, 굉장하지!
+encount 크르르……! / 함정이다! 적 냄새!
+after   맛있는 냄새, 적이었다…… / 하지만 너, 무사하다!
+skip    안 가나? / 이 몸, 코가 근질근질하다……
+rail    마가츠로 찾았다! / 이 몸과 너, 단숨에 뛴다!
+bye     이 몸, 용혈에서 파수 본다! / 너, 또 와라!
+[zh-Hans]
+find    嗅嗅……有，味道！ / 你，查查，这里！
+get     猎物，找到了！ / 老子的，鼻子，厉害吧！
+encount 咕噜噜……！ / 是陷阱！敌人的，味道！
+after   闻着，很香，却是敌人…… / 不过，你，没事！
+skip    不去吗？ / 老子，鼻子，好痒……
+rail    祸径，找到了！ / 老子和你，一口气，跳过去！
+bye     老子，在龙穴，看门！ / 你，要再来！
+[zh-Hant]
+find    嗅嗅……有味道！ / 你快調查這裡！
+get     找到獵物了！ / 老子的鼻子很厲害吧！
+encount 咕嚕嚕……！ / 是陷阱！有敵人的味道！
+after   聞起來很好吃，結果是敵人…… / 不過你沒事！
+skip    你不去嗎？ / 老子的鼻子好癢……
+rail    找到禍路了！ / 老子跟你一口氣跳過去！
+bye     老子會在龍穴看門！ / 你要再來！
+
+== 135 オルトロス (Orthrus) ==
+[ja]
+find    番犬ノ鼻、反応アリ！ / 左ノアタマモ、右ノアタマモ、ココダッテ言ッテル！
+get     オレサマ、オ手柄！ / 兄者ニ、報告シナクテハ！
+encount シンニュウシャ！　噛ム！ / 今度ノオレサマ、スグニハヤラレナイゾ！
+after   ムウ、マタイキナリ出テキタ…… / デモオレサマ、生キテル！　大進歩！
+skip    見ナイノカ？ / ジャア、オレサマガ見張ッテオク！
+rail    イイ眺メダ！ / 赤イ牛ノ群レ、見エナイカ？
+bye     オレサマ、龍穴ノ番犬ニナル！ / へらくれすガ来タラ、スグ呼ベ！
+[en]
+find    WATCHDOG NOSE HAS A SCENT! / LEFT HEAD AND RIGHT HEAD BOTH SAY HERE!
+get     I DID A GOOD JOB! / I MUST REPORT TO MY BIG BROTHER!
+encount INTRUDER! BITE! / THIS TIME I WILL NOT DIE RIGHT AWAY!
+after   HRM, THEY CAME OUT OF NOWHERE AGAIN... / BUT I AM ALIVE! BIG PROGRESS!
+skip    YOU WILL NOT LOOK? / THEN I WILL KEEP WATCH OVER IT!
+rail    WHAT A GOOD VIEW! / DO YOU SEE A HERD OF RED CATTLE?
+bye     I WILL BE THE WATCHDOG OF THE FOUNT! / IF HERCULES COMES, CALL ME AT ONCE!
+[ko]
+find    번견의 코, 반응 있다! / 왼쪽 머리도 오른쪽 머리도 여기라고 한다!
+get     이 몸, 큰 공 세웠다! / 형님께 보고해야겠다!
+encount 침입자! 문다! / 이번의 이 몸, 바로 당하지는 않는다!
+after   흠, 또 갑자기 튀어나왔다…… / 하지만 이 몸, 살아 있다! 큰 진보다!
+skip    안 보는 거냐? / 그럼 이 몸이 지키고 있겠다!
+rail    전망 좋다! / 붉은 소 떼, 안 보이냐?
+bye     이 몸, 용혈의 번견이 된다! / 헤라클레스가 오면 당장 불러라!
+[zh-Hans]
+find    看门犬的，鼻子，有反应！ / 左边的头，右边的头，都说是这里！
+get     老子，立功了！ / 得向，大哥，报告！
+encount 入侵者！咬！ / 这次的，老子，不会马上，被干掉！
+after   唔，又是，突然，冒出来的…… / 但是老子，还活着！大进步！
+skip    不看吗？ / 那，老子，来看守！
+rail    景色，真好！ / 看得见，红色的，牛群吗？
+bye     老子，去当，龙穴的，看门犬！ / 赫拉克勒斯，来了的话，马上叫我！
+[zh-Hant]
+find    看門犬的鼻子有反應！ / 左邊的頭和右邊的頭都說是這裡！
+get     老子立功了！ / 得向大哥報告！
+encount 入侵者！咬！ / 這次的老子不會馬上被幹掉！
+after   唔，又是突然冒出來的…… / 但是老子還活著！大進步！
+skip    不看嗎？ / 那老子來看守！
+rail    景色真好！ / 看得見紅色的牛群嗎？
+bye     老子去當龍穴的看門犬！ / 海克力斯來了的話，馬上叫老子！
+
+== 136 ルー・ガルー (Loup-garou) ==
+[ja]
+find    おや、鼻が何かを捉えましたぞ / ……ドマージュ！　獣の鼻が憎い！
+get     トレ・ビァン！ / これぞ貴方に相応しい逸品ですな！
+encount 無粋な！　晩餐の邪魔をするとは！ / 爪にて、おもてなししましょう！
+after   失敬、つい獣の顔が出ましたな…… / どうか、お忘れいただきたい
+skip    おや、よろしいのですか？ / 慎みは、紳士の美徳でありますな
+rail    セ・マニフィーク！ / 夜会へ向かう馬車を思い出しますな！
+bye     オ・ルヴォワール、我が友よ！ / 満月の夜には、龍穴へ近付かぬように……
+[en]
+find    Oh? My nose has caught something. / ...Dommage! I despise this beast's nose!
+get     Tres bien! / Truly a piece worthy of you!
+encount How crass! To interrupt our dinner! / I shall entertain you with my claws!
+after   Pardon me, my beast let itself be seen... / I beg you to forget it.
+skip    Oh, are you quite sure? / Restraint is indeed a gentleman's virtue.
+rail    C'est magnifique! / Like a carriage on its way to a soiree!
+bye     Au revoir, my friend! / Do avoid the fount when the moon is full...
+[ko]
+find    이런, 코가 무언가를 포착했군요 / ……도마주! 짐승의 코가 밉습니다!
+get     트레 비앙! / 이야말로 당신에게 어울리는 일품이군요!
+encount 무례하군! 만찬을 방해하다니! / 발톱으로 대접해 드리지요!
+after   실례, 그만 짐승의 얼굴이 나왔군요…… / 부디 잊어 주시기 바랍니다
+skip    아니, 괜찮으시겠습니까? / 절제는 신사의 미덕이지요
+rail    세 마니피크! / 야회로 향하던 마차가 떠오르는군요!
+bye     오 르부아르, 나의 친구여! / 보름달 밤에는 용혈에 다가오지 마시길……
+[zh-Hans]
+find    哎呀，我的鼻子闻到了什么。 / ……真遗憾！这野兽的鼻子太可恨了！
+get     太棒了！ / 这正是与您相称的珍品！
+encount 不解风情！竟敢打扰晚宴！ / 就让我用利爪款待吧！
+after   失礼了，不慎露出了野兽的面孔…… / 还请您忘掉它。
+skip    哦？这样好吗？ / 克制正是绅士的美德呢。
+rail    真是壮丽！ / 令我想起前往晚会的马车！
+bye     再会了，我的朋友！ / 满月之夜，请勿靠近龙穴……
+[zh-Hant]
+find    哎呀，我的鼻子聞到了什麼。 / ……真遺憾！這野獸的鼻子太可恨了！
+get     太棒了！ / 這正是與您相稱的珍品！
+encount 不解風情！竟敢打擾晚宴！ / 就讓我用利爪款待吧！
+after   失禮了，不慎露出了野獸的面孔…… / 還請您忘掉它。
+skip    哦？這樣好嗎？ / 克制正是紳士的美德呢。
+rail    真是壯麗！ / 令我想起前往晚會的馬車！
+bye     再會了，我的朋友！ / 滿月之夜，請勿靠近龍穴……
+
+== 137 ネコマタ (Nekomata) ==
+[ja]
+find    んー？　なんかヒゲがピクピクする！ / ここ、掘ってよ。あたし爪汚したくないし
+get     わーい、あたしの勘のおかげだね！ / お礼は、焼き魚でいいよー？
+encount フシャーッ！　なんか出たんだけど！ / 引っかいて、かじって、ポイしてよ！
+after   あーびっくりした、シッポ膨らんじゃった / 見ないでよ、恥ずかしいじゃん！
+skip    見ないの？　ま、いっか / あたしももう飽きちゃったしー
+rail    えー、高いとこ最高ー！ / ……でも、降りる時どうすんのコレ？
+bye     んじゃ、あたしは気が向いたから帰るね / 龍穴にいるけど、起こしたら引っかくよ？
+[en]
+find    Hmm? My whiskers are twitching! / You dig. I don't wanna dirty my claws.
+get     Yay, all thanks to my instincts! / You can pay me in grilled fish, okay?
+encount HISSS! Something popped out! / Scratch it, bite it, throw it away!
+after   Ugh, that scared me. My tail's all puffy! / D-Don't look! It's embarrassing!
+skip    You're not looking? Eh, whatever. / I already got bored of it anyway.
+rail    Ooh, high places are the best! / ...Wait, how do we get back down?
+bye     Well, I feel like going home, so bye. / I'll be at the fount. Wake me and I scratch.
+[ko]
+find    응~? 뭔가 수염이 움찔거려! / 여기 파 줘. 난 발톱 더럽히기 싫거든
+get     야호, 내 감 덕분이네! / 보답은 생선구이면 돼~?
+encount 하악! 뭔가 나왔는데! / 할퀴고 물어뜯고 내다 버려!
+after   아, 깜짝이야, 꼬리가 부풀어 버렸네 / 보지 마, 창피하잖아!
+skip    안 봐? 뭐, 됐어 / 나도 벌써 질렸거든~
+rail    와, 높은 곳 최고! / ……근데 내려갈 땐 어떡해 이거?
+bye     그럼 난 마음이 내켰으니까 돌아갈래 / 용혈에 있을 건데 깨우면 할퀼 거야?
+[zh-Hans]
+find    嗯～？胡须在抖个不停！ / 你来挖吧，我不想弄脏爪子。
+get     太好了，多亏我的直觉！ / 谢礼用烤鱼就行哦～？
+encount 嘶——！有东西冒出来了！ / 抓它、咬它，再丢掉它！
+after   啊，吓我一跳，尾巴都炸毛了。 / 别看啦，很难为情耶！
+skip    不看吗？算了。 / 反正我也已经腻了～
+rail    哇，高处最棒了！ / ……不过，要怎么下去啊？
+bye     那我心血来潮，要回去啦。 / 我在龙穴，吵醒我可是要挨抓的哦？
+[zh-Hant]
+find    嗯～？鬍鬚在抖個不停！ / 你來挖吧，我不想弄髒爪子。
+get     太好了，多虧我的直覺！ / 謝禮用烤魚就行喔～？
+encount 嘶──！有東西冒出來了！ / 抓牠、咬牠，再丟掉牠！
+after   啊，嚇我一跳，尾巴都炸毛了。 / 別看啦，很難為情耶！
+skip    不看嗎？算了。 / 反正我也已經膩了～
+rail    哇，高處最棒了！ / ……不過，要怎麼下去啊？
+bye     那我心血來潮，要回去囉。 / 我在龍穴，吵醒我可是要挨抓的喔？
+
+== 138 イヌガミ (Inugami) ==
+[ja]
+find    土ノ下カラ、呪イノニオイ…… / チガウ、イイモノノニオイダ！
+get     オレサマ、取ッテ来タンジャナイ！ / 取ッテ来イデモナイ！　勘チガイスルナ！
+encount 祟ッテヤル！　呪ッテヤル！ / ソシテ、噛ンデヤル！
+after   アオーン……鼻ガマガッタ / ナデルナ！　……チョットダケナラ、イイ
+skip    行クノカ？ / オレサマ、犬ジャナイカラ、待テトカシナイ
+rail    らくチンダ！ / 式神ノコロモ、コレデオツカイシタカッタ……
+bye     オレサマ、龍穴デわいるどニ吠エル！ / サミシイカラ、ジャナイゾ！
+[en]
+find    I SMELL A CURSE UNDER THE SOIL... / NO, IT IS A GOOD SMELL!
+get     I DID NOT FETCH IT! / THIS IS NOT "FETCH"! DO NOT GET IDEAS!
+encount I WILL HAUNT YOU! I WILL CURSE YOU! / AND THEN I WILL BITE YOU!
+after   AWOO... MY NOSE GOT BENT. / DO NOT PET ME! ...OKAY, JUST A LITTLE.
+skip    YOU ARE LEAVING? / I AM NO DOG, SO I DO NOT DO "STAY."
+rail    SO EASY! I WISH I HAD THIS / FOR MY SHIKIGAMI ERRANDS...
+bye     I WILL HOWL AT THE FOUNT! SO WILD! / IT IS NOT BECAUSE I AM LONELY!
+[ko]
+find    땅속에서 저주의 냄새…… / 아니다, 좋은 물건 냄새다!
+get     이 몸, 물어 온 거 아니다! / 물어 와 놀이도 아니다! 착각하지 마라!
+encount 앙화를 내리겠다! 저주하겠다! / 그리고 물어 주겠다!
+after   아우…… 코가 비뚤어졌다 / 쓰다듬지 마라! ……조금이라면 괜찮다
+skip    가는 거냐? / 이 몸, 개가 아니니까 「기다려」 같은 거 안 한다
+rail    편하다! / 식신 때도 이걸로 심부름하고 싶었다……
+bye     이 몸, 용혈에서 와일드하게 짖는다! / 외로워서 그러는 거 아니다!
+[zh-Hans]
+find    土下面，有诅咒的，气味…… / 不对，是好东西的，气味！
+get     老子，不是，叼回来的！ / 也不是，玩捡东西！别误会！
+encount 作祟你！诅咒你！ / 然后，咬你！
+after   嗷呜……鼻子，歪了。 / 别摸！……只摸一下，可以。
+skip    要走吗？ / 老子，不是狗，才不会，「等一下」！
+rail    真轻松！ / 当式神时，也想用这个，跑腿……
+bye     老子，在龙穴，狂野地，嚎叫！ / 才不是，因为，寂寞！
+[zh-Hant]
+find    土下面有詛咒的氣味…… / 不對，是好東西的氣味！
+get     老子不是叼回來的！ / 也不是在玩撿東西！別誤會！
+encount 作祟你！詛咒你！ / 然後咬你！
+after   嗷嗚……鼻子歪了。 / 別摸！……只摸一下可以。
+skip    要走嗎？ / 老子不是狗，才不會「等一下」！
+rail    真輕鬆！ / 當式神時也想用這個跑腿……
+bye     老子在龍穴狂野地嚎叫！ / 才不是因為寂寞！
+
+== 139 オロバス (Orobas) ==
+[ja]
+find    私の予測によりますと…… / ここに何かある確率、九十八パーセントです
+get     予測的中です！ / 威厳ある発見でしたよ。さあ、胸を張って
+encount 予測通り、敵襲です！ / 堂々と構えてください。それだけで勝率が上がります
+after   残り二パーセントの方でしたね…… / 予測は、あくまでも予測なのです
+skip    その選択は、予測できませんでした…… / 実に興味深いお方だ
+rail    この速さ、馬としては複雑な心境です / ……私の威厳、減っていませんよね？
+bye     私は龍穴へ戻ります / 次にお会いするのは……ええ、近いうちでしょう
+[en]
+find    According to my forecast... / there is a 98% chance something is here.
+get     My forecast was correct! / A most dignified find. Come, chest out!
+encount Enemies, just as forecast! / Stand tall. That alone improves the odds.
+after   That would be the other two percent... / A forecast is only ever a forecast.
+skip    I could not have foreseen that choice... / You are truly fascinating.
+rail    As a horse, this speed gives me mixed feelings. / ...My dignity is still intact, is it not?
+bye     I shall return to the leyline fount. / We shall meet again... yes, quite soon.
+[ko]
+find    저의 예측에 따르면…… / 이곳에 뭔가 있을 확률은 98퍼센트입니다
+get     예측 적중입니다! / 위엄 있는 발견이었습니다. 자, 가슴을 펴시죠
+encount 예측대로 적습입니다! / 당당히 서십시오. 그것만으로 승률이 오릅니다
+after   나머지 2퍼센트 쪽이었군요…… / 예측이 늘 맞는 것은 아니지요
+skip    그 선택은 예측하지 못했습니다…… / 실로 흥미로운 분이시군요
+rail    이 속도, 말로서는 복잡한 심경입니다 / ……제 위엄, 줄어들지 않았지요?
+bye     저는 용혈로 돌아가겠습니다 / 다음에 뵙는 것은…… 네, 머지않았겠지요
+[zh-Hans]
+find    根据我的预测…… / 这里有东西的概率为98%。
+get     预测命中！ / 真是威严的发现，来，请挺起胸膛。
+encount 如预测所料，敌袭！ / 请堂堂正正地站好，仅此就能提高胜率。
+after   看来是剩下的2%啊…… / 预测终究只是预测。
+skip    这个选择，我没能预测到…… / 您真是耐人寻味。
+rail    身为一匹马，这速度让我心情复杂。 / ……我的威严没有减少吧？
+bye     我要回龙穴了。 / 下次见到您……是的，应该就在不久之后。
+[zh-Hant]
+find    根據我的預測…… / 這裡有東西的機率為98%。
+get     預測命中！ / 真是威嚴的發現，來，請挺起胸膛。
+encount 如預測所料，敵襲！ / 請堂堂正正地站好，僅此就能提高勝率。
+after   看來是剩下的2%啊…… / 預測終究只是預測。
+skip    這個選擇，我沒能預測到…… / 您真是耐人尋味。
+rail    身為一匹馬，這速度讓我心情複雜。 / ……我的威嚴沒有減少吧？
+bye     我要回龍穴了。 / 下次見到您……是的，應該就在不久之後。
+
+== 140 ケットシー (Cait Sith) ==
+[ja]
+find    むっ、このブーツが何かを踏んだぞ！ / さあ、確かめてくれたまえ！
+get     見事だ！ / その働き、猫王国の新聞に載せてやろう！
+encount おのれ、猫の道を塞ぐとは！ / サーベルの錆にしてくれる！
+after   フッ、毛並みが少々乱れたな…… / なに、着地さえ決まれば勝ちなのだ！
+skip    気が乗らんのか？ / その気まぐれ、猫の素質があるぞ！
+rail    おお、尻尾がなびく！ / 猫王国にも、一本敷くとしよう！
+bye     私は公務のため、龍穴へ戻る！ / ……昼寝も、立派な公務だからな？
+[en]
+find    Hm, my boot has stepped on something! / Come, do have a look!
+get     Superb! / This will be in the Cat Kingdom papers!
+encount Villain, blocking a cat's path! / You shall rust my saber!
+after   Heh, my fur is slightly out of place... / No matter. A good landing is a victory!
+skip    Not in the mood? / Such whims! You'd make a fine cat!
+rail    Ooh, my tail is fluttering! / I shall lay one down in the Cat Kingdom!
+bye     I return to the fount on official business! / ...Naps are official business, you know.
+[ko]
+find    음, 이 부츠가 뭔가를 밟았다! / 자, 확인해 주게!
+get     훌륭하다! / 그 활약, 고양이 왕국 신문에 실어 주지!
+encount 이놈, 고양이의 길을 막다니! / 내 사벨의 녹으로 만들어 주마!
+after   훗, 털이 조금 흐트러졌군…… / 뭐, 착지만 잘하면 이긴 거다!
+skip    내키지 않는가? / 그 변덕, 고양이의 소질이 있군!
+rail    오오, 꼬리가 나부낀다! / 고양이 왕국에도 하나 깔아야겠군!
+bye     나는 공무를 위해 용혈로 돌아간다! / ……낮잠도 어엿한 공무니까?
+[zh-Hans]
+find    唔，我的靴子踩到什么了！ / 来，去确认一下！
+get     漂亮！ / 你的表现，会登上猫王国的报纸！
+encount 可恶，竟敢挡猫的路！ / 让你成为我军刀下的铁锈！
+after   呵，毛有些乱了…… / 没什么，只要落地漂亮就算赢！
+skip    没兴致吗？ / 这份任性，很有当猫的天赋！
+rail    哦哦，尾巴飘起来了！ / 猫王国也来铺一条吧！
+bye     我要回龙穴处理公务！ / ……午睡也是正经的公务哦？
+[zh-Hant]
+find    唔，我的靴子踩到什麼了！ / 來，去確認一下！
+get     漂亮！ / 你的表現，會登上貓王國的報紙！
+encount 可惡，竟敢擋貓的路！ / 讓你成為我軍刀下的鐵鏽！
+after   呵，毛有些亂了…… / 沒什麼，只要落地漂亮就算贏！
+skip    沒興致嗎？ / 這份任性，很有當貓的天賦！
+rail    喔喔，尾巴飄起來了！ / 貓王國也來鋪一條吧！
+bye     我要回龍穴處理公務！ / ……午睡也是正經的公務喔？
+
+== 142 グラシャラボラス (Glasya-Labolas) ==
+[ja]
+find    匂うぞ…… / 血ではないが、価値あるものの匂いだ
+get     傷ひとつなき品か…… / 我の好みではない。汝が持て
+encount ようやく来たか、我が画布よ！ / さあ、赤く彩ってやろう！
+after   凡庸な作であった…… / 次は、もう少し構図に凝りたいものだ
+skip    触れずに去るか / 未完のままに残すもまた、作法よな
+rail    風が我が翼を撫でる…… / 姿を消せば、誰も我が影に気付くまい
+bye     我は姿を消し、龍穴へ戻る / ……背後は見るな。もう、おらぬよ
+[en]
+find    I smell something... / Not blood, but something of worth.
+get     Without a single scratch... / Not to my taste. You keep it.
+encount At last, my canvas arrives! / Come, let me paint you red!
+after   A mediocre piece... / Next time, I shall refine the composition.
+skip    You leave it untouched? / To leave a work unfinished has its form.
+rail    The wind strokes my wings... / Were I to vanish, none would see my shadow.
+bye     I shall vanish, and return to the fount. / ...Do not look behind you. I am already gone.
+[ko]
+find    냄새가 난다…… / 피는 아니지만 가치 있는 것의 냄새다
+get     흠집 하나 없는 물건인가…… / 내 취향은 아니다. 그대가 가져라
+encount 드디어 왔는가, 나의 화폭이여! / 자, 붉게 물들여 주마!
+after   평범한 작품이었다…… / 다음엔 좀 더 구도에 공을 들이고 싶군
+skip    손대지 않고 떠나는가 / 미완인 채로 남기는 것 또한 예법이지
+rail    바람이 내 날개를 쓰다듬는다…… / 모습을 감추면 누구도 내 그림자를 모르리라
+bye     나는 모습을 감추고 용혈로 돌아가겠다 / ……뒤는 보지 마라. 이미 없다
+[zh-Hans]
+find    吾闻到了…… / 不是血，却是有价值之物的气味。
+get     毫无伤痕的物件吗…… / 不合吾的喜好，汝拿着吧。
+encount 终于来了，吾之画布！ / 来，让吾将你染成赤红！
+after   平庸之作…… / 下次想在构图上多下些功夫。
+skip    不碰就离去吗。 / 留下未完之作，也是一种规矩。
+rail    风轻抚着吾之双翼…… / 只要隐去身形，便无人能察觉吾的影子。
+bye     吾将隐去身形，回归龙穴。 / ……别看身后，吾已经不在了。
+[zh-Hant]
+find    吾聞到了…… / 不是血，卻是有價值之物的氣味。
+get     毫無傷痕的物件嗎…… / 不合吾的喜好，汝拿著吧。
+encount 終於來了，吾之畫布！ / 來，讓吾將你染成赤紅！
+after   平庸之作…… / 下次想在構圖上多下些功夫。
+skip    不碰就離去嗎。 / 留下未完之作，也是一種規矩。
+rail    風輕撫著吾之雙翼…… / 只要隱去身形，便無人能察覺吾的影子。
+bye     吾將隱去身形，回歸龍穴。 / ……別看身後，吾已經不在了。

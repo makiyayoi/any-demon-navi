@@ -1,0 +1,298 @@
+# 地霊 (Jirae) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 330 カヤノヒメ (Kaya-no-Hime) ==
+[ja]
+find    草の根っこが、教えてくれたのじゃ～ / ここに、何か埋まっておるぞよ～
+get     小さな実りじゃが、嬉しいのう～ / 積もれば、立派な屋根になるのじゃ～
+encount ひえ～、出たのじゃ～！ / そなた、草むしりの時間ぞよ～！
+after   踏まれても、へこたれぬのじゃ～ / ほれ、そなたも立つがよろし～
+skip    よいのかえ～？ / 草は逃げぬゆえ、また来るがよろし～
+rail    びゅーんと、高いのじゃ～！ / 茅葺き屋根が、ひとつも見えぬのう～
+bye     わらわ、龍穴でお昼寝するのじゃ～ / そなたも、草の上でお休みなされ～
+[en]
+find    The grass roots told me sooo~! / Something's buried right here~!
+get     A tiny harvest, but I'm glaaad~ / Pile them up, and you'll have a fine roof~
+encount Eeek, here they come~! / It's time to pull some weeds~!
+after   Step on me, I won't stay dooown~ / Come now, up you get too~
+skip    Are you suuure~? / Grass won't run away, so come again~
+rail    Whoosh, so very hiiigh~! / Not one thatched roof in sight, though~
+bye     I'll go nap at the leyline fooount~ / You should rest on the grass as well~
+[ko]
+find    풀뿌리가 가르쳐 주었느니라~ / 여기에 뭔가 묻혀 있구나~
+get     작은 결실이지만 기쁘구나~ / 쌓이면 훌륭한 지붕이 되느니라~
+encount 히익~ 나왔느니라~! / 그대여, 풀 뽑을 시간이로다~!
+after   밟혀도 꺾이지 않느니라~ / 자, 그대도 일어나거라~
+skip    괜찮겠느냐~? / 풀은 도망가지 않으니 또 오거라~
+rail    슈웅~ 높구나~! / 초가지붕이 하나도 안 보이는구나~
+bye     나는 용혈에서 낮잠을 자겠느니라~ / 그대도 풀 위에서 쉬거라~
+[zh-Hans]
+find    是草根告诉妾身的呀～ / 这里埋着什么东西哦～
+get     虽是小小的果实，也很开心呢～ / 积少成多，就能盖成漂亮的屋顶～
+encount 呀～出现了～！ / 你啊，到除草的时间了～！
+after   就算被踩也不会气馁的～ / 来，你也站起来吧～
+skip    这样好吗～？ / 草不会逃走，下次再来吧～
+rail    咻地一下，好高呀～！ / 一个茅草屋顶都看不到呢～
+bye     妾身要去龙穴睡午觉了～ / 你也在草地上歇歇吧～
+[zh-Hant]
+find    是草根告訴我的呀～ / 這裡埋著什麼東西喔～
+get     雖是小小的果實，也很開心呢～ / 積少成多，就能蓋成漂亮的屋頂～
+encount 呀～出現了～！ / 你啊，到除草的時間了～！
+after   就算被踩也不會氣餒的～ / 來，你也站起來吧～
+skip    這樣好嗎～？ / 草不會逃走，下次再來吧～
+rail    咻地一下，好高呀～！ / 一個茅草屋頂都看不到呢～
+bye     我要去龍穴睡午覺了～ / 你也在草地上歇歇吧～
+
+== 331 ツチグモ (Tsuchigumo) ==
+[ja]
+find    ここの地面、掘った跡があるな / 穴暮らしが長ぇと、分かるんだよ
+get     おう、やったな！ / お上に取られねぇうちに、しまっとけ！
+encount 討伐隊か！？　上等だ！ / オレは、二度と頭なんか下げねぇぞ！
+after   待ち伏せたぁ、昔を思い出すぜ…… / だが今度は、勝ったのはこっちだ！
+skip    穴の主に遠慮したのか？ / いい奴だな、オマエ。昔の役人に聞かせてぇぜ
+rail    昔のオレらに、こんな道がありゃあなぁ…… / ま、今乗れるんだ。悪くねぇ！
+bye     オレは龍穴に潜っとくぜ / 誰かに踏みつけにされたら、すぐ呼べよ！
+[en]
+find    This ground's been dug up before. / Live in a hole long enough, and you can tell.
+get     Heh, nice one! / Hide it before the bigwigs take it!
+encount A punitive force!? Bring it on! / I ain't bowin' my head ever again!
+after   An ambush, just like the old days... / But this time, WE won!
+skip    Didn't wanna bother whoever lives there? / You're all right. Unlike officials back then.
+rail    If only we'd had a road like this back then... / Eh, we're ridin' it now. Not bad!
+bye     I'll be burrowed in at the leyline fount. / If anyone steps on you, call me right away!
+[ko]
+find    여기 땅, 판 흔적이 있군 / 굴에서 오래 살면 알 수 있다고
+get     오, 해냈네! / 높으신 분들이 뺏기 전에 챙겨 둬!
+encount 토벌대냐!? 좋다, 덤벼! / 나는 두 번 다시 고개 숙이지 않는다!
+after   매복이라니, 옛날 생각 나는군…… / 하지만 이번엔 이긴 건 우리다!
+skip    굴 주인을 배려한 거냐? / 좋은 놈이네, 너. 옛날 관리들에게 들려주고 싶다
+rail    옛날 우리에게 이런 길이 있었으면…… / 뭐, 지금 타고 있잖아. 나쁘지 않아!
+bye     나는 용혈에 파고들어 있을게 / 누가 널 짓밟으면 바로 불러라!
+[zh-Hans]
+find    这里的地面有挖过的痕迹。 / 在洞里住久了，一看就懂。
+get     哦，干得好！ / 趁还没被官府抢走，快收好！
+encount 是讨伐队吗！？正合我意！ / 我绝不会再低头！
+after   埋伏啊，让我想起以前…… / 不过这次，赢的是我们！
+skip    是顾虑洞穴的主人吗？ / 你是个好人，真该让从前的官吏听听。
+rail    要是以前的我们有这样的路…… / 算了，现在能坐就不错了！
+bye     我钻进龙穴里去了。 / 要是有人欺负你，马上叫我！
+[zh-Hant]
+find    這裡的地面有挖過的痕跡。 / 在洞裡住久了，一看就懂。
+get     喔，幹得好！ / 趁還沒被官府搶走，快收好！
+encount 是討伐隊嗎！？正合我意！ / 我絕不會再低頭！
+after   埋伏啊，讓我想起以前…… / 不過這次，贏的是我們！
+skip    是顧慮洞穴的主人嗎？ / 你是個好人，真該讓從前的官吏聽聽。
+rail    要是以前的我們有這樣的路…… / 算了，現在能搭就不錯了！
+bye     我鑽進龍穴裡去了。 / 要是有人欺負你，馬上叫我！
+
+== 332 ナルキッソス (Narcissus) ==
+[ja]
+find    おや、水鏡のように光るものが…… / 私が映っていないか、確かめてください
+get     美しい！ / ……ええ、私の次に、ですがね
+encount 美を解さぬ者よ、下がりなさい！ / この顔に傷でも付いたら、世界の損失です！
+after   髪は乱れていませんか？ / ……貴方のことも、もちろん心配していますよ
+skip    興味がないのですね / 美しいものは、ここにもおりますからね
+rail    風に靡く私の髪、ご覧になりましたか？ / ああ、自分で見られないのが口惜しい！
+bye     私は龍穴の泉へ……いや、泉は危険だ / 水面を見ずに待ちますので、早めにお呼びを！
+[en]
+find    Oh? Something gleams like a mirror pool... / Do check whether I'm reflected in it.
+get     Beautiful! / ...Second only to me, of course.
+encount Back, you who know nothing of beauty! / A scratch on this face is the world's loss!
+after   Is my hair in order? / ...I am worried about you as well, naturally.
+skip    You are not interested, I see. / Well, there is beauty enough right here.
+rail    Did you see my hair stream in the wind? / Ah, how I regret that I could not!
+bye     To the spring at the fount... no, too risky. / I won't look at the water, so call me soon!
+[ko]
+find    이런, 물거울처럼 빛나는 것이…… / 제가 비치지 않는지 확인해 주십시오
+get     아름답군요! / ……네, 저 다음으로 말입니다만
+encount 미를 모르는 자여, 물러서십시오! / 이 얼굴에 상처라도 나면 세계의 손실입니다!
+after   머리는 흐트러지지 않았습니까? / ……당신도 물론 걱정하고 있습니다
+skip    관심이 없으시군요 / 아름다운 것은 여기에도 있으니까요
+rail    바람에 나부끼는 제 머리카락, 보셨습니까? / 아아, 스스로 볼 수 없는 것이 원통하군요!
+bye     저는 용혈의 샘으로…… 아니, 샘은 위험합니다 / 수면을 보지 않고 기다릴 테니 빨리 불러 주세요!
+[zh-Hans]
+find    哦？有东西像水镜一样发光…… / 请确认一下，有没有映出我的身影。
+get     真美！ / ……是的，仅次于我。
+encount 不懂美的家伙，退下！ / 这张脸要是受伤，可是世界的损失！
+after   我的头发没乱吧？ / ……当然，我也很担心您。
+skip    您没有兴趣呢。 / 毕竟美丽的事物，这里就有一个。
+rail    您看见我随风飘扬的秀发了吗？ / 啊，自己看不见，真是遗憾！
+bye     我去龙穴的泉边……不，泉水很危险。 / 我会忍着不看水面，请早点呼唤我！
+[zh-Hant]
+find    哦？有東西像水鏡一樣發光…… / 請確認一下，有沒有映出我的身影。
+get     真美！ / ……是的，僅次於我。
+encount 不懂美的傢伙，退下！ / 這張臉要是受傷，可是世界的損失！
+after   我的頭髮沒亂吧？ / ……當然，我也很擔心您。
+skip    您沒有興趣呢。 / 畢竟美麗的事物，這裡就有一個。
+rail    您看見我隨風飄揚的秀髮了嗎？ / 啊，自己看不見，真是遺憾！
+bye     我去龍穴的泉邊……不，泉水很危險。 / 我會忍著不看水面，請早點呼喚我！
+
+== 334 コロポックル (Koropokkur) ==
+[ja]
+find    フキの葉の下からぢゃと、よう見えるぞい / ほれ、何か隠れておるぢゃろ？
+get     ほっほ、よかったのう！ / ワシからの、おすそ分けぢゃと思うとくれ
+encount ひゃっ、敵ぢゃ！ / ワシは葉っぱに隠れとるぞい！　頑張るのぢゃ！
+after   やれやれ、驚いて転げてしもうた…… / オヌシ、怪我があれば葉を当てておくのぢゃ
+skip    そっとしておくのぢゃな / 静かに暮らしたい者も、おるからのう
+rail    ひえぇ、葉っぱごと飛ばされるぞい！ / オヌシの懐に、入れてくれんかのう！
+bye     ワシは龍穴で、フキを育てておるぞい / 雨が降ったら、葉を貸してやるからの
+[en]
+find    You see well from under a butterbur leaf. / Look, something's hiding there, eh?
+get     Ho ho, good for you! / Think of it as a little gift from me.
+encount Eek, enemies! / I'll hide behind my leaf! Do your best!
+after   My, my, I tumbled right over... / If you're hurt, put a leaf on it.
+skip    You'll leave it be, then. / Some folk do like to live in peace.
+rail    Eeek, I'll blow away, leaf and all! / Let me ride in your pocket!
+bye     I'll be growing butterbur at the fount. / If it rains, I'll lend you a leaf.
+[ko]
+find    머위 잎 아래에서는 잘 보인다네 / 보게, 뭔가 숨어 있지?
+get     허허, 잘됐구먼! / 내가 나눠 주는 거라고 생각해 주게
+encount 히익, 적이구먼! / 나는 잎사귀에 숨어 있겠네! 힘내게나!
+after   나 원, 놀라서 굴러 버렸네…… / 자네, 다쳤으면 잎을 대고 있게나
+skip    가만히 두는 게로군 / 조용히 살고 싶은 자도 있으니까
+rail    히익, 잎사귀째 날아가겠네! / 자네 품속에 좀 넣어 주지 않겠나!
+bye     나는 용혈에서 머위를 키우고 있겠네 / 비가 오면 잎을 빌려주지
+[zh-Hans]
+find    从蜂斗菜叶下看，很清楚哦。 / 你看，有东西藏着吧？
+get     呵呵，太好了！ / 就当作是老夫分给你的吧。
+encount 哇，是敌人！ / 老夫躲在叶子下面！你要加油！
+after   唉呀，吓得滚了一跤…… / 你要是受伤，就敷上叶子。
+skip    就让它静静待着吧。 / 也有人想过安静的生活嘛。
+rail    哇，要连叶子一起被吹走了！ / 让老夫躲进你怀里吧！
+bye     老夫在龙穴种蜂斗菜。 / 下雨的话，就借你一片叶子。
+[zh-Hant]
+find    從蕗葉下看，很清楚喔。 / 你看，有東西藏著吧？
+get     呵呵，太好了！ / 就當作是老夫分給你的吧。
+encount 哇，是敵人！ / 老夫躲在葉子下面！你要加油！
+after   唉呀，嚇得滾了一跤…… / 你要是受傷，就敷上葉子。
+skip    就讓它靜靜待著吧。 / 也有人想過安靜的生活嘛。
+rail    哇，要連葉子一起被吹走了！ / 讓老夫躲進你懷裡吧！
+bye     老夫在龍穴種蕗。 / 下雨的話，就借你一片葉子。
+
+== 335 スダマ (Sudama) ==
+[ja]
+find    くるくる……ぴたっ！ / とまったとこに、なにかあるよ
+get     ほんとだー！　よかったね！ / 石さんも、よろこんでるよ
+encount あれ、こわいのがきたよ？ / わたしもバケモノになって、おどかしちゃう！
+after   目がまわったー…… / えっと、どっちが前だっけ？
+skip    見ないの？　じゃあ、もどしておくね / 石さんにも、おうちがあるもん
+rail    くるくる、くるくるー！ / わー、アタマがどこまでもまわるよー！
+bye     わたし、龍穴の石にやどってるね！ / 小石がコロンってしたら、わたしだよ
+[en]
+find    Spin, spin... stop! / There's something where I stopped!
+get     It's true! I'm glad! / The stones are happy for you, too.
+encount Oh, something scary's here. / I'll turn into a monster and scare it back!
+after   I'm all dizzy... / Umm, which way is forward?
+skip    Not looking? Then I'll put it back. / Stones have homes, too, you know.
+rail    Spinny, spinny, spinny! / Wow, my head just keeps on turning!
+bye     I'll be inside a stone at the leyline fount! / If a pebble goes plop, that's me!
+[ko]
+find    빙글빙글…… 딱! / 멈춘 곳에 뭔가 있어
+get     정말이네! 잘됐다! / 돌멩이도 기뻐하고 있어
+encount 어라, 무서운 게 왔네? / 나도 괴물이 돼서 놀라게 해 줄 거야!
+after   눈이 핑핑 돌아…… / 음, 어디가 앞이더라?
+skip    안 봐? 그럼 돌려놓을게 / 돌멩이한테도 집이 있는걸
+rail    빙글빙글, 빙글빙글! / 와, 머리가 끝도 없이 돌아가!
+bye     나 용혈의 돌에 깃들어 있을게! / 조약돌이 데구루루 하면 나야
+[zh-Hans]
+find    转呀转……停！ / 停下的地方有东西哦。
+get     真的耶！太好了！ / 石头们也很高兴哦。
+encount 咦，来了可怕的东西？ / 我也要变成妖怪吓唬它！
+after   头好晕…… / 那个，哪边是前面来着？
+skip    不看吗？那我放回去哦。 / 石头也有自己的家嘛。
+rail    转呀转，转呀转！ / 哇，头一直转个不停！
+bye     我会住进龙穴的石头里！ / 小石子咕噜一滚，那就是我哦。
+[zh-Hant]
+find    轉呀轉……停！ / 停下的地方有東西喔。
+get     真的耶！太好了！ / 石頭們也很高興喔。
+encount 咦，來了可怕的東西？ / 人家也要變成妖怪嚇唬牠！
+after   頭好暈…… / 那個，哪邊是前面來著？
+skip    不看嗎？那人家放回去喔。 / 石頭也有自己的家嘛。
+rail    轉呀轉，轉呀轉！ / 哇，頭一直轉個不停！
+bye     人家會住進龍穴的石頭裡！ / 小石子咕嚕一滾，那就是人家喔。
+
+== 336 コダマ (Kodama) ==
+[ja]
+find    なにかあるぞー！　……ぞー……ぞー…… / ほら、こだまも「ある」っていってる！
+get     やったー！　……ったー……たー…… / へへっ、三回分うれしいな！
+encount アクマだー！　……だー……だー…… / わっ、いっぱいいるみたいになっちゃった！
+after   まちがえたー……たー……たー…… / もー、くりかえさなくていいんだってば！
+skip    見ないんだな / 木のみは、のこしとくのがモリのルールだぞ！
+rail    やっほー！　……あれ、かえってこないぞ？ / あ、オイラたちが速すぎるんだ！
+bye     まったなー！　……たなー……なー…… / 龍穴で名前をよんでくれよ。ゼッタイ、へんじする！
+[en]
+find    There's something here! ...here... here... / See, the echo says so, too!
+get     Yay! ...ay... ay... / Hehe, I get to be happy three times!
+encount A demon! ...demon... demon... / Whoa, now it sounds like there's tons!
+after   I goofed... goofed... goofed... / Hey, you don't have to repeat THAT part!
+skip    You're not looking? / Leaving some berries is a forest rule!
+rail    Yoo-hoo! ...Huh, no echo? / Oh, we're going too fast for it!
+bye     See ya! ...ya... ya... / Call my name at the fount. I'll answer!
+[ko]
+find    뭔가 있다! ……있다…… 다…… / 봐, 메아리도 「있다」고 하잖아!
+get     앗싸! ……싸…… 싸…… / 헤헷, 세 번이나 기쁘네!
+encount 악마다! ……마다…… 다…… / 왓, 잔뜩 있는 것처럼 돼 버렸네!
+after   틀렸다…… 렸다…… 다…… / 아 진짜, 그건 안 따라 해도 된다니까!
+skip    안 보는구나 / 열매는 남겨 두는 게 숲의 규칙이야!
+rail    야호! ……어라, 안 돌아오네? / 아, 우리가 너무 빠른 거구나!
+bye     또 봐! ……봐…… 봐…… / 용혈에서 이름을 불러 줘. 꼭 대답할게!
+[zh-Hans]
+find    这里有东西——！……东西……西…… / 你看，回声也说「有」！
+get     太好了——！……好了……了…… / 嘿嘿，高兴了三次！
+encount 是恶魔——！……恶魔……魔…… / 哇，听起来好像有一大群！
+after   搞错了……错了……了…… / 真是的，这句不用重复啦！
+skip    不看啊。 / 给树留些果实，是森林的规矩哦！
+rail    呀吼——！……咦，没有回声？ / 啊，是咱们跑得太快了！
+bye     再见——！……见……见…… / 在龙穴喊咱的名字吧，咱一定会回答！
+[zh-Hant]
+find    這裡有東西～！……東西……西…… / 你看，回聲也說「有」！
+get     太好了～！……好了……了…… / 嘿嘿，高興了三次！
+encount 是惡魔～！……惡魔……魔…… / 哇，聽起來好像有一大群！
+after   搞錯了……錯了……了…… / 真是的，這句不用重複啦！
+skip    不看啊。 / 給樹留些果實，是森林的規矩喔！
+rail    呀呼～！……咦，沒有回聲？ / 啊，是我們跑得太快了！
+bye     再見～！……見……見…… / 在龍穴喊我的名字吧，我一定會回答！
+
+== 337 ゴグマゴグ (Gogmagog) ==
+[ja]
+find    足元ニ、何カちッチャいノガあルゼェ！ / オレ様ガ踏ム前ニ、拾エェェェ！
+get     ちッチェェェ！ / だガ、テメエにハちョウどイいサイズだァ！
+encount トロイア人かァァァ！？ / 違ウのカァ！　ドッチでモ、ぶン投げルゼェ！
+after   軽イ！　軽スギるゼェェェ！ / ……オイ、ココ、崖じャねェヨなァ？
+skip    見ねェのカァ！ / 小セェこトハ、気ニすンナッてカァァ！
+rail    高イィィィ！　崖ハ、ヤダァァァ！ / ……落トすなヨ？　絶対、落トすナよォォ！？
+bye     オレ様ハ、龍穴デ寝るゼェェェ！ / 起きタラ、アルビオンだッタりしネェカなァ！
+[en]
+find    tHErE's sOMeTHiN' tINy bY yOUR fEEt! / gRaB iT bEFoRe i sTEp oN iT!
+get     sO tINyYyY! / bUT iT's jUSt yOUR siZE!
+encount tROjANs!? / nO!? wHAtEVeR, i'LL tHROw 'eM aNyWaY!
+after   LiGHt! wAy tOO LiGHt! / ...hEY, tHIs aiN'T a cLiFF, iS iT?
+skip    nOt LoOKiN'! / dON't sWEaT tHE sMaLL sTUfF, hUh!
+rail    hiGHhHH! i hATe cLiFFs! / ...dON't dROp mE! dON't yOU dARe!
+bye     i'M gONnA sLEeP aT tHE fOUnT! / mAYbE i'LL wAKe uP iN aLBiOn!
+[ko]
+find    발밑에 뭔가 조그만 게 있다! / 이 몸이 밟기 전에 주워라아아!
+get     작다아아아! / 하지만 네게는 딱 맞는 크기다!
+encount 트로이아인이냐아아!? / 아니냐! 어느 쪽이든 내던져 주마!
+after   가볍다! 너무 가볍다아아! / ……야, 여기 절벽 아니지?
+skip    안 보는 거냐! / 작은 일은 신경 쓰지 말라는 거냐!
+rail    높다아아! 절벽은 싫다아아아! / ……떨어뜨리지 마라? 절대 떨어뜨리지 마아!?
+bye     이 몸은 용혈에서 자겠다! / 일어나면 알비온이거나 하지 않을까!
+[zh-Hans]
+find    脚边有个小东西——！ / 趁老子还没踩到，快捡起来——！
+get     好小——！ / 不过对你来说，大小刚刚好！
+encount 是特洛伊人吗——！？ / 不是啊！管他是谁，照样扔出去！
+after   好轻！太轻了——！ / ……喂，这里不是悬崖吧？
+skip    不看啊——！ / 是叫老子别在意小事吗——！
+rail    好高——！老子讨厌悬崖——！ / ……别让老子掉下去？绝对别——！？
+bye     老子去龙穴睡觉——！ / 醒来以后，会不会就在阿尔比恩了呢！
+[zh-Hant]
+find    腳邊有個小東西──！ / 趁老子還沒踩到，快撿起來──！
+get     好小──！ / 不過對你來說，大小剛剛好！
+encount 是特洛伊人嗎──！？ / 不是啊！管他是誰，照樣丟出去！
+after   好輕！太輕了──！ / ……喂，這裡不是懸崖吧？
+skip    不看啊──！ / 是叫老子別在意小事嗎──！
+rail    好高──！老子討厭懸崖──！ / ……別讓老子掉下去？絕對別──！？
+bye     老子去龍穴睡覺──！ / 醒來以後，會不會就在阿爾比昂了呢！

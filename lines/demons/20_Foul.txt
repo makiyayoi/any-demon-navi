@@ -1,0 +1,214 @@
+# 外道 (Foul) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 171 ブラックウーズ (Black Ooze) ==
+[ja]
+find    ズズッ……ココ、何カ染ミテるゼェ！ / マガツヒかァ！？　掘レ掘レェ！
+get     ナァンダ、吸エねェのカヨォ…… / いイぜェ、テメエが持ッてキナァ
+encount 来タ来タァ！　マガツヒの詰まッタ奴ガァ！ / 一滴残ラず、吸ッテやルゼェ！
+after   プハァ…… / チッとダケ、うルおッタゼェ……イヒッ
+skip    放ッとクのカァ？ / オレ様ナら、壺ごト舐めルけドナァ！
+rail    オイ、オレ様ガこボレルゥゥゥ！ / ダ、誰カ、バケツ持ッてコイィィ！
+bye     オレ様ハ、龍穴ニ溜マッとクゼェ…… / 踏ムなヨォ？　水タマリじャねェカラなァ！
+[en]
+find    sLuRrrp... sOMeTHiNG's sEEpEd iN hERe! / iS iT mAGaTSuHi!? DiG, diG!
+get     aWw, i cAN'T sLUrP iT... / fiNe, yOU cAN tAKe iT.
+encount hErE tHEy cOMe! fuLL oF mAGaTSuHi! / i'LL sUCk uP eVErY LaSt dROp!
+after   pWaAAh... / qUEnCHeD mE a liTTLe... eHEhe.
+skip    yOU'rE LeAViN' iT? / i'D LiCK tHe wHOLe jAR cLEaN!
+rail    hEY, i'M sPiLLiN' oOoOut! / s-sOMeOnE bRiNG a bUcKEt!
+bye     i'LL bE pOOLeD uP aT tHE fOUnT... / dOn't sTEp oN mE! i'M nO pUDdLE!
+[ko]
+find    츠읍…… 여기 뭔가 배어 있다! / 마가츠히냐!? 파라 파라!
+get     뭐야, 빨아 먹을 수 없잖아…… / 됐다, 네가 가져가라
+encount 왔다 왔어! 마가츠히가 꽉 찬 녀석이! / 한 방울도 안 남기고 빨아 주마!
+after   푸하…… / 아주 조금 촉촉해졌다…… 이힛
+skip    내버려 두는 거냐? / 이 몸이라면 항아리째 핥을 텐데!
+rail    야, 이 몸이 쏟아진다아아아! / 누, 누가 양동이 좀 가져와라아!
+bye     이 몸은 용혈에 고여 있겠다…… / 밟지 마라? 물웅덩이가 아니니까!
+[zh-Hans]
+find    滋溜……这里渗着什么东西！ / 是祸灵吗！？快挖快挖——！
+get     什么嘛，不能吸啊…… / 算了，你拿走吧——
+encount 来了来了！装满祸灵的家伙！ / 老子要吸得一滴不剩——！
+after   噗哈…… / 稍微滋润了一点……咿嘻。
+skip    放着不管吗——？ / 换作老子，连罐子都舔干净！
+rail    喂，老子要洒出来了——！ / 谁、谁拿个水桶来啊——！
+bye     老子就积在龙穴里…… / 别踩哦？老子可不是水坑——！
+[zh-Hant]
+find    滋溜……這裡滲著什麼東西！ / 是禍靈嗎！？快挖快挖──！
+get     什麼嘛，不能吸啊…… / 算了，你拿走吧。
+encount 來了來了！裝滿禍靈的傢伙！ / 老子要吸得一滴不剩──！
+after   噗哈…… / 稍微滋潤了一點……咿嘻。
+skip    放著不管嗎？ / 換作老子，連罐子都舔乾淨！
+rail    喂，老子要灑出來了──！ / 誰、誰拿個水桶來啊──！
+bye     老子就積在龍穴裡…… / 別踩喔？老子可不是水坑──！
+
+== 172 レギオン (Legion) ==
+[ja]
+find    オレ様の五千ノ目ガ、見つケたゼェ！ / 多数決デ……ココだァ！
+get     イヒィィ！　全員デ、バンザァイ！ / ……手ガ足りネェ！　イヤ、余ッてルゥ！
+encount 敵だァ！　全軍、突撃ィィィ！ / 押スな押スな、順番ダァァ！
+after   点呼ォ！　一、二、三……五千ィ！ / ヨシ、一人モ減ッてネェ！
+skip    見ねェのかァ？ / 賛成、二千！　反対、三千！　……僅差だゼェ！
+rail    定員オーバーじャねェだロうナァ！？ / 詰めロ詰めロォォォ！
+bye     オレ様たチハ、龍穴で雑魚寝だァ！ / 寂しクなッタら来いヨォ、ニギヤかダゼェ！
+[en]
+find    mY fiVE tHOuSaND eYEs sPoTTeD iT! / bY mAJoRiTy vOTe... iT's hERe!
+get     eEhEE! tHREe cHEeRS, eVErYbOdY! / ...nOt eNoUGh hANDs! nO, tOO mANy!
+encount eNEmiES! aLL tROoPS, cHArGE! / nO pUSHiN', wAiT yOUR tURn!
+after   roLL cALL! oNe, tWO... fiVE tHOuSaND! / gOOd, nObOdY's mISsiN'!
+skip    nOt LoOKiN'? / aYEs, 2,000! nAYs, 3,000! ...cLOsE oNE!
+rail    wE'rE nOt oVEr cAPaCiTy, aRe wE!? / sQUeEZe iN, sQUeEZe iN!
+bye     wE'LL aLL cROwD iN aT tHE fOUnT! / LoNEly? cOMe oVEr, iT's a pARtY!
+[ko]
+find    이 몸의 오천 개 눈이 찾아냈다! / 다수결로…… 여기다!
+get     이히이이! 전원 만세! / ……손이 모자란다! 아니, 남는다!
+encount 적이다! 전군 돌격이다아아! / 밀지 마라, 순서대로다아!
+after   점호! 하나, 둘, 셋…… 오천! / 좋아, 한 명도 안 줄었다!
+skip    안 보는 거냐? / 찬성 이천! 반대 삼천! ……근소한 차다!
+rail    정원 초과 아니겠지!? / 좁혀라 좁혀라아아아!
+bye     이 몸들은 용혈에서 뒤엉켜 자겠다! / 외로우면 와라, 시끌벅적하다고!
+[zh-Hans]
+find    老子的五千只眼睛发现了！ / 少数服从多数……就在这里！
+get     咿嘻——！全员，万岁——！ / ……手不够用！不对，是太多了！
+encount 敌人！全军，突击——！ / 别挤别挤，按顺序来——！
+after   点名！一、二、三……五千！ / 很好，一个都没少！
+skip    不看吗——？ / 赞成两千！反对三千！……差一点啊！
+rail    该不会超载了吧——！？ / 挤一挤，挤一挤——！
+bye     老子们在龙穴打通铺——！ / 寂寞了就来，热闹得很——！
+[zh-Hant]
+find    老子的五千隻眼睛發現了！ / 少數服從多數……就在這裡！
+get     咿嘻──！全員，萬歲──！ / ……手不夠用！不對，是太多了！
+encount 敵人！全軍，突擊──！ / 別擠別擠，按順序來──！
+after   點名！一、二、三……五千！ / 很好，一個都沒少！
+skip    不看嗎？ / 贊成兩千！反對三千！……差一點啊！
+rail    該不會超載了吧──！？ / 擠一擠，擠一擠──！
+bye     老子們在龍穴打通鋪──！ / 寂寞了就來，熱鬧得很──！
+
+== 173 スライム (Slime) ==
+[ja]
+find    オイ、ナンか光ッたゼェ…… / ちッポけデモ、光ハ光だァ。拾ッテみナ
+get     イヒッ、キラキラだァ…… / ……オレ様ニハ、ちョット眩しスぎルゼェ
+encount グェ、敵ダァ！ / オレ様、弱イヒィィ！　ケド、逃げネェゾォ！
+after   ベチャッとナッたゼェ…… / ヘッ、オレ様ハ、最初カラこンナ形だァ！
+skip    見ねェのカァ / ドライな奴ダゼェ……キライじャねェヨ
+rail    風デ、乾イちマウゥゥ！ / マタ、ナリソこナイニなルゥゥゥ！
+bye     オレ様ハ、龍穴ノ隅デいイゼェ…… / ……マタ呼んデくれルのカァ？　ヘヘッ
+[en]
+find    hEy, sOmeTHiN' sHOnE... / sMaLL oR nOT, a LigHT's a LIghT. gRaB iT.
+get     eHeHe, sO sPArKLy... / ...a LiTTLe tOO bRiGHt fOR mE.
+encount gUh, eNEmiES! / i'M wEAAaK! bUT i aiN'T rUNnIN'!
+after   i wENt sPLaT... / hEh, i wAS aLWaYS tHIs sHaPE!
+skip    nOt LoOKiN', hUh. / dRY oNe, aRENt'cHA... i dON't mIND iT.
+rail    tHE wIND's dRYiN' mE oOoOut! / i'LL eND uP a fAiLUrE aLL oVEr aGaiN!
+bye     a cORnEr oF tHE fOUnT's fiNE fOR mE... / ...yOU'LL cALL mE aGaIN? hEhEh.
+[ko]
+find    야, 뭔가 빛났다…… / 작아도 빛은 빛이다. 주워 봐라
+get     이힛, 반짝반짝하다…… / ……이 몸에겐 조금 너무 눈부시네
+encount 끄엑, 적이다! / 이 몸은 약해애애! 하지만 안 도망간다!
+after   철퍼덕해졌다…… / 헷, 이 몸은 처음부터 이런 모양이다!
+skip    안 보는 거냐 / 건조한 놈이네…… 싫진 않아
+rail    바람에 말라 버린다아아! / 또 실패작이 된다아아아!
+bye     이 몸은 용혈 구석이면 된다…… / ……또 불러 주는 거냐? 헤헷
+[zh-Hans]
+find    喂，有东西在发光…… / 再小也是光啊，捡起来看看。
+get     咿嘻，亮闪闪的…… / ……对老子来说，有点太刺眼了。
+encount 咕呃，是敌人！ / 老子很弱——！但是，不会逃！
+after   变得黏糊糊了…… / 嘿，老子本来就是这个形状！
+skip    不看啊。 / 真是个干巴巴的家伙……老子不讨厌。
+rail    要被风吹干了——！ / 又要变成失败品了——！
+bye     老子待在龙穴的角落就行…… / ……你还会叫老子吗？嘿嘿。
+[zh-Hant]
+find    喂，有東西在發光…… / 再小也是光啊，撿起來看看。
+get     咿嘻，亮晶晶的…… / ……對老子來說，有點太刺眼了。
+encount 咕呃，是敵人！ / 老子很弱──！但是，不會逃！
+after   變得黏糊糊了…… / 嘿，老子本來就是這個形狀！
+skip    不看啊。 / 真是個乾巴巴的傢伙……老子不討厭。
+rail    要被風吹乾了──！ / 又要變成失敗品了──！
+bye     老子待在龍穴的角落就行…… / ……你還會叫老子嗎？嘿嘿。
+
+== 174 マッドガッサー (Mad Gasser) ==
+[ja]
+find    クンクン……漏れテるゼェ！ / ガスじャねェ、オ宝のニオイだァ！
+get     イヒッ、甘イ勝利ノ香リだゼェ！ / 換気シながラ、受ケ取りナァ！
+encount 怪しイ奴ダァ！　オレ様ホどジャねェガなァ！ / シューッと、オ見舞いシてヤるゼェ！
+after   ケホッケホッ…… / 自分ノガス、吸ッチまッたァ……
+skip    元栓ハ、締メときナァ！ / 開けナイのモ、安全ノうチだゼェ！
+rail    オレ様、新聞ニ載ッチまウゼェ！ / 「怪人、空ヲ飛ブゥゥゥ」！
+bye     オレ様ハ、龍穴ニ姿ヲ消すゼェ…… / 寝る前ニ、火ノ元ノ確認ヲ忘れルなヨォ！
+[en]
+find    sNiFf sNiFf... tHErE's a LeAK! / nOt gAS, iT's tHE sMeLL oF tREaSuRE!
+get     eHeHe, tHE sWEeT sCEnT oF vICtOrY! / aCCePT iT iN a wELL-vENtiLaTEd aREa!
+encount sUSpiCIoUS gUY! nOt aS mUCh aS mE! / i'LL gIVe 'eM a gOOd pSSsHT!
+after   *cOUgH cOUgH*... / i bREaTHeD iN mY oWN gAS...
+skip    kEEp tHAt vALvE sHUt! / nOt oPEniN' iT iS sAFeTY, tOO!
+rail    i'M gONnA mAKe tHE pAPeRS! / "mADmAn fLiEs tHROuGH sKyYyY"!
+bye     i'LL vANiSH iNtO tHE fOUnT... / cHEcK yOUR sTOvE bEFoRe bEDtiME!
+[ko]
+find    킁킁…… 새고 있다! / 가스가 아니라 보물 냄새다!
+get     이힛, 달콤한 승리의 향기다! / 환기하면서 받아라!
+encount 수상한 놈이다! 이 몸만큼은 아니지만! / 칙 하고 한 방 먹여 주마!
+after   콜록콜록…… / 내 가스를 마셔 버렸다……
+skip    밸브는 잠가 둬라! / 안 여는 것도 안전의 일부다!
+rail    이 몸, 신문에 실리겠다! / 「괴인, 하늘을 날다아아아」!
+bye     이 몸은 용혈로 모습을 감춘다…… / 자기 전에 불씨 확인 잊지 마라!
+[zh-Hans]
+find    嗅嗅……泄漏了——！ / 不是毒气，是宝物的味道！
+get     咿嘻，是甜美的胜利气息！ / 一边通风，一边收下吧！
+encount 可疑的家伙！虽然比不上老子！ / 「嘶——」地赏它一口！
+after   咳咳…… / 把自己的毒气吸进去了……
+skip    阀门要关好——！ / 不打开，也是为了安全！
+rail    老子要上报纸啦！ / 「怪人飞上天——」！
+bye     老子要在龙穴销声匿迹…… / 睡觉前，别忘了检查煤气——！
+[zh-Hant]
+find    嗅嗅……漏氣了──！ / 不是毒氣，是寶物的味道！
+get     咿嘻，是甜美的勝利氣息！ / 一邊通風，一邊收下吧！
+encount 可疑的傢伙！雖然比不上老子！ / 「嘶──」地賞牠一口！
+after   咳咳…… / 把自己的毒氣吸進去了……
+skip    閥門要關好──！ / 不打開，也是為了安全！
+rail    老子要上報紙啦！ / 「怪人飛上天──」！
+bye     老子要在龍穴銷聲匿跡…… / 睡覺前，別忘了檢查瓦斯──！
+
+== 175 ターボばあちゃん (Turbo Granny) ==
+[ja]
+find    キキーッ！　ちょいと待ちな！ / ここに何か落っこちてるよォ！
+get     拾い食いは早いモン勝ちさ！ / ほれ、とっときなァ！
+encount あおり運転かい！？　上等だよォ！ / アンタ、ブッちぎってやんなァ！
+after   とんだ事故だったねェ…… / ま、アタシゃ無事故無違反さ！
+skip    素通りかい？ / アンタもスピード狂だねェ、気に入った！
+rail    おおっ、こりゃ高速道路だァ！ / アクセル全開で行くよォォォ！
+bye     アタシゃ龍穴で給油してくるよォ！ / 置いてくんじゃないよ、アンタ！
+[en]
+find    SCREEEECH! Hold up a sec! / Somethin's lyin' on the road here!
+get     Finders keepers, fastest wins! / Here, take it!
+encount Tailgatin' us, are ya!? Bring it on! / Leave 'em in the dust!
+after   Now that was some wreck... / My record's still spotless, though!
+skip    Blowin' right past it? / You're a speed freak too! I like ya!
+rail    Whoa, now THIS is a highway! / Pedal to the metal, baby!
+bye     I'm off to refuel at the leyline fount! / Don'tcha dare leave me behind!
+[ko]
+find    끼이익! 잠깐 기다려! / 여기 뭔가 떨어져 있구나!
+get     줍는 건 빠른 사람이 임자야! / 자, 챙겨 두라고!
+encount 난폭 운전이냐!? 좋아, 덤벼! / 너, 따돌려 버려!
+after   엄청난 사고였구나…… / 뭐, 난 무사고 무위반이지만!
+skip    그냥 지나가? / 너도 속도광이구나, 마음에 들어!
+rail    오오, 이거 고속도로잖아! / 전속력으로 간다아아아!
+bye     난 용혈에서 기름 넣고 올게! / 날 두고 가지 말라고!
+[zh-Hans]
+find    吱——！给我等一下！ / 这里掉了什么东西！
+get     捡东西就是先到先得！ / 来，拿着！
+encount 想飙车是吧！？来啊！ / 你去把它甩掉！
+after   真是场大事故啊…… / 不过，我可是零事故零违章！
+skip    直接开过去？ / 你也是个飙车狂啊，我喜欢！
+rail    哦哦，这就是高速公路啊！ / 油门踩到底，冲啊——！
+bye     我去龙穴加个油！ / 可别把我丢下啊！
+[zh-Hant]
+find    嘰──！給我等一下！ / 這裡掉了什麼東西！
+get     撿東西就是先搶先贏！ / 來，拿著！
+encount 想逼車是吧！？來啊！ / 你去把牠甩掉！
+after   真是場大車禍啊…… / 不過，我可是零事故零違規！
+skip    直接開過去？ / 你也是個飆車狂啊，我喜歡！
+rail    喔喔，這就是高速公路啊！ / 油門踩到底，衝啊──！
+bye     我去龍穴加個油！ / 可別把我丟下啊！

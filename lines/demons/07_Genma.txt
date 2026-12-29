@@ -1,0 +1,214 @@
+# 幻魔 (Genma) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 34 ハヌマーン (Hanuman) ==
+[ja]
+find    ウッキー！　何か匂うぞい！ / ……今のは、猿のフリぢゃからな？
+get     ほっほっほ、大手柄ぢゃ！ / 叙事詩に、一行足しておいてくれんか？
+encount 出おったな、羅刹どもめ！ / ワシの腰が無事なうちに、片付けるぢゃ！
+after   いかん、薬草探しで山ごと運んだ時以来の / 大失敗ぢゃわい……
+skip    ほう、見ていかんのか / ワシなら、山ごと持っていくがのう
+rail    おお、飛んでおるぞい！ / 腰を使わずに飛べるとは、ありがたいのぢゃ
+bye     ワシは龍穴で、腰を休めるぞい / その間に、ラーマーヤナを読んでおくのぢゃ！
+[en]
+find    Ook-ook! I smell something! / ...That was just my monkey act, mind you.
+get     Ho ho ho, a great deed! / Won't you add a line to the epic for me?
+encount There you are, you rakshasas! / Let's finish this before my back gives out!
+after   My worst blunder since I hauled a mountain / just to fetch some herbs...
+skip    Not going to look? / I'd have carried off the whole mountain.
+rail    Oh, we're flying! / And without troubling my back! Bless it.
+bye     I'll rest my back at the leyline fount. / Read the Ramayana while you wait!
+[ko]
+find    우끼! 뭔가 냄새가 나는구먼! / ……방금 건 원숭이 흉내라네?
+get     허허허, 큰 공을 세웠구먼! / 서사시에 한 줄 더해 주지 않겠나?
+encount 나왔구나, 나찰 녀석들! / 내 허리가 무사할 때 해치우세!
+after   이런, 약초를 찾다 산째로 옮긴 때 이후 / 최대의 실수구먼……
+skip    호오, 보지 않는 겐가 / 나라면 산째로 들고 갈 텐데
+rail    오오, 날고 있구먼! / 허리를 안 쓰고 날다니 고마운 일이야
+bye     나는 용혈에서 허리를 쉬게 하겠네 / 그동안 라마야나를 읽어 두게나!
+[zh-Hans]
+find    吱吱！有什么气味！ / ……刚才只是装猴子而已哦？
+get     呵呵呵，大功一件！ / 能不能给史诗添上一行啊？
+encount 出现了，罗刹们！ / 趁老夫的腰还没事，赶紧解决吧！
+after   糟糕，自从找草药时搬走整座山以来， / 这是最大的失误……
+skip    哦，不看看吗。 / 换作老夫，会连山一起搬走呢。
+rail    哦哦，飞起来了！ / 不用腰也能飞，真是谢天谢地。
+bye     老夫去龙穴歇歇腰。 / 你就趁这时候读读《罗摩衍那》吧！
+[zh-Hant]
+find    吱吱！有什麼氣味！ / ……剛才只是裝猴子而已喔？
+get     呵呵呵，大功一件！ / 能不能給史詩添上一行啊？
+encount 出現了，羅剎們！ / 趁老夫的腰還沒事，趕緊解決吧！
+after   糟糕，自從找草藥時搬走整座山以來， / 這是最大的失誤……
+skip    哦，不看看嗎。 / 換作老夫，會連山一起搬走呢。
+rail    喔喔，飛起來了！ / 不用腰也能飛，真是謝天謝地。
+bye     老夫去龍穴歇歇腰。 / 你就趁這時候讀讀《羅摩衍那》吧！
+
+== 36 クー・フーリン (Cu Chulainn) ==
+[ja]
+find    待て、不穏な気配がある / 罠かもしれぬが……確かめるか？
+get     戦利品だな / 君の武勲に、またひとつ加わった
+encount 来るぞ、敵だ！ / 我が槍に続け！
+after   無事か？ / 君がいたから、狂気に呑まれずに済んだ
+skip    退くのも戦士の判断だ / 責めはしない
+rail    マガツロか！ / 我が戦車にも劣らぬ速さだな！
+bye     ここで別れよう / たとえ離れても、君に立てた誓いは破らぬ
+[en]
+find    Wait. Something feels amiss. / It could be a trap... Shall we look?
+get     Spoils of war. / Another deed to add to your legend.
+encount Enemies, incoming! / Follow my spear!
+after   Are you all right? / You kept the frenzy from taking me.
+skip    Knowing when to withdraw is a warrior's gift. / I won't fault you for it.
+rail    A Magatsu Rail! / It rivals my own chariot for speed!
+bye     Let us part here. / Though we be apart, my oath to you holds.
+[ko]
+find    기다려라, 불온한 기척이 있다 / 함정일지도 모르지만…… 확인하겠나?
+get     전리품이군 / 네 무훈에 또 하나가 더해졌다
+encount 온다, 적이다! / 내 창을 따르라!
+after   무사한가? / 네가 있었기에 광기에 삼켜지지 않았다
+skip    물러서는 것도 전사의 판단이다 / 탓하지는 않겠다
+rail    마가츠로인가! / 내 전차에도 뒤지지 않는 속도로군!
+bye     여기서 헤어지자 / 떨어져 있어도 너에게 한 맹세는 깨지 않겠다
+[zh-Hans]
+find    等等，有不祥的气息。 / 或许是陷阱……要确认吗？
+get     是战利品啊。 / 你的武勋又添了一笔。
+encount 来了，是敌人！ / 跟上我的长枪！
+after   没事吧？ / 多亏有你，我才没有被狂气吞噬。
+skip    撤退也是战士的判断。 / 我不会责怪你。
+rail    是祸径吗！ / 速度不逊于我的战车啊！
+bye     就在这里分别吧。 / 即使分开，我也不会违背对你立下的誓言。
+[zh-Hant]
+find    等等，有不祥的氣息。 / 或許是陷阱……要確認嗎？
+get     是戰利品啊。 / 你的武勳又添了一筆。
+encount 來了，是敵人！ / 跟上我的長槍！
+after   沒事吧？ / 多虧有你，我才沒有被狂氣吞噬。
+skip    撤退也是戰士的判斷。 / 我不會責怪你。
+rail    是禍路嗎！ / 速度不輸給我的戰車啊！
+bye     就在這裡分別吧。 / 即使分開，我也不會違背對你立下的誓言。
+
+== 37 クラマテング (Kurama Tengu) ==
+[ja]
+find    待て、風の流れが変わった…… / そこに何かある。汝も感じ取ってみよ
+get     見事！ / その勘の良さ、天狗の弟子にも劣らぬぞ
+encount 曲者め、厄は我が団扇で払ってくれる！ / 汝よ、日頃の鍛錬を見せよ！
+after   不意打ちもまた修行なり / 牛若丸も、こうして腕を上げたものよ
+skip    深入りを避けるもまた兵法 / 六韜にも、記されておることぞ
+rail    ほう、天狗の飛行にも迫る速さよ / だが鞍馬の杉を飛び移る方が、修行になるな
+bye     我は龍穴に籠もるとしよう / ……断じて隠居ではないぞ。稽古は怠るな
+[en]
+find    Wait, the wind has shifted... / Something is there. Try to sense it.
+get     Well done! / Your instincts rival a tengu's pupil.
+encount Scoundrel, my fan shall sweep you away! / Now, show me your training!
+after   An ambush, too, is training. / Thus did Ushiwakamaru hone his skill.
+skip    Not venturing too deep is strategy. / So it is written in the Six Secret Teachings.
+rail    It nears the speed of a tengu in flight. / Leaping Kurama's cedars trains one more.
+bye     I shall seclude myself at the leyline fount. / ...This is NOT retirement. Keep training.
+[ko]
+find    기다려라, 바람의 흐름이 변했다…… / 거기에 무언가 있다. 그대도 느껴 보아라
+get     훌륭하다! / 그 직감, 텐구의 제자에도 뒤지지 않는군
+encount 수상한 놈, 액운은 내 부채로 쫓아 주마! / 그대여, 평소의 단련을 보여라!
+after   기습 또한 수행이다 / 우시와카마루도 이렇게 실력을 키웠지
+skip    깊이 들어가지 않는 것도 병법이다 / 육도에도 적혀 있는 바다
+rail    호오, 텐구의 비행에 육박하는 속도군 / 허나 쿠라마의 삼나무를 뛰는 편이 수행이 되지
+bye     나는 용혈에 틀어박히도록 하지 / ……결코 은거가 아니다. 단련을 게을리 마라
+[zh-Hans]
+find    且慢，风向变了…… / 那里有东西，汝也试着感受吧。
+get     漂亮！ / 这份直觉，不逊于天狗的弟子。
+encount 可疑之徒，看吾用羽扇驱除厄运！ / 汝啊，展现平日的锻炼吧！
+after   遭遇偷袭亦是修行。 / 牛若丸也是如此提升武艺的。
+skip    不深入险地，亦是兵法。 / 《六韬》中也有记载。
+rail    哦，速度堪比天狗飞行。 / 但在鞍马的杉树间跳跃，更能锻炼人。
+bye     吾就去龙穴闭关吧。 / ……绝非隐居。切勿疏于练习。
+[zh-Hant]
+find    且慢，風向變了…… / 那裡有東西，汝也試著感受吧。
+get     漂亮！ / 這份直覺，不輸給天狗的弟子。
+encount 可疑之徒，看吾用羽扇驅除厄運！ / 汝啊，展現平日的鍛鍊吧！
+after   遭遇偷襲亦是修行。 / 牛若丸也是如此提升武藝的。
+skip    不深入險地，亦是兵法。 / 《六韜》中也有記載。
+rail    哦，速度堪比天狗飛行。 / 但在鞍馬的杉樹間跳躍，更能鍛鍊人。
+bye     吾就去龍穴閉關吧。 / ……絕非隱居。切勿疏於練習。
+
+== 40 クルースニク (Kresnik) ==
+[ja]
+find    匂うな…… / クドラクの手がかりかもしれん、調べろ
+get     外れか / だが、お前には役立つだろう
+encount 出たな、黒き獣ども…… / 一匹残らず狩る！
+after   奴ではなかったか…… / どこにいる、クドラク
+skip    行くぞ / 夜は長いようで短い
+rail    この道が、奴のもとへ続いていればいいがな
+bye     俺は龍穴で刃を研ぐ / 吸血鬼が出たら、すぐに呼べ
+[en]
+find    I smell something... / Could be a lead on Kudlak. Search it.
+get     No sign of him. / Still, you could use this.
+encount There you are, black beasts... / I'll hunt down every last one!
+after   It wasn't him... / Where are you, Kudlak?
+skip    Let's move. / The night is shorter than it seems.
+rail    If only this road / led straight to him.
+bye     I'll sharpen my blade at the fount. / If a vampire shows, call me at once.
+[ko]
+find    냄새가 나는군…… / 쿠드라크의 단서일지도 모른다, 조사해라
+get     꽝인가 / 하지만 너에게는 도움이 되겠지
+encount 나왔군, 검은 짐승들…… / 한 마리도 남김없이 사냥한다!
+after   놈이 아니었나…… / 어디 있느냐, 쿠드라크
+skip    가자 / 밤은 긴 것 같으면서도 짧다
+rail    이 길이 놈에게 / 이어져 있으면 좋겠군
+bye     난 용혈에서 칼날을 갈겠다 / 흡혈귀가 나타나면 바로 불러라
+[zh-Hans]
+find    有股气味…… / 或许是库德拉克的线索，去查查。
+get     不是吗。 / 不过，对你应该有用。
+encount 出现了，黑色的野兽们…… / 一只不留，全部猎杀！
+after   不是那家伙吗…… / 你在哪里，库德拉克。
+skip    走吧。 / 夜晚看似漫长，其实很短。
+rail    但愿这条路 / 能通往他的所在。
+bye     我在龙穴磨刀。 / 要是有吸血鬼出现，马上叫我。
+[zh-Hant]
+find    有股氣味…… / 或許是古德拉克的線索，去查查。
+get     不是嗎。 / 不過，對你應該有用。
+encount 出現了，黑色的野獸們…… / 一隻不留，全部獵殺！
+after   不是那傢伙嗎…… / 你在哪裡，古德拉克。
+skip    走吧。 / 夜晚看似漫長，其實很短。
+rail    但願這條路 / 能通往他的所在。
+bye     我在龍穴磨刀。 / 要是有吸血鬼出現，馬上叫我。
+
+== 41 アナンシ (Anansi) ==
+[ja]
+find    おやおや、物語の匂いがしますなァ / アナタ、めくってみませんか？
+get     これぞ、お宝発見の一幕！ / いやァ、語り甲斐がありますな！
+encount なんと、ここで悪魔の登場！ / 手に汗握る展開ですなァ！
+after   フゥ、どんでん返しも物語の華…… / ご無事で何よりですよ
+skip    おや、この章は飛ばすので？ / 続きが気になりますなァ
+rail    空を走る糸とは、実に粋ですな！ / アタシも、つい渡りたくなりますよ
+bye     さて、本日のお話はここまで！ / 続きは、龍穴にてお聞かせしましょう
+[en]
+find    Well, well, I smell a story here! / Care to turn the page?
+get     And thus, the treasure is found! / Oh, this will be a joy to tell!
+encount And lo, a demon takes the stage! / What a gripping twist!
+after   Phew, every good tale needs a twist... / I'm glad our hero is unharmed.
+skip    Oh, skipping this chapter? / But I'm dying to know what happens!
+rail    A thread across the sky, how stylish! / It makes even me want to cross it.
+bye     That concludes today's story! / Hear the rest at the leyline fount.
+[ko]
+find    이런 이런, 이야기의 냄새가 나는군요 / 당신, 한번 넘겨 보시겠습니까?
+get     이것이야말로 보물 발견의 한 장면! / 이야, 이야기할 맛이 나는군요!
+encount 세상에, 여기서 악마의 등장! / 손에 땀을 쥐는 전개로군요!
+after   휴우, 반전도 이야기의 꽃…… / 무사하셔서 다행입니다
+skip    아니, 이 장은 건너뛰십니까? / 뒷이야기가 궁금하군요
+rail    하늘을 달리는 실이라니 참으로 멋스럽군요! / 저도 그만 건너고 싶어집니다
+bye     자, 오늘 이야기는 여기까지! / 다음 이야기는 용혈에서 들려드리지요
+[zh-Hans]
+find    哎呀呀，我闻到了故事的味道。 / 你不翻开看看吗？
+get     这正是发现宝物的一幕！ / 哎呀，讲起来一定很带劲！
+encount 没想到，恶魔在此登场！ / 真是扣人心弦的展开啊！
+after   呼，反转也是故事的精华…… / 你平安无事就好。
+skip    哦？这一章要跳过吗？ / 我可很在意后续呢。
+rail    在空中奔驰的丝线，真是风雅！ / 连我都忍不住想走走看了。
+bye     好了，今天的故事就到这里！ / 欲知后事，请到龙穴听我分解。
+[zh-Hant]
+find    哎呀呀，我聞到了故事的味道。 / 你不翻開看看嗎？
+get     這正是發現寶物的一幕！ / 哎呀，講起來一定很帶勁！
+encount 沒想到，惡魔在此登場！ / 真是扣人心弦的發展啊！
+after   呼，反轉也是故事的精華…… / 你平安無事就好。
+skip    哦？這一章要跳過嗎？ / 我可是很在意後續呢。
+rail    在空中奔馳的絲線，真是風雅！ / 連我都忍不住想走走看了。
+bye     好了，今天的故事就到這裡！ / 欲知後事，請到龍穴聽我分解。

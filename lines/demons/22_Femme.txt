@@ -1,0 +1,424 @@
+# 鬼女 (Femme) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 190 カーリー (Kali) ==
+[ja]
+find    血の匂い……じゃあないねェ / だが何かある。引きずり出してみな！
+get     ハッ、首飾りの足しにはならないねェ / いいさ、アンタが持ってきな！
+encount 待ってたよォ、この時を！ / さあ、踊ろうじゃないか！
+after   おや、もう終わりかい？ / 踏みつける相手がいなくなっちまったよ
+skip    おとなしいねェ / アタシの剣は、退屈で錆びちまいそうだよ
+rail    いい風だ、血の匂いも乾いちまうねェ / ま、たまには悪くないか
+bye     アタシは龍穴に引っ込むよ / ダンナに会ったら、踏まれる準備をしとけってねェ！
+[en]
+find    It ain't blood I'm smelling... / But something's there. Drag it out!
+get     Hah, no good for my necklace. / Fine, you go on and take it!
+encount I've been waiting for this! / Come on, let's dance!
+after   What, over already? / Now I've got nobody left to stomp on.
+skip    Well, aren't you tame. / My blade's liable to rust from boredom.
+rail    Good wind. Dries the smell of blood right up. / Eh, not bad once in a while.
+bye     I'll be holed up at the leyline fount. / Tell my husband to get ready for a stomping!
+[ko]
+find    피 냄새는…… 아니네 / 하지만 뭔가 있어. 끄집어내 봐!
+get     핫, 목걸이에 보탤 건 못 되겠어 / 됐어, 네가 가져가!
+encount 기다렸다고, 이 순간을! / 자, 춤춰 보자고!
+after   이런, 벌써 끝이야? / 밟아 줄 상대가 없어졌잖아
+skip    얌전하기도 하지 / 내 검이 따분해서 녹슬겠어
+rail    좋은 바람이네, 피 냄새도 말라 버리겠어 / 뭐, 가끔은 나쁘지 않네
+bye     나는 용혈로 물러갈게 / 남편을 만나면 밟힐 준비나 하라고 전해!
+[zh-Hans]
+find    不是血的味道…… / 但确实有东西，把它拽出来！
+get     哈，没法拿来装点项链呢。 / 算了，你拿走吧！
+encount 就等着这一刻呢！ / 来，一起跳舞吧！
+after   哎呀，这就完了？ / 没人可以让我踩了啊。
+skip    真老实呢。 / 我的剑都要无聊到生锈了。
+rail    好风，连血腥味都吹干了。 / 也罢，偶尔这样也不坏。
+bye     我回龙穴去了。 / 见到我丈夫，叫他做好被踩的准备！
+[zh-Hant]
+find    不是血的味道…… / 但確實有東西，把它拽出來！
+get     哈，沒法拿來裝點項鍊呢。 / 算了，你拿走吧！
+encount 就等著這一刻呢！ / 來，一起跳舞吧！
+after   哎呀，這就完了？ / 沒人可以讓我踩了啊。
+skip    真老實呢。 / 我的劍都要無聊到生鏽了。
+rail    好風，連血腥味都吹乾了。 / 也罷，偶爾這樣也不壞。
+bye     我回龍穴去了。 / 見到我丈夫，叫他做好被踩的準備！
+
+== 296 ランダ (Rangda) ==
+[ja]
+find    ヒヒッ、ここに何かあるねェ / 善きものか、悪しきものか……賭けてみるかい？
+get     おや、善い方に転んだようだねェ / たまには、こういうのも悪くないさ
+encount 出たねェ、生贄が！ / アタシの爪で、可愛がってやろうじゃないか！
+after   倒したって、また湧いてくるのさ…… / 善も悪も、終わりなんてないからねェ
+skip    見ない？　そいつは善行かい、悪行かい？ / ヒヒッ、アタシにゃどっちでもいいがね
+rail    空を行くのは、魔女の専売特許なんだがねェ / まあ、便利な世の中になったもんだ
+bye     アタシは龍穴に消えるとするよ / バロンのヤツに、首を洗って待ってろと言っときな！
+[en]
+find    Heehee, something's here. / Good or evil... care to place a bet?
+get     Well, seems it landed on the good side. / That's not so bad once in a while.
+encount There it is, our sacrifice! / My claws will take good care of it!
+after   Beat 'em, and more just keep coming... / Good and evil never end, y'see.
+skip    Not looking? Is that good, or evil? / Heehee, it's all the same to me.
+rail    Flying's supposed to be a witch's trade. / Well, what a handy world it's become.
+bye     I'll be vanishing off to the leyline fount. / Tell Barong to be ready for me!
+[ko]
+find    히힛, 여기 뭔가 있네 / 선한 것일까 악한 것일까…… 내기해 볼래?
+get     어머, 선한 쪽으로 굴러간 모양이네 / 가끔은 이런 것도 나쁘지 않지
+encount 나왔구나, 제물이! / 내 발톱으로 귀여워해 주지!
+after   쓰러뜨려도 또 솟아난단다…… / 선도 악도 끝이란 게 없으니까
+skip    안 봐? 그건 선행이야, 악행이야? / 히힛, 나는 어느 쪽이든 상관없지만
+rail    하늘을 나는 건 마녀의 전매특허인데 / 뭐, 편리한 세상이 됐네
+bye     나는 용혈로 사라지도록 할게 / 바롱 녀석에게 각오하고 기다리라고 전해!
+[zh-Hans]
+find    嘻嘻，这里有东西呢。 / 是善是恶……要不要赌一把？
+get     哎呀，似乎落到善的一边了。 / 偶尔这样也不错。
+encount 出现了，祭品！ / 就用我的爪子好好疼爱你吧！
+after   打倒了还会再冒出来…… / 毕竟善与恶都没有尽头。
+skip    不看？这算善行还是恶行？ / 嘻嘻，对我来说都无所谓。
+rail    在空中飞，本是魔女的专利呢。 / 唉，世道变得真方便。
+bye     我就消失到龙穴里去吧。 / 告诉巴隆那家伙，洗干净脖子等着！
+[zh-Hant]
+find    嘻嘻，這裡有東西呢。 / 是善是惡……要不要賭一把？
+get     哎呀，似乎落到善的一邊了。 / 偶爾這樣也不錯。
+encount 出現了，祭品！ / 就用我的爪子好好疼愛你吧！
+after   打倒了還會再冒出來…… / 畢竟善與惡都沒有盡頭。
+skip    不看？這算善行還是惡行？ / 嘻嘻，對我來說都無所謂。
+rail    在空中飛，本是魔女的專利呢。 / 唉，世道變得真方便。
+bye     我就消失到龍穴裡去吧。 / 告訴巴隆那傢伙，洗乾淨脖子等著！
+
+== 297 ダーキニー (Dakini) ==
+[ja]
+find    いい匂いがするねェ。骨かい？ / ほら、早く掘り出しとくれ！
+get     チッ、頭蓋骨じゃあないのか / まあいいさ、アンタにくれてやるよ
+encount 来たねェ、生きのいいのが！ / その頭、杯にちょうど良さそうじゃないか！
+after   ふう、いい踊りだったよ / 次は、もっと激しい太鼓が欲しいねェ
+skip    素通りかい。つまらない子だねェ / 墓は、暴いてなんぼだろうに
+rail    空を舞うのは、アタシらの十八番さ！ / ほら、アンタも手足を伸ばしてみな！
+bye     アタシは龍穴で、一曲踊ってるよ / 呼びに来るときは、太鼓を忘れんじゃないよ！
+[en]
+find    Smells good. Is it bones? / Come on, dig it up already!
+get     Tch, so it's not a skull. / Ah well, you can have it.
+encount Here comes a lively one! / That head'd make a mighty fine cup!
+after   Phew, what a dance. / Next time, I want wilder drums.
+skip    Walkin' on by? You're no fun. / Graves are made for robbin', y'know.
+rail    Dancin' in the sky is our specialty! / Go on, stretch out your arms, too!
+bye     I'll be dancin' at the leyline fount. / Bring a drum when you come for me!
+[ko]
+find    좋은 냄새가 나네. 뼈인가? / 자, 얼른 파내 줘!
+get     쳇, 해골이 아니잖아 / 뭐 됐어, 네게 줄게
+encount 왔구나, 팔팔한 녀석이! / 그 머리, 잔으로 딱 좋겠는데!
+after   후우, 좋은 춤이었어 / 다음엔 더 격렬한 북소리가 필요하겠네
+skip    그냥 지나쳐? 재미없는 아이네 / 무덤은 파헤쳐야 제맛인데
+rail    하늘에서 춤추는 건 우리 장기야! / 자, 너도 팔다리를 쭉 뻗어 봐!
+bye     나는 용혈에서 한 곡 추고 있을게 / 부르러 올 땐 북을 잊지 말라고!
+[zh-Hans]
+find    味道真香，是骨头吗？ / 来，快挖出来！
+get     啧，不是头骨啊。 / 算了，就给你吧。
+encount 来了，活蹦乱跳的家伙！ / 那颗头，正好拿来做杯子！
+after   呼，跳得真痛快。 / 下次想要更激烈的鼓声。
+skip    就这么走过去？真无趣。 / 坟墓不就是用来挖的吗。
+rail    在空中起舞是我们的拿手好戏！ / 来，你也伸展手脚试试！
+bye     我在龙穴跳上一曲。 / 来叫我的时候，别忘了带鼓！
+[zh-Hant]
+find    味道真香，是骨頭嗎？ / 來，快挖出來！
+get     嘖，不是頭骨啊。 / 算了，就給你吧。
+encount 來了，活蹦亂跳的傢伙！ / 那顆頭，正好拿來做杯子！
+after   呼，跳得真痛快。 / 下次想要更激烈的鼓聲。
+skip    就這麼走過去？真無趣。 / 墳墓不就是用來挖的嗎。
+rail    在空中起舞是我們的拿手好戲！ / 來，你也伸展手腳試試！
+bye     我在龍穴跳上一曲。 / 來叫我的時候，別忘了帶鼓！
+
+== 298 アトロポス (Atropos) ==
+[ja]
+find    ねー、ここ「キリトリ線」っぽくない？ / ちょっと開けてみてよー
+get     おー、中身ちゃんと入ってた！ / リボンはあたしが切ったげるね、チョキン！
+encount うわ、出たー！ / もういいや、まとめてチョッキンしちゃお！
+after   ハサミ、刃こぼれしてないかなー…… / 研ぎ代、あとで請求するかんね？
+skip    切り上げ早っ！ / でも、そーゆー思い切り、キライじゃないよ
+rail    わー、ちょー長い！ / ……切りたい。いや、切んないってば！
+bye     んじゃ、この辺で一区切りってことで！ / 龍穴にいるけど、縁は切っとかないからねー
+[en]
+find    Hey, doesn't this look like a "cut here" line? / Come on, open it up!
+get     Ooh, there really was something inside! / I'll get the ribbon. Snip!
+encount Ugh, there they are! / Whatever, let's just snip 'em all at once!
+after   Did I chip my scissors...? / I'm billing you for the sharpening, 'kay?
+skip    Wow, you cut that short! / I don't hate how decisive you are, though.
+rail    Whoa, it's sooo long! / ...I wanna cut it. No, I won't, I swear!
+bye     Okay, let's cut it here for today! / I'm at the fount, but I'm not cutting ties~
+[ko]
+find    저기, 여기 「자르는 선」 같지 않아? / 좀 열어 봐~
+get     오, 안에 제대로 들어 있었네! / 리본은 내가 잘라 줄게, 싹둑!
+encount 으악, 나왔다! / 됐어, 한꺼번에 싹둑 해 버리자!
+after   가위 날 안 나갔으려나…… / 가는 값은 나중에 청구한다?
+skip    끊는 거 빠르네! / 하지만 그런 결단력, 싫지 않아
+rail    와, 엄청 길다! / ……자르고 싶어. 아니, 안 자른다니까!
+bye     그럼 이쯤에서 일단락하자! / 용혈에 있을 건데 인연은 안 끊을 거야~
+[zh-Hans]
+find    喂，这里很像「沿虚线剪开」吧？ / 打开看看嘛～
+get     哦，里面真的有东西！ / 丝带就由我来剪吧，咔嚓！
+encount 呜哇，出现了！ / 算了，一起咔嚓掉吧！
+after   剪刀没有缺口吧…… / 磨刀费之后要找你报销哦？
+skip    收得真干脆！ / 不过，我不讨厌这种果断。
+rail    哇，超级长！ / ……好想剪。不不，我不会剪啦！
+bye     那就在这里告一段落吧！ / 我在龙穴，不过缘分可不会剪断哦～
+[zh-Hant]
+find    喂，這裡很像「沿虛線剪開」吧？ / 打開看看嘛～
+get     喔，裡面真的有東西！ / 緞帶就由我來剪吧，喀嚓！
+encount 嗚哇，出現了！ / 算了，一起喀嚓掉吧！
+after   剪刀沒有缺口吧…… / 磨刀費之後要找你報銷喔？
+skip    收得真乾脆！ / 不過，我不討厭這種果斷。
+rail    哇，超級長！ / ……好想剪。不不，我不會剪啦！
+bye     那就在這裡告一段落吧！ / 我在龍穴，不過緣分可不會剪斷喔～
+
+== 299 ヤクシニー (Yakshini) ==
+[ja]
+find    土の下で、何か育ってるねェ / 昔取った杵柄さ、間違いないよ
+get     ほら、実ったじゃないか！ / 女神だった頃の勘も、錆びちゃいないねェ
+encount おっと、害虫が出たよ！ / 剣の錆にして、肥やしに変えてやる！
+after   雑草ってのは、すぐに生えるもんさ / アンタも、根は強く張っておきな
+skip    まだ若い芽だったかい？ / 摘まずに待つのも、悪くないねェ
+rail    高いねェ。枯れた土地がよく見える / いつか、花で埋めてやりたいもんだ
+bye     アタシは龍穴で、苗木に水をやってるよ / 鬼の顔して園芸だ、笑うんじゃないよ
+[en]
+find    Somethin's growin' under the soil. / Trust me, I used to do this for a livin'.
+get     See, it bore fruit! / My goddess instincts haven't rusted yet.
+encount Whoops, we've got pests! / My sword'll turn 'em to fertilizer!
+after   Weeds sprout up in no time. / You'd best put down strong roots, too.
+skip    Was it still a sprout? / Waitin' instead of pickin' ain't bad.
+rail    We're high up. I can see the barren land. / I'd like to fill it with flowers someday.
+bye     I'll be waterin' saplings at the fount. / An ogress who gardens. Don't you laugh.
+[ko]
+find    흙 아래에서 뭔가 자라고 있네 / 예전에 하던 일이라 틀림없어
+get     봐, 열매를 맺었잖아! / 여신이던 시절의 감도 녹슬지 않았네
+encount 어이쿠, 해충이 나왔네! / 검으로 베어서 거름으로 만들어 주지!
+after   잡초란 금방 자라는 법이야 / 너도 뿌리는 튼튼하게 내려 둬
+skip    아직 어린싹이었나? / 따지 않고 기다리는 것도 나쁘지 않지
+rail    높네. 메마른 땅이 잘 보여 / 언젠가 꽃으로 가득 채우고 싶구나
+bye     나는 용혈에서 묘목에 물을 주고 있을게 / 귀신 얼굴로 원예라니, 웃지 말라고
+[zh-Hans]
+find    泥土下面有东西在生长呢。 / 这可是我的老本行，错不了。
+get     你看，结果了吧！ / 女神时代的直觉还没生锈呢。
+encount 哎哟，害虫出来了！ / 用剑砍了，拿来当肥料！
+after   杂草很快就会长出来。 / 你也要把根扎牢。
+skip    还只是嫩芽吗？ / 不摘下来，等一等也不坏。
+rail    真高啊，枯竭的土地看得一清二楚。 / 真想有一天用鲜花填满它。
+bye     我在龙穴给树苗浇水。 / 顶着鬼脸搞园艺，可不许笑。
+[zh-Hant]
+find    泥土下面有東西在生長呢。 / 這可是我的老本行，錯不了。
+get     你看，結果了吧！ / 女神時代的直覺還沒生鏽呢。
+encount 哎喲，害蟲出來了！ / 用劍砍了，拿來當肥料！
+after   雜草很快就會長出來。 / 你也要把根扎牢。
+skip    還只是嫩芽嗎？ / 不摘下來，等一等也不壞。
+rail    真高啊，枯竭的土地看得一清二楚。 / 真想有一天用鮮花填滿它。
+bye     我在龍穴給樹苗澆水。 / 頂著鬼臉搞園藝，可不許笑。
+
+== 300 ラケシス (Lachesis) ==
+[ja]
+find    お待ち。あと三歩手前だよ / ……そう、そこさ。測ったように正確だろ？
+get     寸法ぴったりだねェ / アンタのために、あつらえたみたいだ
+encount 間合いを詰めてきたよ！ / こっちの物差しで、測り返してやりな！
+after   少しばかり、目測を誤ったかねェ…… / 目盛りが掠れてきたかもしれない
+skip    通り過ぎるのかい / それもまた、ちょうどいい距離だろうさ
+rail    長い長い一本道だねェ / 測りがいがあるってもんだ。終わりは……内緒さ
+bye     アタシは龍穴で、糸を測ってるよ / アンタの分かい？　聞くだけ野暮だねェ
+[en]
+find    Hold it. Three steps back. / ...Yep, right there. Precise, ain't it?
+get     Fits to the inch. / Like it was tailored just for you.
+encount They're closin' the distance! / Go on and measure 'em right back!
+after   Guess I misjudged that a bit... / Maybe the marks on my rod are fadin'.
+skip    Passin' it by? / That's a fine distance to keep, too.
+rail    Now that's one long, long road. / Worth measurin'. The end is... a secret.
+bye     I'll be measurin' threads at the fount. / Yours? Now that'd spoil the fun, dearie.
+[ko]
+find    기다려. 세 걸음 뒤야 / ……그래, 거기. 잰 듯이 정확하지?
+get     치수가 딱 맞네 / 너를 위해 맞춘 것 같아
+encount 간격을 좁혀 왔어! / 우리 쪽 자로 되갚아 재어 줘!
+after   눈대중이 조금 틀렸나…… / 눈금이 닳기 시작했을지도 모르겠네
+skip    지나치는 거야? / 그것도 나름대로 알맞은 거리겠지
+rail    길고 긴 외길이네 / 잴 맛이 나는걸. 끝은…… 비밀이야
+bye     나는 용혈에서 실을 재고 있을게 / 네 것 말이야? 묻는 게 촌스러운 거지
+[zh-Hans]
+find    等等，往回退三步。 / ……没错，就是那里。准得像量过一样吧？
+get     尺寸刚刚好。 / 简直像为你量身定做的。
+encount 它们逼近了！ / 用我们的尺子量回去！
+after   目测有点偏差啊…… / 也许刻度开始磨损了。
+skip    要走过去吗。 / 那也算是恰到好处的距离吧。
+rail    好长好长的一条路。 / 很值得一量，终点嘛……是秘密。
+bye     我在龙穴量丝线。 / 你的那根？问了可就没意思了。
+[zh-Hant]
+find    等等，往回退三步。 / ……沒錯，就是那裡。準得像量過一樣吧？
+get     尺寸剛剛好。 / 簡直像為你量身訂做的。
+encount 牠們逼近了！ / 用我們的尺量回去！
+after   目測有點偏差啊…… / 也許刻度開始磨損了。
+skip    要走過去嗎。 / 那也算是恰到好處的距離吧。
+rail    好長好長的一條路。 / 很值得一量，終點嘛……是秘密。
+bye     我在龍穴量絲線。 / 你的那根？問了可就沒意思了。
+
+== 301 クロト (Clotho) ==
+[ja]
+find    糸の端が見えるわ…… / 引いてごらんなさい。何かとつながっているから
+get     素敵な糸玉ね / あなたの紋様に、新しい色が加わるわ
+encount 糸を絡ませる者がいるわ！ / ほどいている暇は、なさそうね！
+after   少し毛羽立ってしまったわね…… / でも、切れていない。それで十分よ
+skip    引かない糸も、織物の一部よ / 余白が、柄を美しくするの
+rail    空にかかる、一本の糸みたい…… / ふふ、私が紡いだものではないけれど
+bye     私は龍穴で、糸車を回しているわ / アトロポスには、ハサミをしまわせておくわね
+[en]
+find    I can see the end of a thread... / Give it a tug. It is tied to something.
+get     What a lovely ball of yarn. / It adds a new color to your pattern.
+encount Someone is tangling the threads! / There is no time to undo the knots!
+after   It frayed a little... / But it did not break. That is enough.
+skip    Threads left unpulled are woven in, too. / Blank space makes a pattern beautiful.
+rail    Like a single thread across the sky... / Heh, though it is not one I spun.
+bye     I shall be at my wheel at the leyline fount. / I will have Atropos put her scissors away.
+[ko]
+find    실 끝이 보여…… / 당겨 보렴. 무언가와 이어져 있으니까
+get     멋진 실타래네 / 네 무늬에 새로운 색이 더해지겠어
+encount 실을 엉키게 하는 자가 있어! / 풀고 있을 틈은 없겠네!
+after   조금 보풀이 일어나 버렸네…… / 하지만 끊어지진 않았어. 그걸로 충분해
+skip    당기지 않은 실도 직물의 일부야 / 여백이 무늬를 아름답게 하거든
+rail    하늘에 걸린 한 가닥 실 같네…… / 후후, 내가 자은 것은 아니지만
+bye     나는 용혈에서 물레를 돌리고 있을게 / 아트로포스에겐 가위를 치워 두라고 할게
+[zh-Hans]
+find    我看到了线头…… / 拉拉看吧，它连着某样东西。
+get     真漂亮的线团。 / 你的纹样又添了新的颜色。
+encount 有人在扰乱丝线！ / 看来没时间慢慢解开了！
+after   稍微有些起毛了呢…… / 但没有断，这就足够了。
+skip    没有拉动的线，也是织物的一部分。 / 留白才让花纹更美。
+rail    就像挂在空中的一根丝线…… / 呵呵，虽然不是我纺的。
+bye     我在龙穴转动纺车。 / 我会让妹妹把剪刀收好的。
+[zh-Hant]
+find    我看到了線頭…… / 拉拉看吧，它連著某樣東西。
+get     真漂亮的線團。 / 你的紋樣又添了新的顏色。
+encount 有人在擾亂絲線！ / 看來沒時間慢慢解開了！
+after   稍微有些起毛了呢…… / 但沒有斷，這就足夠了。
+skip    沒有拉動的線，也是織物的一部分。 / 留白才讓花紋更美。
+rail    就像掛在空中的一根絲線…… / 呵呵，雖然不是我紡的。
+bye     我在龍穴轉動紡車。 / 我會讓妹妹把剪刀收好的。
+
+== 302 マナナンガル (Manananggal) ==
+[ja]
+find    上半身が先に見つけちゃったわぁ / 下半身は、まだあっちにいるのだけど……
+get     まあ、素敵ねぇ / 半分は私が見つけたってことにしてちょうだい？
+encount あら、挟み撃ちにしてあげるわぁ！ / 上は私、下も私よ！
+after   ふぅ、離れ離れになるところだったわ…… / ちゃんと、くっついてるわよねぇ？
+skip    見送るのねぇ / 私も、半分だけ賛成だわぁ
+rail    この翼で飛ぶより、ずっと楽ねぇ！ / ……やだ、下半身を置いてきてないわよね？
+bye     夜明け前には、龍穴へ戻らないと…… / 断面に塩だけは、撒かないでちょうだいねぇ？
+[en]
+find    My upper half found it first. / My lower half's still back there, though...
+get     Oh, how lovely. / Let's say I found half of it, all right?
+encount My, I'll trap them in a pincer attack! / Up top is me, and down below is me!
+after   Phew, I nearly came apart there... / I'm still in one piece, aren't I?
+skip    You'll let it go? / Well, half of me agrees.
+rail    Much easier than flying with these wings! / ...Oh no, did I leave my legs behind?
+bye     I must be back at the fount before dawn... / Just don't sprinkle salt on my other half!
+[ko]
+find    상반신이 먼저 찾아 버렸네 / 하반신은 아직 저쪽에 있는데……
+get     어머, 멋져라 / 반은 내가 찾은 걸로 해 주겠어?
+encount 어머, 협공해 줄게! / 위도 나, 아래도 나란다!
+after   후우, 따로 떨어질 뻔했네…… / 제대로 붙어 있는 거 맞지?
+skip    그냥 보내는구나 / 나도 반만 찬성이야
+rail    이 날개로 나는 것보다 훨씬 편하네! / ……어머, 하반신을 두고 온 건 아니겠지?
+bye     동트기 전에 용혈로 돌아가야지…… / 단면에 소금만은 뿌리지 말아 줘?
+[zh-Hans]
+find    上半身先发现了呢～ / 虽然下半身还在那边……
+get     哎呀，真不错呢。 / 就当有一半是我找到的，好吗？
+encount 哎呀，让我来个上下夹击！ / 上面是我，下面也是我！
+after   呼，差点就分家了…… / 我有好好连在一起吧？
+skip    要放过它呢。 / 我也赞成一半哦。
+rail    比用翅膀飞轻松多了！ / ……讨厌，我没把下半身落下吧？
+bye     天亮之前得回龙穴…… / 千万别在切口上撒盐哦？
+[zh-Hant]
+find    上半身先發現了呢～ / 雖然下半身還在那邊……
+get     哎呀，真不錯呢。 / 就當有一半是我找到的，好嗎？
+encount 哎呀，讓我來個上下夾擊！ / 上面是我，下面也是我！
+after   呼，差點就分家了…… / 我有好好連在一起吧？
+skip    要放過它呢。 / 我也贊成一半喔。
+rail    比用翅膀飛輕鬆多了！ / ……討厭，我沒把下半身落下吧？
+bye     天亮之前得回龍穴…… / 千萬別在切口上撒鹽喔？
+
+== 303 ラミア (Lamia) ==
+[ja]
+find    尾の先に、何か触れたわ…… / 取ってくださる？　とぐろを解くのは面倒なの
+get     綺麗ね。でも、見せびらかしてはだめよ / どこかの女神が、妬くかもしれないから
+encount 這い寄ってきたわね / 締め上げてあげるわ、この尾で……！
+after   眠れない私に、不意打ちなんて無駄よ / 目は、いつも開いているのだから
+skip    執着しないのね…… / その潔さ、少し羨ましいわ
+rail    鱗が風で冷えるわね…… / 蛇には、ひなたの道が一番なのだけど
+bye     私は龍穴で、目を外して休むわ / ……驚いた？　本当に外れるのよ、私の目
+[en]
+find    Something touched the tip of my tail... / Would you get it? Uncoiling is such a chore.
+get     Pretty. But don't go flaunting it. / Some goddess might grow jealous.
+encount So they came slithering. / My tail shall squeeze them tight...!
+after   One who cannot sleep can't be surprised. / My eyes are always open, you see.
+skip    You don't cling to things... / I envy how easily you let go.
+rail    The wind is chilling my scales... / A snake much prefers a sunny road.
+bye     I'll take out my eyes and rest at the fount. / ...Surprised? They really do come out.
+[ko]
+find    꼬리 끝에 뭔가 닿았어…… / 집어 주겠어? 똬리를 풀기 귀찮거든
+get     예쁘네. 하지만 자랑하면 안 돼 / 어딘가의 여신이 질투할지도 모르니까
+encount 기어 왔구나 / 이 꼬리로 조여 주겠어……!
+after   잠들지 못하는 나에게 기습은 소용없어 / 눈은 언제나 뜨고 있으니까
+skip    집착하지 않는구나…… / 그 깨끗함이 조금 부러워
+rail    비늘이 바람에 차가워지네…… / 뱀에게는 양지바른 길이 최고인데
+bye     나는 용혈에서 눈을 빼고 쉴게 / ……놀랐어? 정말로 빠진단다, 내 눈
+[zh-Hans]
+find    尾巴尖碰到了什么…… / 能帮我拿吗？解开盘着的身子太麻烦了。
+get     真漂亮。但别拿去炫耀哦。 / 说不定某位女神会嫉妒的。
+encount 爬过来了呢。 / 就用这条尾巴勒紧它们……！
+after   对睡不着的我偷袭，没有用。 / 因为我的眼睛总是睁着。
+skip    你不会执着呢…… / 这份洒脱，我有点羡慕。
+rail    鳞片被风吹凉了…… / 对蛇来说，阳光下的路最好。
+bye     我去龙穴，把眼睛摘下来休息。 / ……吓到了？我的眼睛真的能摘下来哦。
+[zh-Hant]
+find    尾巴尖碰到了什麼…… / 能幫我拿嗎？解開盤著的身子太麻煩了。
+get     真漂亮。但別拿去炫耀喔。 / 說不定某位女神會嫉妒的。
+encount 爬過來了呢。 / 就用這條尾巴勒緊牠們……！
+after   對睡不著的我偷襲，沒有用。 / 因為我的眼睛總是睜著。
+skip    你不會執著呢…… / 這份灑脫，我有點羨慕。
+rail    鱗片被風吹涼了…… / 對蛇來說，陽光下的路最好。
+bye     我去龍穴，把眼睛摘下來休息。 / ……嚇到了？我的眼睛真的能摘下來喔。
+
+== 305 リャナンシー (Leanan Sidhe) ==
+[ja]
+find    あっ、何かが降りてきたわ……！ / 霊感よ。この下に、一編の詩が眠っているの
+get     素敵……もう題名が浮かんだわ / 「砂の中の贈り物」。どうかしら？
+encount 無粋な韻を踏む悪魔ね！ / 推敲してあげるわ、跡形もなく！
+after   少し、字余りだったかしら…… / でも、苦い一行も詩には必要よ
+skip    書かずにおく一行…… / 余韻があって、嫌いじゃないわ
+rail    言葉が風に溢れていくわ！ / ねえ、書き留めるものはない？　早く！
+bye     私は龍穴で、詩集を編んでいるわ / いい言葉が浮かんだら、一番に聞かせてね
+[en]
+find    Oh, something is coming to me...! / Inspiration. A poem sleeps beneath here.
+get     Lovely... I already have the title. / "Gift in the Sand." What do you think?
+encount What a crude rhyme of a demon! / Let me revise it, down to nothing!
+after   Perhaps a syllable too many... / But a poem needs its bitter lines, too.
+skip    A line left unwritten... / It lingers. I don't dislike that.
+rail    Words are spilling into the wind! / Quick, do you have something to write with?
+bye     I'll be compiling my verses at the fount. / If fine words come to you, tell me first.
+[ko]
+find    앗, 뭔가가 내려왔어……! / 영감이야. 이 아래에 시 한 편이 잠들어 있어
+get     멋져…… 벌써 제목이 떠올랐어 / 「모래 속의 선물」. 어떨까?
+encount 운치 없는 운을 밟는 악마네! / 퇴고해 주겠어, 흔적도 없이!
+after   조금 글자 수가 넘쳤나…… / 하지만 쓰디쓴 한 줄도 시에는 필요해
+skip    쓰지 않고 남겨 둔 한 줄…… / 여운이 있어서 싫지 않아
+rail    말이 바람에 흘러넘쳐! / 있잖아, 적을 것 없어? 빨리!
+bye     나는 용혈에서 시집을 엮고 있을게 / 좋은 말이 떠오르면 제일 먼저 들려줘
+[zh-Hans]
+find    啊，有什么降临了……！ / 是灵感。这下面沉睡着一首诗。
+get     真棒……我已经想到标题了。 / 《沙中的礼物》，你觉得如何？
+encount 真是押韵拙劣的恶魔！ / 让我来推敲它，删到一字不留！
+after   是不是多了几个字呢…… / 不过，诗里也需要苦涩的一行。
+skip    没有写下的一行…… / 余韵悠长，我不讨厌。
+rail    词句随风满溢出来了！ / 喂，有没有能写字的东西？快点！
+bye     我在龙穴编诗集。 / 要是想到好词句，第一个告诉我哦。
+[zh-Hant]
+find    啊，有什麼降臨了……！ / 是靈感。這下面沉睡著一首詩。
+get     真棒……我已經想到標題了。 / 《沙中的禮物》，你覺得如何？
+encount 真是押韻拙劣的惡魔！ / 讓我來推敲牠，刪到一字不留！
+after   是不是多了幾個字呢…… / 不過，詩裡也需要苦澀的一行。
+skip    沒有寫下的一行…… / 餘韻悠長，我不討厭。
+rail    詞句隨風滿溢出來了！ / 喂，有沒有能寫字的東西？快點！
+bye     我在龍穴編詩集。 / 要是想到好詞句，第一個告訴我喔。

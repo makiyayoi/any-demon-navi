@@ -1,0 +1,256 @@
+# 妖魔 (Yoma) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 42 コッパテング (Koppa Tengu) ==
+[ja]
+find    ハナがムズムズするぞー！ / これは……オタカラのニオイだー！
+get     やったー！　オイラのハナのおかげだな！ / また、ちょっとのびちゃうかもー！
+encount テキだー！　アオォーン！ / ……びっくりしただろ！　いまのうちだぞ！
+after   ふー、オイラのシュギョウになったぞ！ / いまので、レイリョクあがったかなー？
+skip    えー、いいのかー？ / でも、ガマンもシュギョウだもんな！
+rail    すげー、はやーい！ / いつか自分のハネで、こえてみせるぞー！
+bye     オイラ、龍穴でシュギョウしてくる！ / つぎにあう時は、もっとハナが高いからなー！
+[en]
+find    My nose is tingling! / That's... the smell of treasure!
+get     Yay! All thanks to my nose! / It might've grown a little longer!
+encount Enemies! Awooo! / ...Surprised 'em, huh? Now's our chance!
+after   Phew, that was good training for me! / You think my spirit power went up?
+skip    Aww, you sure? / Well, holding back is training, too!
+rail    Wow, so fast! / Someday I'll beat it with my own wings!
+bye     I'm off to train at the leyline fount! / My nose'll be even longer next time!
+[ko]
+find    코가 근질근질하다! / 이건…… 보물 냄새다!
+get     앗싸! 내 코 덕분이네! / 또 조금 길어질지도 몰라!
+encount 적이다! 아우~! / ……깜짝 놀랐지! 지금이 기회야!
+after   후우, 나한테 수행이 됐어! / 방금 걸로 영력이 올랐으려나?
+skip    에이, 괜찮아? / 하지만 참는 것도 수행이니까!
+rail    굉장하다, 빨라! / 언젠가 내 날개로 뛰어넘어 줄 거야!
+bye     난 용혈에서 수행하고 올게! / 다음에 만날 땐 코가 더 높아져 있을 거야!
+[zh-Hans]
+find    咱的鼻子痒痒的！ / 这是……宝物的味道！
+get     太好了！多亏咱的鼻子！ / 说不定又变长了一点！
+encount 敌人！嗷呜——！ / ……吓到了吧！趁现在！
+after   呼，算是一场修行啦！ / 刚才那样，灵力有没有提升呢？
+skip    诶——这样好吗？ / 不过，忍耐也是修行嘛！
+rail    好厉害，好快！ / 总有一天，咱要用自己的翅膀超越它！
+bye     咱去龙穴修行啦！ / 下次见面时，鼻子会更长哦！
+[zh-Hant]
+find    我的鼻子癢癢的！ / 這是……寶物的味道！
+get     太好了！多虧我的鼻子！ / 說不定又變長了一點！
+encount 敵人！嗷嗚──！ / ……嚇到了吧！趁現在！
+after   呼，算是一場修行啦！ / 剛才那樣，靈力有沒有提升呢？
+skip    咦──這樣好嗎？ / 不過，忍耐也是修行嘛！
+rail    好厲害，好快！ / 總有一天，我要用自己的翅膀超越它！
+bye     我去龍穴修行囉！ / 下次見面時，鼻子會更長喔！
+
+== 43 アプサラス (Apsaras) ==
+[ja]
+find    水面の下に、何か沈んでいるみたい…… / って、砂の中だったわ。潜ってみる？
+get     まあ、綺麗！ / 雨上がりの雫みたいに光っているわ
+encount あら、招いていないお客様ね / 私の踊りに、足をもつれさせてあげる！
+after   水しぶきならぬ、砂しぶきね…… / もう、髪に入ってしまったじゃない
+skip    本当に脇目も振らないのね / ふふ、そこがあなたの良いところだわ
+rail    雲の中を泳いでいるみたい！ / 今ならどんな人魚にも負けないわよ
+bye     私は龍穴の水で、ひと泳ぎしてくるわ / 次は、私のターンの速さを見せてあげるわね
+[en]
+find    Something's sunk beneath the surface... / Or rather, the sand. Care to dive in?
+get     Oh, how pretty! / It gleams like dewdrops after the rain.
+encount My, uninvited guests. / Let my dance tangle up their feet!
+after   Not a splash of water, but of sand... / Honestly, it's gotten in my hair.
+skip    You truly never get distracted, do you? / Heh, that is what's good about you.
+rail    It's like swimming through the clouds! / No mermaid could outswim me now.
+bye     I'm off for a swim in the fount's waters. / Next time, I'll show you my fastest turn.
+[ko]
+find    수면 아래에 뭔가 가라앉아 있는 것 같아…… / 아니, 모래 속이었네. 잠수해 볼래?
+get     어머, 예뻐라! / 비 갠 뒤의 물방울처럼 빛나네
+encount 어머, 초대하지 않은 손님이네 / 내 춤에 발이 꼬이게 해 주겠어!
+after   물보라가 아니라 모래 보라네…… / 정말, 머리카락에 들어가 버렸잖아
+skip    정말로 한눈팔지 않는구나 / 후후, 그게 네 좋은 점이야
+rail    구름 속을 헤엄치는 것 같아! / 지금이라면 어떤 인어에게도 안 질 거야
+bye     나는 용혈의 물에서 헤엄치고 올게 / 다음엔 내 턴 속도를 보여 줄게
+[zh-Hans]
+find    水面下好像沉着什么…… / 哦，原来是沙子里。要潜下去吗？
+get     哎呀，真漂亮！ / 像雨后的水珠一样闪闪发光。
+encount 哎呀，是不请自来的客人。 / 让它们在我的舞蹈中乱了脚步！
+after   不是水花，是沙花呢…… / 真是的，都跑进头发里了。
+skip    你真是目不斜视呢。 / 呵呵，那正是你的优点。
+rail    就像在云中游泳一样！ / 现在哪条人鱼都赢不了我。
+bye     我去龙穴的水里游一圈。 / 下次让你看看我转身有多快。
+[zh-Hant]
+find    水面下好像沉著什麼…… / 喔，原來是沙子裡。要潛下去嗎？
+get     哎呀，真漂亮！ / 像雨後的水珠一樣閃閃發光。
+encount 哎呀，是不請自來的客人。 / 讓牠們在我的舞蹈中亂了腳步！
+after   不是水花，是沙花呢…… / 真是的，都跑進頭髮裡了。
+skip    你真是目不斜視呢。 / 呵呵，那正是你的優點。
+rail    就像在雲中游泳一樣！ / 現在哪條人魚都贏不了我。
+bye     我去龍穴的水裡游一圈。 / 下次讓你看看我轉身有多快。
+
+== 45 マンドレイク (Mandrake) ==
+[ja]
+find    あっ、土のなかにだれかいる！ / おともだちかな？　そーっと、ひっこぬいてね
+get     おともだちじゃなかったー / でも、ヒメイあげなくてよかったね！
+encount わあ、アクマだよ！ / わたし、おっきい声だすから、耳ふさいでてね！
+after   ふー、土にもぐろうかとおもっちゃった / わたし、葉っぱとれてない？
+skip    そっとしとくの？　やさしいねぇ / ひっこぬかれるの、いやだもんね！
+rail    根っこがブラブラするー！ / たかいたかーい！　……おっことさないでね？
+bye     わたし、龍穴の土にもぐってるね！ / よぶときは、葉っぱをトントンってしてね！
+[en]
+find    Oh, there's someone in the soil! / Is it a friend? Pull it out reeeal gently!
+get     Aww, it wasn't a friend. / But I'm glad it didn't scream!
+encount Eek, it's a demon! / I'm gonna yell real loud, so plug your ears!
+after   Phew, I almost dove into the soil. / Are all my leaves still on?
+skip    You're leaving it be? You're so nice. / Nobody likes getting pulled out!
+rail    My roots are dangling! / Up, up high! ...Don't drop me, okay?
+bye     I'll be in the soil at the leyline fount! / Tap on my leaves when you want me!
+[ko]
+find    앗, 흙 속에 누가 있어! / 친구일까? 살~살 뽑아 줘
+get     친구가 아니었네~ / 그래도 비명 안 질러서 다행이다!
+encount 와, 악마야! / 나 큰 소리 낼 거니까 귀 막고 있어!
+after   후우, 흙에 숨을까 하고 생각했어 / 나 잎사귀 안 떨어졌어?
+skip    가만히 두는 거야? 다정하네 / 뽑히는 건 싫으니까!
+rail    뿌리가 대롱대롱해! / 높다 높아! ……떨어뜨리지 마?
+bye     나 용혈 흙 속에 들어가 있을게! / 부를 땐 잎사귀를 톡톡 두드려 줘!
+[zh-Hans]
+find    啊，土里有人！ / 是朋友吗？要轻轻地拔出来哦。
+get     不是朋友啊～ / 不过，幸好它没有惨叫！
+encount 哇，是恶魔！ / 我要大声叫了，你捂住耳朵哦！
+after   呼，我差点就想钻进土里了。 / 我的叶子没掉吧？
+skip    就让它待着吗？你真温柔。 / 谁也不喜欢被拔出来嘛！
+rail    我的根在晃来晃去！ / 好高好高！……别把我摔下去哦？
+bye     我在龙穴的土里哦！ / 叫我的时候，要轻轻敲敲叶子！
+[zh-Hant]
+find    啊，土裡有人！ / 是朋友嗎？要輕輕地拔出來喔。
+get     不是朋友啊～ / 不過，幸好它沒有慘叫！
+encount 哇，是惡魔！ / 我要大聲叫了，你摀住耳朵喔！
+after   呼，我差點就想鑽進土裡了。 / 我的葉子沒掉吧？
+skip    就讓它待著嗎？你真溫柔。 / 誰也不喜歡被拔出來嘛！
+rail    我的根在晃來晃去！ / 好高好高！……別把我摔下去喔？
+bye     我在龍穴的土裡喔！ / 叫我的時候，要輕輕敲敲葉子！
+
+== 46 ディース (Dís) ==
+[ja]
+find    霊鳥の羽音が、ここだと告げているわ / あなたの戦運、試してみない？
+get     ほら、運はあなたに味方しているわ / 私も、少しは手伝えたかしら？
+encount 戦いね。大丈夫、恐れないで / あなたの一族の守り手が、ここにいるわ
+after   ごめんなさい、読み違えたわ…… / でも、勝ち運までは逃がさなかったでしょう？
+skip    待つのも、農家の知恵よ / 種まきの時期は、焦ってはだめだもの
+rail    懐かしいわ、空を駆けるなんて…… / 昔は、ヴァルキリーとよく競ったものよ
+bye     私は龍穴で、あなたの戦運を祈っているわ / 畑を見つけたら、教えてね？
+[en]
+find    The beating of wings tells me it is here. / Care to test your battle fortune?
+get     See? Fortune is on your side. / Did I manage to help a little?
+encount A battle. It's all right, don't be afraid. / The guardian of your line is here.
+after   Forgive me, I misread it... / But I didn't let your winning luck escape.
+skip    Waiting is a farmer's wisdom. / One must never rush the sowing season.
+rail    How nostalgic, racing across the sky... / Valkyrie and I used to compete like this.
+bye     I'll pray for your fortune at the fount. / If you find a good field, let me know?
+[ko]
+find    날갯짓 소리가 여기라고 알려 주고 있어 / 네 전운을 시험해 보지 않을래?
+get     봐, 운은 네 편이야 / 나도 조금은 도움이 됐을까?
+encount 싸움이네. 괜찮아, 두려워하지 마 / 네 일족의 수호자가 여기 있어
+after   미안해, 잘못 읽었네…… / 그래도 이길 운까지 놓치진 않았지?
+skip    기다리는 것도 농부의 지혜야 / 씨 뿌리는 시기는 조급해하면 안 되거든
+rail    그립네, 하늘을 달리다니…… / 옛날엔 발키리와 자주 겨루곤 했어
+bye     나는 용혈에서 네 전운을 빌고 있을게 / 밭을 찾으면 알려 줘?
+[zh-Hans]
+find    振翅声告诉我，就在这里。 / 要不要试试你的战运？
+get     看，运气站在你这边。 / 我也多少帮上忙了吧？
+encount 是战斗。没事的，别害怕。 / 你家族的守护者就在这里。
+after   对不起，我看错了…… / 但我没让胜利的运气溜走吧？
+skip    等待也是农家的智慧。 / 播种的时节，可不能着急。
+rail    真怀念啊，在空中驰骋…… / 以前我常和女武神比试呢。
+bye     我会在龙穴为你的战运祈祷。 / 要是发现农田，记得告诉我？
+[zh-Hant]
+find    振翅聲告訴我，就在這裡。 / 要不要試試你的戰運？
+get     看，運氣站在你這邊。 / 我也多少幫上忙了吧？
+encount 是戰鬥。沒事的，別害怕。 / 你家族的守護者就在這裡。
+after   對不起，我看錯了…… / 但我沒讓勝利的運氣溜走吧？
+skip    等待也是農家的智慧。 / 播種的時節，可不能著急。
+rail    真懷念啊，在空中馳騁…… / 以前我常和女武神比試呢。
+bye     我會在龍穴為你的戰運祈禱。 / 要是發現農田，記得告訴我？
+
+== 47 イフリート (Efreet) ==
+[ja]
+find    むッ、煙なき火の気配！ / ここだ！　燃える心で掘り起こせッ！
+get     熱いッ！　実に熱い成果だ！ / この勢いを、絶やすなよ！
+encount 火遊びがしたいようだな！ / 本物の炎を、教えてやるッ！
+after   フン、消し炭にもならん！ / 私の火は、まだ種火だぞ！
+skip    見送りか、クールだな！ / だが私の前で、冷めるのは禁止だッ！
+rail    風を切れば、炎はさらに燃え盛る！ / もっとだ！　もっと速くッ！
+bye     私は龍穴で、火力を蓄えておく！ / ランプは使うなよ！　古いやり方だッ！
+[en]
+find    Hm! I sense a smokeless fire! / Here! Dig it up with a burning heart!
+get     Hot! What a scorching result! / Don't let that momentum die out!
+encount So you want to play with fire! / I shall show you the real thing!
+after   Hmph, not even fit for charcoal! / That was only my pilot light!
+skip    Letting it go? How cool! / But no cooling off in front of ME!
+rail    Cut through the wind, and flames grow! / More! Faster, faster!
+bye     I'll build up my firepower at the fount! / And no lamps! That's the old way!
+[ko]
+find    음, 연기 없는 불의 기척! / 여기다! 불타는 마음으로 파내라!
+get     뜨겁다! 실로 뜨거운 성과다! / 이 기세를 꺼뜨리지 마라!
+encount 불장난을 하고 싶은 모양이군! / 진짜 불꽃을 가르쳐 주마!
+after   흥, 숯덩이도 안 되는군! / 내 불은 아직 불씨에 불과하다!
+skip    보류인가, 쿨하군! / 하지만 내 앞에서 식는 건 금지다!
+rail    바람을 가르면 불꽃은 더욱 타오른다! / 더! 더 빠르게!
+bye     나는 용혈에서 화력을 비축하겠다! / 램프는 쓰지 마라! 구식이다!
+[zh-Hans]
+find    唔，无烟之火的气息！ / 就在这里！用燃烧的心挖出来！
+get     火热！真是火热的成果！ / 别让这股势头熄灭！
+encount 看来你们想玩火啊！ / 让我教教你们什么是真正的火焰！
+after   哼，连木炭都算不上！ / 我的火还只是火种呢！
+skip    要放弃吗，真冷酷！ / 但在我面前，禁止冷却！
+rail    破风而行，火焰会烧得更旺！ / 还不够！再快点！
+bye     我在龙穴积蓄火力！ / 可别用神灯！那是老套的做法！
+[zh-Hant]
+find    唔，無煙之火的氣息！ / 就在這裡！用燃燒的心挖出來！
+get     火熱！真是火熱的成果！ / 別讓這股勢頭熄滅！
+encount 看來你們想玩火啊！ / 讓我教教你們什麼是真正的火焰！
+after   哼，連木炭都算不上！ / 我的火還只是火種呢！
+skip    要放棄嗎，真冷酷！ / 但在我面前，禁止冷卻！
+rail    破風而行，火焰會燒得更旺！ / 還不夠！再快點！
+bye     我在龍穴積蓄火力！ / 可別用神燈！那是老套的做法！
+
+== 223 ヴァルキリー (Valkyrie) ==
+[ja]
+find    待って、勇士の気配……ではないわね / でも、調べる価値はありそうよ
+get     良い戦利品ね！ / ヴァルハラの宴にも、飾れそうだわ
+encount 戦よ、武器を取りなさい！ / 私があなたの戦いぶり、見届けるわ！
+after   今の戦いで、また評価が上がったわよ / ヴァルハラの席、空けておくわね
+skip    堅実な判断ね / まあ、ヴァルハラは逃げないわ
+rail    天翔ける馬より速いかしら？ / このままヴァルハラへ……冗談よ
+bye     私は龍穴で、羽を休めるわ / 寿命はゆっくりでいいのよ？　席は取っておくから
+[en]
+find    Wait, I sense a hero's soul... No, I don't. / Still, it seems worth a look.
+get     Fine spoils! / They would grace a feast in Valhalla.
+encount To battle, take up arms! / I shall witness how you fight!
+after   That fight raised your standing again. / I'll keep a seat in Valhalla open.
+skip    A steady choice. / Well, Valhalla isn't going anywhere.
+rail    Is this faster than my winged steed? / Next stop, Valhalla... I'm joking.
+bye     I'll rest my wings at the leyline fount. / Live long, you hear? Your seat can wait.
+[ko]
+find    기다려, 용사의 기척…… 은 아니네 / 하지만 조사할 가치는 있을 것 같아
+get     좋은 전리품이네! / 발할라의 연회에도 장식할 수 있겠어
+encount 전투야, 무기를 들어! / 내가 네 싸움을 지켜보겠어!
+after   방금 싸움으로 또 평가가 올랐어 / 발할라의 자리, 비워 둘게
+skip    착실한 판단이네 / 뭐, 발할라는 도망가지 않으니까
+rail    하늘을 달리는 말보다 빠를까? / 이대로 발할라까지…… 농담이야
+bye     나는 용혈에서 날개를 쉬게 할게 / 오래오래 살아도 돼? 자리는 맡아 둘 테니까
+[zh-Hans]
+find    等等，有勇士的气息……好像不是。 / 不过，似乎值得查一查。
+get     不错的战利品！ / 放到瓦尔哈拉的宴席上也很合适。
+encount 开战了，拿起武器！ / 我会见证你的战斗！
+after   刚才的战斗，让你的评价又提高了。 / 瓦尔哈拉的席位会给你留着。
+skip    很稳健的判断。 / 反正瓦尔哈拉不会跑掉。
+rail    会比天马还快吗？ / 就这样直达瓦尔哈拉……开玩笑的。
+bye     我去龙穴歇歇翅膀。 / 你慢慢活到老就好，席位会留着的。
+[zh-Hant]
+find    等等，有勇士的氣息……好像不是。 / 不過，似乎值得查一查。
+get     不錯的戰利品！ / 放到瓦爾哈拉的宴席上也很合適。
+encount 開戰了，拿起武器！ / 我會見證你的戰鬥！
+after   剛才的戰鬥，讓你的評價又提高了。 / 瓦爾哈拉的席位會給你留著。
+skip    很穩健的判斷。 / 反正瓦爾哈拉不會跑掉。
+rail    會比天馬還快嗎？ / 就這樣直達瓦爾哈拉……開玩笑的。
+bye     我去龍穴歇歇翅膀。 / 你慢慢活到老就好，席位會留著的。

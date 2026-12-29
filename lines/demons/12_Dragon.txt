@@ -1,0 +1,298 @@
+# 龍神 (Dragon) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 94 コウリュウ (Huang Long) ==
+[ja]
+find    土が、我に告げておる / この下に、瑞兆ありとな
+get     めでたきかな / 汝の行く末に、吉祥の兆し現れたり
+encount 凶兆なり！ / だが案ずるな。凶もまた、転じて吉となる！
+after   雲は晴れた / 汝の歩みが、吉凶を定めるのだ
+skip    よかろう / 瑞兆は、求めて追うものにあらず
+rail    東西南北、いずれへも通ずる道か / その中心に立つは、汝であるぞ
+bye     我は龍穴……すなわち、我が座へと戻ろう / 汝の行く手に、黄金の雲のたなびかんことを
+[en]
+find    The soil speaks to me. / It says a good omen lies beneath.
+get     How auspicious. / Fortune's sign has appeared on your path.
+encount An ill omen! / Yet fear not. Ill can be turned to good!
+after   The clouds have cleared. / Your own steps decide fortune and ill.
+skip    Very well. / Good omens are not to be chased after.
+rail    A road to east, west, south, and north. / And you are the one who stands at its center.
+bye     I return to the leyline fount, my own seat. / May golden clouds drift over your path.
+[ko]
+find    흙이 나에게 고하고 있다 / 이 아래에 길조가 있다고
+get     경사롭구나 / 그대의 앞길에 상서로운 징조가 나타났다
+encount 흉조로다! / 허나 걱정 마라. 흉 또한 길로 바뀌는 법이다!
+after   구름은 걷혔다 / 그대의 걸음이 길흉을 정하는 것이다
+skip    좋다 / 길조란 구하여 좇는 것이 아니다
+rail    동서남북 어디로든 통하는 길인가 / 그 중심에 선 것은 바로 그대다
+bye     나는 용혈…… 곧 내 자리로 돌아가겠다 / 그대의 앞길에 황금빛 구름이 드리우기를
+[zh-Hans]
+find    泥土正在告知吾。 / 此下藏有瑞兆。
+get     可喜可贺。 / 汝之前路，已现吉祥之兆。
+encount 此乃凶兆！ / 但无需忧虑，凶亦可转为吉！
+after   云雾已散。 / 汝之步伐，方能决定吉凶。
+skip    也罢。 / 瑞兆并非追逐之物。
+rail    通往东西南北的道路吗。 / 立于中心的，正是汝。
+bye     吾将回到龙穴……也就是吾之宝座。 / 愿金色祥云，常伴汝之前路。
+[zh-Hant]
+find    泥土正在告知吾。 / 此下藏有瑞兆。
+get     可喜可賀。 / 汝之前路，已現吉祥之兆。
+encount 此乃凶兆！ / 但無需憂慮，凶亦可轉為吉！
+after   雲霧已散。 / 汝之步伐，方能決定吉凶。
+skip    也罷。 / 瑞兆並非追逐之物。
+rail    通往東西南北的道路嗎。 / 立於中心的，正是汝。
+bye     吾將回到龍穴……也就是吾之寶座。 / 願金色祥雲，常伴汝之前路。
+
+== 95 ケツアルカトル (Quetzalcoatl) ==
+[ja]
+find    風が砂を払ってくれました / ここに、何か見えませんか？
+get     トウモロコシの一粒も、こうして見つけたのです / 小さな発見を、大切にしてください
+encount 私の子らを脅かす者よ！ / 風となって、吹き払いましょう！
+after   無益な血が流れずに済みました…… / 何よりのことです
+skip    見送るのですね / 明けの明星も、待てばまた昇りますから
+rail    おお、風が生きている……！ / ここならば、翼ある蛇も自由に舞えます
+bye     私は旅立ちますが、必ず戻ります / ……その約束には、少々自信があるのです
+[en]
+find    The wind has brushed away the sand. / Can you see something there?
+get     This is how I found the first maize seed. / Cherish even small discoveries.
+encount You who threaten my children! / As the wind, I shall sweep you away!
+after   No blood was shed in vain... / Nothing could please me more.
+skip    You let it pass, I see. / The morning star, too, always rises again.
+rail    Ah, the wind is alive here...! / A feathered serpent may dance freely.
+bye     I depart now, but I shall return. / ...I am rather well known for that promise.
+[ko]
+find    바람이 모래를 걷어 주었습니다 / 이곳에 뭔가 보이지 않습니까?
+get     옥수수 한 알도 이렇게 찾아낸 것입니다 / 작은 발견을 소중히 여겨 주십시오
+encount 저의 아이들을 위협하는 자여! / 바람이 되어 날려 버리겠습니다!
+after   무익한 피가 흐르지 않고 끝났군요…… / 무엇보다 다행입니다
+skip    그냥 보내시는군요 / 샛별도 기다리면 다시 떠오르니까요
+rail    오오, 바람이 살아 있다……! / 이곳에선 날개 달린 뱀도 마음껏 춤출 수 있습니다
+bye     저는 떠나지만 반드시 돌아오겠습니다 / ……그 약속에는 조금 자신이 있답니다
+[zh-Hans]
+find    风拂去了沙土。 / 您看到那里有什么了吗？
+get     当年我也是这样找到一粒玉米的。 / 请珍惜微小的发现。
+encount 威胁我孩子们的家伙！ / 我将化作风，把你吹走！
+after   没有白白流血…… / 再好不过了。
+skip    您要放过它呢。 / 启明星只要等待，也会再度升起。
+rail    哦哦，这里的风是活的……！ / 羽蛇在此也能自由起舞。
+bye     我虽然要启程，但必定会回来。 / ……对于这个约定，我还是有些自信的。
+[zh-Hant]
+find    風拂去了沙土。 / 您看到那裡有什麼了嗎？
+get     當年我也是這樣找到一粒玉米的。 / 請珍惜微小的發現。
+encount 威脅我孩子們的傢伙！ / 我將化作風，把你吹走！
+after   沒有白白流血…… / 再好不過了。
+skip    您要放過它呢。 / 晨星只要等待，也會再度升起。
+rail    喔喔，這裡的風是活的……！ / 羽蛇在此也能自由起舞。
+bye     我雖然要啟程，但必定會回來。 / ……對於這個約定，我還是有些自信的。
+
+== 96 セイリュウ (Qing Long) ==
+[ja]
+find    枯れ野に、芽吹きの気配あり / 汝よ、土を除けてみるがよい
+get     見よ、春の便りだ / 若き汝に、よく似合う
+encount 嵐の訪れか！ / 春の雷にて、追い払ってくれよう！
+after   春の嵐は、荒くとも長くは続かぬ / 肩の力を抜くがよい
+skip    まだ蕾であったか / 開く時を待つのも、また良し
+rail    東風が心地よいな…… / しばし、青春とやらを楽しもうではないか
+bye     我は龍穴の流れに身を浸そう / 家の東に水を置くことを、忘れるでないぞ
+[en]
+find    Signs of budding in this barren field. / Clear the soil away and see.
+get     Behold, tidings of spring. / They suit one as young as you.
+encount So the storm arrives! / My spring thunder shall drive it off!
+after   Spring storms are fierce, but brief. / You may ease your shoulders now.
+skip    Was it still a bud? / To await its opening is fine as well.
+rail    The east wind is pleasant... / Let us enjoy this thing called youth.
+bye     I shall bathe in the waters of the fount. / Remember to keep water east of your home.
+[ko]
+find    메마른 들에 싹트는 기척이 있다 / 그대여, 흙을 치워 보아라
+get     보라, 봄소식이다 / 젊은 그대에게 잘 어울리는군
+encount 폭풍이 찾아왔는가! / 봄의 천둥으로 쫓아내 주마!
+after   봄 폭풍은 거칠어도 오래가지 않는다 / 어깨의 힘을 빼거라
+skip    아직 꽃봉오리였는가 / 피어날 때를 기다리는 것 또한 좋다
+rail    동풍이 기분 좋군…… / 잠시 청춘이란 것을 즐겨 보지 않겠는가
+bye     나는 용혈의 물결에 몸을 담그겠다 / 집 동쪽에 물을 두는 것을 잊지 마라
+[zh-Hans]
+find    荒野之中，有萌芽的气息。 / 汝啊，将泥土拨开看看。
+get     看，这是春天的讯息。 / 与年轻的汝十分相称。
+encount 暴风雨来了吗！ / 吾将以春雷将其驱散！
+after   春天的风暴虽猛，却不会持久。 / 放松肩膀吧。
+skip    还只是花蕾吗。 / 等待绽放之时，也是美事。
+rail    东风宜人…… / 姑且享受一番所谓的青春吧。
+bye     吾将浸身于龙穴的流水之中。 / 别忘了在家的东侧摆放清水。
+[zh-Hant]
+find    荒野之中，有萌芽的氣息。 / 汝啊，將泥土撥開看看。
+get     看，這是春天的訊息。 / 與年輕的汝十分相稱。
+encount 暴風雨來了嗎！ / 吾將以春雷將其驅散！
+after   春天的風暴雖猛，卻不會持久。 / 放鬆肩膀吧。
+skip    還只是花蕾嗎。 / 等待綻放之時，也是美事。
+rail    東風宜人…… / 姑且享受一番所謂的青春吧。
+bye     吾將浸身於龍穴的流水之中。 / 別忘了在家的東側擺放清水。
+
+== 97 ゲンブ (Xuanwu) ==
+[ja]
+find    ほれ、立ち止まってみるもんぢゃ / ゆっくり歩かんと、見落とすところぢゃった
+get     ほっほっ、急がば回れぢゃ！ / 亀の歩みも、馬鹿にはできんぢゃろう？
+encount むっ、悪魔ぢゃ！ / 武神の甲羅、とくと味わうがよいわ！
+after   甲羅に引っ込む暇もなかったわい…… / オヌシ、甲羅がないのは不便ぢゃのう
+skip    まあ、慌てんでもよい / 宝は逃げんし、ワシも走れんからのう
+rail    ひえぇ、速すぎるぢゃろ！ / ワシは三百年分くらい進んだ気がするぞい
+bye     ワシは龍穴で、冬眠でもするかのう / ……鍋を持って起こしに来るでないぞ？
+[en]
+find    See, it does pay to stop now and then. / Walk fast, and we'd have missed it.
+get     Ho ho, slow and steady! / Never make light of a tortoise's pace, eh?
+encount Hm, a demon! / Taste the shell of a god of war!
+after   Not even time to duck into my shell... / Must be hard, not having one of your own.
+skip    Well, no need to hurry. / Treasure won't run off, and I can't run.
+rail    Eeek, that's much too fast! / That was three hundred years' walk for me!
+bye     Perhaps I'll hibernate at the leyline fount. / ...Don't you come waking me with a stew pot!
+[ko]
+find    거봐, 멈춰 서 보는 것도 좋지 않은가 / 천천히 걷지 않았으면 놓칠 뻔했어
+get     허허, 급할수록 돌아가라 했네! / 거북이걸음도 얕볼 수 없지?
+encount 음, 악마로구먼! / 무신의 등딱지를 똑똑히 맛보거라!
+after   등딱지에 숨을 틈도 없었구먼…… / 자네는 등딱지가 없어서 불편하겠어
+skip    뭐, 서두를 것 없네 / 보물은 도망 안 가고 나도 못 달리니까
+rail    히익, 너무 빠르지 않은가! / 나는 삼백 년 치는 나아간 기분이야
+bye     나는 용혈에서 겨울잠이나 잘까 / ……냄비 들고 깨우러 오지는 말게나?
+[zh-Hans]
+find    你看，停下来瞧瞧总没错。 / 走得太快，差点就错过了。
+get     呵呵，欲速则不达！ / 乌龟的步伐也不能小看吧？
+encount 唔，是恶魔！ / 好好尝尝武神龟甲的滋味！
+after   连缩进壳里的工夫都没有…… / 你没有龟甲，可真不方便啊。
+skip    别着急嘛。 / 宝物不会跑，老夫也跑不动。
+rail    哇，也太快了吧！ / 老夫感觉走了三百年的路。
+bye     老夫去龙穴冬眠吧。 / ……可别端着锅来叫醒老夫哦？
+[zh-Hant]
+find    你看，停下來瞧瞧總沒錯。 / 走得太快，差點就錯過了。
+get     呵呵，欲速則不達！ / 烏龜的步伐也不能小看吧？
+encount 唔，是惡魔！ / 好好嚐嚐武神龜甲的滋味！
+after   連縮進殼裡的工夫都沒有…… / 你沒有龜甲，可真不方便啊。
+skip    別著急嘛。 / 寶物不會跑，老夫也跑不動。
+rail    哇，也太快了吧！ / 老夫感覺走了三百年的路。
+bye     老夫去龍穴冬眠吧。 / ……可別端著鍋來叫醒老夫喔？
+
+== 98 アナンタ (Ananta) ==
+[ja]
+find    千の頭のうち、三つほどが反応しとるぞい / ここぢゃ、ここ……いや、そこぢゃ
+get     うむ、乳海より出でし宝のようぢゃ！ / さあ、どの頭で喜べばよいかのう
+encount 悪魔ぢゃ！ / 数で勝負なら、ワシの頭も負けんぞい！
+after   残りの頭も連れてくるべきぢゃったか…… / いや、オヌシひとりで十分ぢゃったな
+skip    無限の時の中では、些細なことぢゃ / 次の世界でも、また落ちとるぢゃろう
+rail    今度は、ワシが乗る側とはのう！ / ヴィシュヌ神の気持ちが、少し分かったわい
+bye     ワシは龍穴を漂っておるぞい / 無限に待てるゆえ、焦らずともよいぞ
+[en]
+find    Three of my thousand heads just twitched. / Here, right here... No, over there.
+get     Ah, like a treasure from the Ocean of Milk! / Now, which head shall I smile with?
+encount A demon! / In a contest of numbers, my heads can't lose!
+after   Should I have brought my other heads...? / No, you alone were plenty.
+skip    In endless time, it is but a trifle. / It'll be lying here in the next world, too.
+rail    So I'm the one who gets to ride this time! / Now I know how Vishnu must have felt.
+bye     I'll be adrift at the leyline fount. / I can wait forever, so take your time.
+[ko]
+find    천 개의 머리 중 셋 정도가 반응하는구먼 / 여기야, 여기…… 아니, 저기로구먼
+get     음, 우유 바다에서 나온 보물 같구먼! / 자, 어느 머리로 기뻐하면 좋을까
+encount 악마로구먼! / 수로 겨룬다면 내 머리도 지지 않는다네!
+after   나머지 머리도 데려올 걸 그랬나…… / 아니, 자네 혼자로도 충분했구먼
+skip    무한한 시간 속에선 사소한 일이지 / 다음 세상에도 또 떨어져 있을 걸세
+rail    이번엔 내가 타는 쪽이라니! / 비슈누 신의 기분을 조금은 알겠구먼
+bye     나는 용혈을 떠다니고 있겠네 / 무한히 기다릴 수 있으니 서두르지 말게
+[zh-Hans]
+find    千颗头颅之中，有三颗起了反应。 / 就在这里……不对，在那边。
+get     嗯，就像乳海中诞生的宝物！ / 来，该用哪颗头来高兴呢。
+encount 是恶魔！ / 要比数量的话，老夫的头可不会输！
+after   是不是该把其余的头也带来…… / 不，有你一个就足够了。
+skip    在无限的时间里，这不过是小事。 / 下个世界，它也还会掉在这里吧。
+rail    这次竟是老夫来乘坐啊！ / 毗湿奴神的心情，老夫有点明白了。
+bye     老夫就在龙穴漂荡着。 / 老夫能无限等待，你不必着急。
+[zh-Hant]
+find    千顆頭顱之中，有三顆起了反應。 / 就在這裡……不對，在那邊。
+get     嗯，就像乳海中誕生的寶物！ / 來，該用哪顆頭來高興呢。
+encount 是惡魔！ / 要比數量的話，老夫的頭可不會輸！
+after   是不是該把其餘的頭也帶來…… / 不，有你一個就足夠了。
+skip    在無限的時間裡，這不過是小事。 / 下個世界，它也還會掉在這裡吧。
+rail    這次竟是老夫來搭乘啊！ / 毗濕奴神的心情，老夫有點明白了。
+bye     老夫就在龍穴漂蕩著。 / 老夫能無限等待，你不必著急。
+
+== 99 ヴリトラ (Vritra) ==
+[ja]
+find    流れが、淀んでおる…… / この地に何かが塞がれておるな
+get     堰は切られた / 溢れ出しものは、汝が汲むがよい
+encount 止まれ！ / 塞ぐは我が務め。ここより先は通さぬ！
+after   小波であったな / 我を押し流すには、到底足りぬ
+skip    塞がれたままに、しておくか / 流れぬものも、世にはあってよい
+rail    留まることを知らぬ道か…… / 塞ぐ者として、いささか血が騒ぐな
+bye     雨季が来れば、我は去る / 季節は巡る。龍穴にて、また会おうぞ
+[en]
+find    The flow is stagnant here... / Something has been dammed up in this land.
+get     The dam is broken. / What spills forth is yours to draw.
+encount Halt! / Obstruction is my duty. None shall pass!
+after   That was a mere ripple. / Far too little to wash me away.
+skip    You would leave it dammed? / Some things in this world need not flow.
+rail    A road that knows not how to stop... / As an obstructor, it stirs my blood.
+bye     When the rains come, I must depart. / Seasons turn. We shall meet at the fount.
+[ko]
+find    흐름이 고여 있다…… / 이 땅에 무언가가 막혀 있군
+get     둑은 터졌다 / 넘쳐 나온 것은 그대가 길어 가도록 하라
+encount 멈춰라! / 막는 것이 나의 임무. 이 앞은 지나갈 수 없다!
+after   잔물결이었군 / 나를 떠내려 보내기엔 턱없이 부족하다
+skip    막힌 채로 두는 것인가 / 흐르지 않는 것도 세상에는 있어도 좋다
+rail    멈출 줄 모르는 길인가…… / 막는 자로서 피가 조금 끓는군
+bye     우기가 오면 나는 떠난다 / 계절은 돌고 돈다. 용혈에서 다시 만나자
+[zh-Hans]
+find    水流淤滞…… / 此地有物被堵塞住了。
+get     堤坝已决。 / 涌出之物，由汝汲取吧。
+encount 止步！ / 堵塞乃吾之职责，此路不通！
+after   不过是微波。 / 想冲走吾，还差得远。
+skip    就让它继续堵着吗。 / 世间也该有不流动之物。
+rail    不知停歇的道路吗…… / 身为堵塞者，吾有些热血沸腾。
+bye     雨季到来，吾便离去。 / 四季轮转，龙穴再会吧。
+[zh-Hant]
+find    水流淤滯…… / 此地有物被堵塞住了。
+get     堤壩已決。 / 湧出之物，由汝汲取吧。
+encount 止步！ / 堵塞乃吾之職責，此路不通！
+after   不過是微波。 / 想沖走吾，還差得遠。
+skip    就讓它繼續堵著嗎。 / 世間也該有不流動之物。
+rail    不知停歇的道路嗎…… / 身為堵塞者，吾有些熱血沸騰。
+bye     雨季到來，吾便離去。 / 四季輪轉，龍穴再會吧。
+
+== 100 ニャミニャミ (Nyami Nyami) ==
+[ja]
+find    川ノ流レ、ココデ曲ガル！ / ナニカ、沈ンデル！
+get     イイモノ、流レツイタ！ / オマエ、守リ神ノオ守リ、モラッタ！
+encount ジャマスルヤツ、来タ！ / 水門アケル！　全部、流ス！
+after   壁、マタヒトツ壊レタ！ / アキラメナイ、大事！
+skip    流レニ、マカセルカ / ムリニ、セキ止メナイ。ソレ、川ノ知恵！
+rail    コノ流レ、トテモハヤイ！ / 妻ノイル谷マデ、イケルカ？
+bye     オレサマ、龍穴ノ水ニモドル！ / ノドカワイタラ、イツデモ来イ！
+[en]
+find    THE RIVER BENDS HERE! / SOMETHING HAS SUNK!
+get     A GOOD THING WASHED UP! / YOU GOT A RIVER GUARDIAN'S CHARM!
+encount SOMEONE IS IN THE WAY! / OPEN THE FLOODGATES! WASH IT ALL AWAY!
+after   ANOTHER WALL BROKEN! / IT IS IMPORTANT TO NEVER GIVE UP!
+skip    YOU LEAVE IT TO THE FLOW? / DO NOT DAM IT UP. THAT IS RIVER WISDOM!
+rail    THIS CURRENT IS VERY FAST! / CAN IT TAKE ME TO MY WIFE'S VALLEY?
+bye     I WILL RETURN TO THE FOUNT'S WATERS! / IF YOU ARE THIRSTY, COME ANY TIME!
+[ko]
+find    강의 흐름, 여기서 굽는다! / 뭔가 가라앉아 있다!
+get     좋은 물건 떠내려왔다! / 너, 수호신의 부적 받았다!
+encount 방해하는 놈 왔다! / 수문 연다! 전부 떠내려 보낸다!
+after   벽, 또 하나 부서졌다! / 포기하지 않는 거 중요하다!
+skip    흐름에 맡기는 건가 / 억지로 막지 않는다. 그게 강의 지혜!
+rail    이 흐름, 무척 빠르다! / 아내 있는 골짜기까지 갈 수 있나?
+bye     이 몸, 용혈의 물로 돌아간다! / 목마르면 언제든 와라!
+[zh-Hans]
+find    河流，在这里，转弯！ / 有东西，沉在下面！
+get     好东西，漂过来了！ / 你，得到了，守护神的，护身符！
+encount 碍事的家伙，来了！ / 打开，水闸！全部，冲走！
+after   墙壁，又坏了，一面！ / 不放弃，很重要！
+skip    顺其自然吗。 / 不勉强，堵住，这是，河流的智慧！
+rail    这水流，非常快！ / 能去到，妻子所在的，山谷吗？
+bye     老子，回到，龙穴的水里！ / 口渴了，随时，过来！
+[zh-Hant]
+find    河流在這裡轉彎！ / 有東西沉在下面！
+get     好東西漂過來了！ / 你得到了守護神的護身符！
+encount 礙事的傢伙來了！ / 打開水閘！全部沖走！
+after   牆壁又壞了一面！ / 不放棄很重要！
+skip    順其自然嗎。 / 不勉強堵住，這是河流的智慧！
+rail    這水流非常快！ / 能去到妻子所在的山谷嗎？
+bye     老子回到龍穴的水裡！ / 口渴了隨時過來！

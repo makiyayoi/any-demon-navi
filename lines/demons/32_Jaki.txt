@@ -1,0 +1,256 @@
+# 邪鬼 (Jaki) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 322 ヘカトンケイル (Hecatoncheires) ==
+[ja]
+find    オレ様ノ手ノどレカガ、何カ触ッたゼェ！ / ドの手ダァ？　……五十七番目ダァ！
+get     イヒー！　百本デ拍手ダァ！ / パチパチパチパチパチィィィ！
+encount ティターンかァ！？　違ウのカァ！ / マァいイ、岩ヲ投ゲロォォ！
+after   手ガこンガラがッたァァァ！ / 誰カ、ほドイてクレェ！
+skip    イイのカァ？ / 手ナラ、いクラでモ貸すノニヨォ……
+rail    オレ様ノ手デ掴マりャ、絶対落チねェ！ / 百箇所デ、しッカリ握ッテるゼェ！
+bye     オレ様ハ、龍穴デ門番だァ！ / 別れノ握手ハ……百回だゼェェェ！
+[en]
+find    oNe oF mY hANds tOUcHEd sOMeTHiNG! / wHIcH oNE? ...nUMbEr fiFtY-sEVeN!
+get     eEhEE! aPPLaUSe wITh a hUNdREd hANds! / cLaP cLaP cLaP cLaP cLaP!
+encount tHE tITaNs!? nO!? / wHAtEVeR, tHROw tHE bOULdERS!
+after   mY aRMs gOT aLL tANgLEd uP! / sOMeOnE uNTiE mE!
+skip    yOU sURe? / i'D LeND yOU aLL tHE hANds yOU wANt...
+rail    nOBoDy's fALLiN' wITh mE hOLDiN' oN! / i'M gRiPPiN' iN a hUNdREd pLAcES!
+bye     i'LL gUARd tHE gATe aT tHE fOUnT! / fAReWeLL hANdSHaKES... aLL a hUNdREd!
+[ko]
+find    이 몸의 손 중 하나가 뭔가 만졌다! / 어느 손이냐? ……쉰일곱 번째다!
+get     이히! 백 개로 박수다! / 짝짝짝짝짝!
+encount 티탄이냐!? 아니냐! / 됐다, 바위를 던져라아!
+after   손이 엉켜 버렸다아아아! / 누가 좀 풀어 줘!
+skip    괜찮은 거냐? / 손이라면 얼마든지 빌려줄 텐데……
+rail    이 몸의 손으로 잡으면 절대 안 떨어진다! / 백 군데에서 꽉 쥐고 있다!
+bye     이 몸은 용혈에서 문지기다! / 작별의 악수는…… 백 번이다아아아!
+[zh-Hans]
+find    老子的某只手碰到了什么——！ / 哪只手？……第五十七只——！
+get     咿嘻——！用一百只手鼓掌——！ / 啪啪啪啪啪——！
+encount 是泰坦吗！？不是啊！ / 算了，扔石头——！
+after   手缠在一起了——！ / 谁来帮老子解开——！
+skip    这样好吗？ / 手的话，要多少借你多少啊……
+rail    有老子抓着，绝对掉不下去！ / 一百个地方，牢牢抓紧了——！
+bye     老子在龙穴看门——！ / 告别的握手……要握一百次——！
+[zh-Hant]
+find    老子的某隻手碰到了什麼──！ / 哪隻手？……第五十七隻──！
+get     咿嘻──！用一百隻手鼓掌──！ / 啪啪啪啪啪──！
+encount 是泰坦嗎！？不是啊！ / 算了，丟石頭──！
+after   手纏在一起了──！ / 誰來幫老子解開──！
+skip    這樣好嗎？ / 手的話，要多少借你多少啊……
+rail    有老子抓著，絕對掉不下去！ / 一百個地方，牢牢抓緊了──！
+bye     老子在龍穴看門──！ / 告別的握手……要握一百次──！
+
+== 323 ロア (Loa) ==
+[ja]
+find    太鼓の響きが、足元で変わった…… / そこに、精霊の印がある
+get     願いは聞き届けられた / だが忘れるな、贈り物には返礼が要る
+encount 十字路に、招かれぬ者が立った / 門を閉ざせ。儀を始めようぞ
+after   呪いは、投げた者へと返る…… / 今宵の太鼓は、我らのために鳴った
+skip    供えぬのも、ひとつの返答よ / 精霊は、気を悪くせぬ
+rail    この道、大いなる蛇の背に似て…… / ダンバラよ、我らを運びたまえ
+bye     我は去り、また誰かに降りるであろう / 龍穴に白き粉で印を描け。それが我を呼ぶ
+[en]
+find    The drumbeat changed beneath our feet... / There lies a mark of the spirits.
+get     Your wish has been granted. / But remember, a gift calls for a return.
+encount An unbidden one stands at the crossroads. / Close the gate. Let the rite begin.
+after   Curses return to the one who cast them... / Tonight, the drums beat for us.
+skip    To make no offering is also a reply. / The spirits take no offense.
+rail    This road is like the great serpent's back... / Damballa, carry us onward.
+bye     I go, and shall descend upon another. / Draw my sign in white at the fount to call me.
+[ko]
+find    발밑에서 북소리의 울림이 변했다…… / 그곳에 정령의 표식이 있다
+get     소원은 받아들여졌다 / 허나 잊지 마라, 선물에는 답례가 필요하다
+encount 네거리에 초대받지 않은 자가 섰다 / 문을 닫아라. 의식을 시작하자
+after   저주는 던진 자에게 돌아간다…… / 오늘 밤 북은 우리를 위해 울렸다
+skip    바치지 않는 것 또한 하나의 답이다 / 정령은 기분 나빠하지 않는다
+rail    이 길은 위대한 뱀의 등을 닮아…… / 단발라여, 우리를 실어 나르소서
+bye     나는 떠나고 또 누군가에게 내리리라 / 용혈에 흰 가루로 표식을 그려 나를 불러라
+[zh-Hans]
+find    脚下的鼓声变了…… / 那里有精灵的印记。
+get     愿望已被听见。 / 但切勿忘记，馈赠需要回礼。
+encount 不请自来者，立于十字路口。 / 关上大门，仪式开始吧。
+after   诅咒会返还给施咒之人…… / 今夜的鼓声，为吾等而鸣。
+skip    不献供品，也是一种回答。 / 精灵不会因此不悦。
+rail    这条路，宛如大蛇之背…… / 丹巴拉啊，请承载吾等前行。
+bye     吾将离去，再降临于某人。 / 在龙穴以白粉画下印记，便能呼唤吾。
+[zh-Hant]
+find    腳下的鼓聲變了…… / 那裡有精靈的印記。
+get     願望已被聽見。 / 但切勿忘記，餽贈需要回禮。
+encount 不請自來者，立於十字路口。 / 關上大門，儀式開始吧。
+after   詛咒會返還給施咒之人…… / 今夜的鼓聲，為吾等而鳴。
+skip    不獻供品，也是一種回答。 / 精靈不會因此不悅。
+rail    這條路，宛如大蛇之背…… / 丹巴拉啊，請承載吾等前行。
+bye     吾將離去，再降臨於某人。 / 在龍穴以白粉畫下印記，便能呼喚吾。
+
+== 324 ラクシャーサ (Rakshasa) ==
+[ja]
+find    ヘヘッ、化けて隠れてるモンがあるな / 同業者の目は、ごまかせねぇぜ
+get     こいつは本物だ / ……幻かもって疑ったろ？　正しいぜ、それ
+encount 正体を現しな！ / こっちも、本性で行かせてもらうぜ！
+after   オレの幻術に引っかかる側とは…… / へっ、オレもヤキが回ったか？
+skip    疑り深ぇな。いいことだ / 甘い話には、オレみてぇなのがいるからな
+rail    昔、空飛ぶ戦車を持ってた王様がいてよ / ……アレにゃ、ちょいと負けるな
+bye     じゃあな、龍穴で待ってるぜ / 次に会う奴が、本当にオレとは限らねぇけどな？
+[en]
+find    Heheh, somethin's hidin' here in disguise. / Can't fool a fellow shapeshifter.
+get     This one's the real deal. / ...Thought it might be an illusion? Smart.
+encount Show your true form! / I'll be comin' at ya with mine!
+after   Me, of all people, fallin' for a trick... / Heh, must be losin' my touch.
+skip    You don't trust easily. Good. / Sweet deals tend to have guys like me in 'em.
+rail    There was a king with a flyin' chariot once. / ...This doesn't quite beat it.
+bye     See ya. I'll be waitin' at the fount. / 'Course, the next me might not be me.
+[ko]
+find    헤헷, 둔갑해서 숨어 있는 게 있군 / 동업자의 눈은 못 속이지
+get     이건 진짜다 / ……환상일까 의심했지? 옳은 거야, 그거
+encount 정체를 드러내라! / 이쪽도 본성으로 가 주마!
+after   내가 환술에 걸리는 쪽이 되다니…… / 헷, 나도 무뎌졌나?
+skip    의심이 많네. 좋은 일이야 / 달콤한 이야기엔 나 같은 놈이 있거든
+rail    옛날에 하늘을 나는 전차를 가진 왕이 있었는데 / ……그거엔 좀 지는군
+bye     잘 가라, 용혈에서 기다리지 / 다음에 만나는 놈이 진짜 나라는 보장은 없지만?
+[zh-Hans]
+find    嘿嘿，有东西变了样藏在这里。 / 可瞒不过同行的眼睛。
+get     这是真货。 / ……怀疑过是幻影吧？这就对了。
+encount 现出原形吧！ / 我也要用本性上了！
+after   我居然成了中幻术的一方…… / 嘿，我也不中用了吗？
+skip    疑心真重，是好事。 / 好听的话里，往往藏着我这种家伙。
+rail    从前有个国王，拥有会飞的战车。 / ……比起那个，还差一点。
+bye     再见，我在龙穴等你。 / 不过下次见到的，未必真的是我哦？
+[zh-Hant]
+find    嘿嘿，有東西變了樣藏在這裡。 / 可瞞不過同行的眼睛。
+get     這是真貨。 / ……懷疑過是幻影吧？這就對了。
+encount 現出原形吧！ / 我也要用本性上了！
+after   我竟然成了中幻術的一方…… / 嘿，我也不中用了嗎？
+skip    疑心真重，是好事。 / 好聽的話裡，往往藏著我這種傢伙。
+rail    從前有個國王，擁有會飛的戰車。 / ……比起那個，還差一點。
+bye     再見，我在龍穴等你。 / 不過下次見到的，未必真的是我喔？
+
+== 325 トゥルダク (Turdak) ==
+[ja]
+find    止まレェ！　ヤマ様ノ帳簿ニ載ッてタゼェ！ / 「ココニ、落とシ物アり」ダァ！
+get     善行、一ツ追加ダァ！ / 帳簿ニ、書いトクゼェ！
+encount 連行対象、発見ダァァァ！ / 縄ァ！　縄ハどコだァァ！
+after   フゥ、残業モ楽ジャねェゼェ…… / テメエが倒スカら、書類ガ増えルンだヨォ！
+skip    欲張らネェ、ト…… / 善行、モウ一ツ追加ダゼェ！
+rail    地獄行キより、乗リ心地ガいイゼェ！ / 霊ノ連行モ、コレデ頼みテェヨォ！
+bye     オレ様ハ、龍穴で書類仕事ダァ…… / テメエハ、まダ来ルなヨォ？　早すギるカラなァ！
+[en]
+find    hALt! iT's iN yAMa's LeDGeR! / "LoSt pROpErTY hERe," iT sAYs!
+get     oNe gOOd dEEd, aDDeD! / i'LL wRiTE iT iN tHE LeDGeR!
+encount sUBjECts tO bE tAKeN iN! / rOPe! wHERe's mY rOPe!?
+after   pHEw, oVErTiME iS nO jOKe... / yOU bEAt 'eM, aND i gET tHE pAPeRwORk!
+skip    "nOt gREeDY"... / aNOtHEr gOOd dEEd fOR yOU!
+rail    sMOoTHeR tHAn tHE rOAd tO hELL! / i wANt tHIs fOR hAULiN' sPIriTS!
+bye     i'VE gOT pAPeRwORk aT tHE fOUnT... / dON't yOU cOMe yET! iT's tOO sOOn!
+[ko]
+find    멈춰라! 야마 님 장부에 실려 있었다! / 「여기에 떨어진 물건 있음」이다!
+get     선행 하나 추가다! / 장부에 적어 두마!
+encount 연행 대상 발견이다아아아! / 밧줄! 밧줄은 어디냐아!
+after   후우, 야근도 쉽지 않다…… / 네가 쓰러뜨리니까 서류가 늘잖아!
+skip    욕심부리지 않음, 이라…… / 선행 하나 더 추가다!
+rail    지옥행보다 승차감이 좋다! / 영혼 연행도 이걸로 부탁하고 싶다!
+bye     이 몸은 용혈에서 서류 작업이다…… / 너는 아직 오지 마라? 너무 이르니까!
+[zh-Hans]
+find    站住！阎魔大人的账本上写着！ / 「此处有失物」——！
+get     善行，增加一件——！ / 老子会记在账本上！
+encount 发现押送对象——！ / 绳子！绳子在哪——！
+after   呼，加班可不轻松…… / 你打倒它们，老子的文件就变多了！
+skip    不贪心，嗯…… / 善行，再加一件——！
+rail    坐起来比去地狱的车舒服！ / 押送亡灵时，也想用这个——！
+bye     老子在龙穴处理文件…… / 你可别来哦？还太早了——！
+[zh-Hant]
+find    站住！閻魔大人的帳本上寫著！ / 「此處有失物」──！
+get     善行，增加一件──！ / 老子會記在帳本上！
+encount 發現押送對象──！ / 繩子！繩子在哪──！
+after   呼，加班可不輕鬆…… / 你打倒牠們，老子的文件就變多了！
+skip    不貪心，嗯…… / 善行，再加一件──！
+rail    坐起來比去地獄的車舒服！ / 押送亡靈時，也想用這個──！
+bye     老子在龍穴處理文件…… / 你可別來喔？還太早了──！
+
+== 326 マカーブル (Macabre) ==
+[ja]
+find    ワン、ツー、ここでストップ！ / ステップの先に、何かがありますぞ
+get     見事なフィニッシュです！ / 骨身に染みる、良き踊りでした
+encount 新たなパートナーの登場ですな！ / さあ、死の舞踏をご一緒に！
+after   カタカタ……失敬、骨が鳴りました / 少々、テンポの速い曲でしたな
+skip    一曲、お休みですか / 壁際で眺めるのも、また粋なものです
+rail    おお、骨の間を風が抜けていく！ / なんとも涼しいワルツですな！
+bye     私は龍穴で、骨休めをいたします / ……今のは、笑うところですぞ？
+[en]
+find    One, two, and stop right here! / Something awaits at the end of the step.
+get     A splendid finish! / That dance moved me to my very bones.
+encount A new partner takes the floor! / Come, join us in the dance of death!
+after   Clatter... Pardon, my bones are rattling. / That was a rather brisk number.
+skip    Sitting this one out? / To watch from the wall has its style, too.
+rail    Ooh, the wind whistles through my ribs! / What a refreshing waltz!
+bye     I shall rest my weary bones at the fount. / ...That was where you laugh, you know.
+[ko]
+find    원, 투, 여기서 스톱! / 스텝 끝에 뭔가가 있습니다
+get     훌륭한 피니시입니다! / 뼛속까지 스미는 좋은 춤이었습니다
+encount 새로운 파트너의 등장이군요! / 자, 죽음의 무도를 함께!
+after   달그락…… 실례, 뼈가 울렸군요 / 조금 템포가 빠른 곡이었습니다
+skip    한 곡 쉬시는 겁니까 / 벽 쪽에서 바라보는 것도 멋이지요
+rail    오오, 뼈 사이로 바람이 빠져나간다! / 참으로 시원한 왈츠로군요!
+bye     저는 용혈에서 뼈를 쉬게 하겠습니다 / ……방금은 웃을 대목입니다만?
+[zh-Hans]
+find    一、二，在这里停下！ / 舞步的前方，有某样东西。
+get     精彩的收尾！ / 真是一支深入骨髓的好舞。
+encount 新的舞伴登场了！ / 来，一同跳起死亡之舞吧！
+after   咔嗒咔嗒……失礼，骨头响了。 / 这支曲子的节奏稍微快了些。
+skip    这一曲要休息吗。 / 在墙边观赏，也别有一番风雅。
+rail    哦哦，风从我的骨缝间穿过！ / 真是一曲清凉的华尔兹！
+bye     我去龙穴让骨头歇歇。 / ……刚才那句，您应该笑的哦？
+[zh-Hant]
+find    一、二，在這裡停下！ / 舞步的前方，有某樣東西。
+get     精彩的收尾！ / 真是一支深入骨髓的好舞。
+encount 新的舞伴登場了！ / 來，一同跳起死亡之舞吧！
+after   喀噠喀噠……失禮，骨頭響了。 / 這支曲子的節奏稍微快了些。
+skip    這一曲要休息嗎。 / 在牆邊觀賞，也別有一番風雅。
+rail    喔喔，風從我的骨縫間穿過！ / 真是一曲清涼的華爾滋！
+bye     我去龍穴讓骨頭歇歇。 / ……剛才那句，您應該笑的喔？
+
+== 327 グレムリン (Gremlin) ==
+[ja]
+find    ピピッ、なんか反応してるよー！ / え、あたしの勘だけど？　壊れてないし！
+get     やったじゃん！ / ……分解してみてもいい？　ダメ？　ケチー
+encount うわ、バグ発生！ / 修理とかいいから、ぶっ壊しちゃえ！
+after   あれー、おかしいなー？ / あたしは触ってないよ？　……ホントだってば！
+skip    スキップね、オッケー！ / あとでエラー出ても、あたしのせいじゃないからね？
+rail    うわ、これ動力なに！？　ネジどこ！？ / ……触らないって！　ちょっと見るだけ！
+bye     じゃ、あたしは龍穴でメンテしてくる！ / 寂しかったら、叩けば直るからさ！
+[en]
+find    Beep beep, I'm picking something up! / Huh? It's my hunch! And it's NOT broken!
+get     Yay, nice one! / ...Can I take it apart? No? Meanie.
+encount Ugh, a bug! / Forget repairs, just smash it!
+after   Huh, that's weird... / I didn't touch anything! ...I swear!
+skip    Skipping it, okay! / If you get an error later, not my fault!
+rail    Whoa, what powers this!? Where's the screws!? / ...I won't touch it! I'm just looking!
+bye     I'm off to the fount for maintenance! / Feeling down? A good whack'll fix ya!
+[ko]
+find    삐빅, 뭔가 반응하고 있어! / 응, 내 감인데? 고장 난 거 아니거든!
+get     잘됐네! / ……분해해 봐도 돼? 안 돼? 쩨쩨해
+encount 으악, 버그 발생! / 수리는 됐으니까 부숴 버려!
+after   어라, 이상하네? / 난 안 건드렸어? ……진짜라니까!
+skip    스킵이구나, 오케이! / 나중에 오류 나도 내 탓 아니다?
+rail    우와, 이거 동력이 뭐야!? 나사 어디!? / ……안 만진다니까! 잠깐 보기만 할게!
+bye     그럼 난 용혈에서 정비하고 올게! / 쓸쓸하면 두드려 봐, 고쳐질 테니까!
+[zh-Hans]
+find    哔哔，有反应了！ / 咦，是我的直觉啦！才没有坏！
+get     太好了！ / ……我能拆开看看吗？不行？小气～
+encount 呜哇，出现bug了！ / 别修了，直接砸烂它！
+after   咦～好奇怪啊～？ / 我可没碰哦？……是真的啦！
+skip    跳过是吧，OK！ / 之后要是报错，可不怪我哦？
+rail    哇，这动力是什么！？螺丝在哪！？ / ……我不碰啦！就看一眼！
+bye     那我去龙穴做保养啦！ / 觉得寂寞的话，拍一拍就会好的！
+[zh-Hant]
+find    嗶嗶，有反應了！ / 咦，是我的直覺啦！才沒有壞！
+get     太好了！ / ……我能拆開看看嗎？不行？小氣～
+encount 嗚哇，出現bug了！ / 別修了，直接砸爛牠！
+after   咦～好奇怪啊～？ / 我可沒碰喔？……是真的啦！
+skip    跳過是吧，OK！ / 之後要是出錯，可不怪我喔？
+rail    哇，這動力是什麼！？螺絲在哪！？ / ……我不碰啦！就看一眼！
+bye     那我去龍穴做保養囉！ / 覺得寂寞的話，拍一拍就會好的！

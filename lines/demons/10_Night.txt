@@ -1,0 +1,298 @@
+# 夜魔 (Night) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 64 クイーンメイブ (Queen Medb) ==
+[ja]
+find    お待ち。女王の領地に落とし物だよ / アンタ、拾ってきておくれ
+get     上出来だ / アンタを、騎士に取り立ててやろうかねェ
+encount アタシの行く手に立つとは、いい度胸だ！ / 女王の戦い方ってモンを、教えてやりな！
+after   フン、牛一頭の値打ちもない相手だったねェ / アタシは、牛にはうるさいのさ
+skip    手に入れない？　変わった子だ / アタシなら、戦を起こしてでも奪うがねェ
+rail    悪くない眺めだ / 見渡す限り、アタシの国にしたいもんだよ
+bye     アタシは龍穴へ戻るよ / ティターニアと、間違えて呼ぶんじゃないよ！
+[en]
+find    Wait. Something's fallen on a queen's land. / Go and fetch it, would you?
+get     Well done. / I ought to make a knight of you.
+encount You've got nerve, standing in my way! / Show it how a queen wages war!
+after   Hmph, that wasn't worth a single cow. / And I'm picky about my cattle.
+skip    You don't want it? Strange child. / I'd start a war just to take it.
+rail    Not a bad view at all. / I'd like to call everything in sight mine.
+bye     The leyline fount is calling me home. / And don't you dare call me Titania!
+[ko]
+find    기다려. 여왕의 영지에 떨어진 물건이 있네 / 네가 주워 오렴
+get     잘했어 / 널 기사로 임명해 줄까
+encount 내 앞을 가로막다니 배짱이 좋네! / 여왕의 싸움법이 뭔지 가르쳐 줘!
+after   흥, 소 한 마리 값도 안 되는 상대였어 / 나는 소에 관해서는 까다롭거든
+skip    손에 넣지 않겠다고? 별난 아이네 / 나라면 전쟁을 일으켜서라도 빼앗을 텐데
+rail    나쁘지 않은 전망이네 / 보이는 땅 전부를 내 나라로 삼고 싶어
+bye     나는 용혈로 돌아갈게 / 말해 두는데 티타니아랑 헷갈려서 부르지 마!
+[zh-Hans]
+find    等等，女王的领地上有失物。 / 你去捡回来吧。
+get     干得好。 / 要不要提拔你当骑士呢。
+encount 敢挡在我面前，胆子不小！ / 让它见识见识女王的战斗方式！
+after   哼，连一头牛都不值。 / 我对牛可是很挑剔的。
+skip    不想要？真是个怪孩子。 / 换作我，发动战争也要抢到手。
+rail    景色不坏。 / 真想把目之所及都变成我的国家。
+bye     我回龙穴去了。 / 先说好，可别把我错叫成缇坦妮雅！
+[zh-Hant]
+find    等等，女王的領地上有失物。 / 你去撿回來吧。
+get     幹得好。 / 要不要提拔你當騎士呢。
+encount 敢擋在我面前，膽子不小！ / 讓牠見識見識女王的戰鬥方式！
+after   哼，連一頭牛都不值。 / 我對牛可是很挑剔的。
+skip    不想要？真是個怪孩子。 / 換作我，發動戰爭也要搶到手。
+rail    景色不壞。 / 真想把目之所及都變成我的國家。
+bye     我回龍穴去了。 / 先說好，可別把我錯叫成蒂妲妮亞！
+
+== 65 サキュバス (Succubus) ==
+[ja]
+find    あ、待って待って！ / なんか落ちてる気がする。夢で見たんだよねー
+get     ほらね、正夢ー！ / あたしの夢って、けっこう当たるんだから！
+encount うわ、悪夢の方が来ちゃった！ / さっさと叩き起こしちゃって！
+after   はー、うなされるかと思った…… / 今日は早く寝なよ？　目の下、クマできてるし
+skip    ふーん、興味なし？ / ま、夢は見すぎない方がいいもんね
+rail    空飛ぶ夢って、疲れてる時に見るんだってさ / ……あんた、休んだ方がよくない？
+bye     ふわぁ……眠くなってきちゃった / あたし龍穴で寝てるから、いい夢見なよー
+[en]
+find    Oh, wait, wait! / Something's here. I saw it in a dream!
+get     See? A dream come true! / Mine are right pretty often, y'know!
+encount Ugh, this one's a nightmare! / Hurry and wake us up from it!
+after   Whew, almost had me tossing and turning... / Get some sleep tonight. You look beat.
+skip    Hmm, not interested? / Well, it's bad to dream too much, anyway.
+rail    They say you dream of flying when tired. / ...Maybe you should take a break?
+bye     *Yawn*... I'm getting sleepy. / I'll be asleep at the fount. Sweet dreams!
+[ko]
+find    아, 잠깐만 잠깐만! / 뭔가 떨어져 있는 것 같아. 꿈에서 봤거든
+get     거봐, 꿈이 맞았지! / 내 꿈은 꽤 잘 맞는다니까!
+encount 으악, 악몽 쪽이 와 버렸네! / 얼른 두들겨서 깨워 버려!
+after   하아, 가위눌리는 줄 알았네…… / 오늘은 일찍 자? 눈 밑에 그늘졌어
+skip    흐음, 관심 없어? / 뭐, 꿈은 너무 많이 꾸지 않는 게 좋으니까
+rail    하늘을 나는 꿈은 피곤할 때 꾼대 / ……너, 쉬는 게 낫지 않아?
+bye     하암…… 졸리기 시작했어 / 난 용혈에서 잘 테니까 좋은 꿈 꿔~
+[zh-Hans]
+find    啊，等等等等！ / 感觉掉了什么东西，我梦见过～
+get     你看，梦想成真！ / 我的梦可是很准的！
+encount 呜哇，来的是噩梦！ / 赶紧把它打醒！
+after   呼，还以为要做噩梦了…… / 今天早点睡吧？你都有黑眼圈了。
+skip    嗯～没兴趣？ / 也是，梦做太多也不好。
+rail    听说疲倦时才会梦见飞翔。 / ……你是不是该休息一下？
+bye     哈啊……开始犯困了。 / 我去龙穴睡觉，祝你做个好梦～
+[zh-Hant]
+find    啊，等等等等！ / 感覺掉了什麼東西，我夢見過～
+get     你看，夢想成真！ / 我的夢可是很準的！
+encount 嗚哇，來的是惡夢！ / 趕緊把牠打醒！
+after   呼，還以為要做惡夢了…… / 今天早點睡吧？你都有黑眼圈了。
+skip    嗯～沒興趣？ / 也是，夢做太多也不好。
+rail    聽說疲倦時才會夢見飛翔。 / ……你是不是該休息一下？
+bye     哈啊……開始想睡了。 / 我去龍穴睡覺，祝你做個好夢～
+
+== 66 キウン (Kaiwan) ==
+[ja]
+find    星の巡りが、ここを指しておるぞい！ / ……ワシの顔が向いとる方ぢゃ！
+get     おお、一等星級のお宝ぢゃ！ / 記念に、オヌシの星座を考えてやろう！
+encount むっ、凶星の気配！ / ワシを見て逃げんとは、いい度胸ぢゃ！
+after   ふぅ、星が飛んだわい…… / いや、頭をぶつけただけかのう？
+skip    星の巡りが悪いのかの？ / ま、星はまた巡ってくるぞい
+rail    おお、空が近い！　仲間の星が見え…… / んのう。魔界の空は、寂しいもんぢゃ
+bye     ワシは龍穴で光っとるぞい / 夜空を見上げたら、手を振るのぢゃぞぉー！
+[en]
+find    The stars are pointing here! / ...The way my face is facing, that is!
+get     Ooh, a treasure of the first magnitude! / I'll think up your constellation to celebrate!
+encount Hm, an ill-omened star! / Not running from my face? What nerve!
+after   Phew, I'm seeing stars... / Or did I only bump my head?
+skip    Not written in the stars, is it? / Well, the stars will come around again.
+rail    Ooh, the sky is near! My fellow stars... / aren't here. A lonely sky, the netherworld's.
+bye     I'll be shining at the leyline fount. / Look up at the night sky and wave to me!
+[ko]
+find    별의 운행이 여기를 가리키는구먼! / ……내 얼굴이 향한 쪽이라네!
+get     오오, 일등성급 보물이구먼! / 기념으로 자네 별자리를 생각해 주지!
+encount 음, 흉성의 기척! / 나를 보고 도망치지 않다니 배짱이 좋구먼!
+after   후우, 눈앞에 별이 번쩍였네…… / 아니, 머리를 부딪힌 것뿐인가?
+skip    별의 운행이 나쁜 겐가? / 뭐, 별은 또 돌아온다네
+rail    오오, 하늘이 가깝다! 동료 별들이 보이…… / 지 않는구먼. 마계의 하늘은 쓸쓸하네
+bye     나는 용혈에서 빛나고 있겠네 / 밤하늘을 올려다보면 손을 흔들게나!
+[zh-Hans]
+find    星辰的运行指向了这里！ / ……就是老夫脸朝的方向！
+get     哦哦，是一等星级的宝物！ / 老夫来构思你的星座当作纪念吧！
+encount 唔，凶星的气息！ / 见到老夫还不逃，胆子不小！
+after   呼，眼冒金星了…… / 不对，只是撞到头了吧？
+skip    是星辰的运势不佳吗？ / 没事，星星还会再转回来的。
+rail    哦哦，天空好近！能看到星星同伴…… / 看不到啊。魔界的天空真寂寞。
+bye     老夫就在龙穴闪闪发光。 / 抬头看夜空时，要挥挥手哦！
+[zh-Hant]
+find    星辰的運行指向了這裡！ / ……就是老夫臉朝的方向！
+get     喔喔，是一等星級的寶物！ / 老夫來構思你的星座當作紀念吧！
+encount 唔，凶星的氣息！ / 見到老夫還不逃，膽子不小！
+after   呼，眼冒金星了…… / 不對，只是撞到頭了吧？
+skip    是星辰的運勢不佳嗎？ / 沒事，星星還會再轉回來的。
+rail    喔喔，天空好近！能看到星星同伴…… / 看不到啊。魔界的天空真寂寞。
+bye     老夫就在龍穴閃閃發光。 / 抬頭看夜空時，要揮揮手喔！
+
+== 68 インキュバス (Incubus) ==
+[ja]
+find    お、いい夢見れそうなモンの気配だ / オレの勘は、寝てても当たるんだぜ？
+get     ほらな、正夢だったろ？ / 礼はいいって。寝坊の言い訳に使ってくれ
+encount チッ、悪夢のお出ましかよ！ / とっとと夢の彼方に送り返してやれ！
+after   ふぁ……あ、終わった？ / いや、寝てねぇよ。目ぇつぶってただけだ
+skip    ま、夢だと思って忘れりゃいいさ / 深追いすると、寝覚めが悪ぃからな
+rail    こいつはすげぇ、空飛ぶ夢そのものだな！ / ……つねってくれよ。夢じゃねぇよな？
+bye     んじゃ、オレは夜勤があるんでね / 龍穴で仮眠しとくわ。オマエも寝とけよ
+[en]
+find    Oh, somethin' dreamy's close by. / My hunches come true even when I'm asleep.
+get     See? Dreams do come true. / No thanks needed. Blame me if you oversleep.
+encount Tch, here comes a nightmare! / Hurry up and send it back to dreamland!
+after   *Yawn*... Oh, over already? / I wasn't asleep. Just restin' my eyes.
+skip    Eh, forget it, like it was all a dream. / Obsess over it, and you'll wake up grumpy.
+rail    Whoa, it's just like a dream of flyin'! / ...Pinch me. I'm not dreamin', am I?
+bye     Well, I've got the night shift. / I'll nap at the fount. You get some sleep, too.
+[ko]
+find    오, 좋은 꿈 꿀 것 같은 물건의 기척이다 / 내 감은 자면서도 맞는다고?
+get     거봐, 꿈이 맞았지? / 인사는 됐어. 늦잠 핑계로나 써 줘
+encount 쳇, 악몽이 납셨네! / 얼른 꿈 저편으로 돌려보내 줘!
+after   하암…… 아, 끝났어? / 아니, 안 잤어. 눈만 감고 있었다고
+skip    뭐, 꿈이라 생각하고 잊으면 돼 / 너무 쫓으면 잠자리가 뒤숭숭하거든
+rail    이거 굉장한데, 하늘 나는 꿈 그 자체네! / ……꼬집어 줘. 꿈 아니지?
+bye     그럼 난 야간 근무가 있어서 / 용혈에서 눈 좀 붙일게. 너도 자 둬라
+[zh-Hans]
+find    哦，有能让人做好梦的东西。 / 我的直觉，睡着了都很准哦？
+get     你看，美梦成真了吧？ / 不用谢，拿去当睡过头的借口吧。
+encount 啧，噩梦登场了啊！ / 快把它送回梦的彼端！
+after   哈啊……啊，结束了？ / 不，我没睡，只是闭着眼睛。
+skip    就当是一场梦，忘了吧。 / 追得太深，醒来会不舒服的。
+rail    这可真棒，简直就是飞天的梦！ / ……掐我一下，这不是梦吧？
+bye     那我还有夜班。 / 先去龙穴打个盹，你也去睡吧。
+[zh-Hant]
+find    喔，有能讓人做好夢的東西。 / 我的直覺，睡著了都很準喔？
+get     你看，美夢成真了吧？ / 不用謝，拿去當睡過頭的藉口吧。
+encount 嘖，惡夢登場了啊！ / 快把牠送回夢的彼端！
+after   哈啊……啊，結束了？ / 不，我沒睡，只是閉著眼睛。
+skip    就當是一場夢，忘了吧。 / 追得太深，醒來會不舒服的。
+rail    這可真棒，簡直就是飛天的夢！ / ……捏我一下，這不是夢吧？
+bye     那我還有夜班。 / 先去龍穴打個盹，你也去睡吧。
+
+== 69 モコイ (Mokoi) ==
+[ja]
+find    おっ、影が伸びてらぁ / 下に何かあるって、影が教えてくれてんだ
+get     やるじゃねぇの、都会っ子！ / ジャングルでも食っていけるぜ！
+encount 来やがったな！ / ブーメランの出番だ！　……戻ったら、よけろよ？
+after   へへっ、頭がデカいと目立っちまうな / おかげで、敵がオレばっか狙いやがる
+skip    スルーか。クールだねぇ / そういう影のある感じ、いいと思うぜ
+rail    うおっ、頭が風で持ってかれる！ / 押さえろ押さえろ、オレの頭！
+bye     オレは龍穴で、影に溶け込んどくわ / 寂しくなったら、足元に話しかけな！
+[en]
+find    Whoa, my shadow's stretchin'. / It's tellin' me there's somethin' under here.
+get     Not bad, city kid! / You'd do fine in the jungle!
+encount Here they come! / Time for my boomerang! ...Duck when it's back!
+after   Heheh, a big head stands out, huh? / They all keep aimin' at me.
+skip    Passin' it up? Cool. / A little shade suits ya, man.
+rail    Whoa, the wind's takin' my head! / Hold it, hold it! My head!
+bye     I'll be meltin' into the shadows at the fount. / Lonely? Just talk to your feet!
+[ko]
+find    오, 그림자가 늘어났네 / 밑에 뭔가 있다고 그림자가 알려 주는 거야
+get     제법인데, 도시 아이! / 정글에서도 먹고살 수 있겠어!
+encount 왔구나! / 부메랑이 나설 때다! ……돌아오면 피해라?
+after   헤헷, 머리가 크면 눈에 띄거든 / 덕분에 적이 나만 노리네
+skip    그냥 지나쳐? 쿨하네 / 그런 그늘 있는 느낌, 좋다고 봐
+rail    우옷, 머리가 바람에 날아간다! / 잡아 잡아, 내 머리!
+bye     나는 용혈에서 그림자에 녹아들어 있을게 / 외로우면 발밑에 말을 걸어!
+[zh-Hans]
+find    哦，影子变长了。 / 影子在告诉我，下面有东西。
+get     干得不错嘛，城里孩子！ / 在丛林里也能混口饭吃！
+encount 来了啊！ / 轮到回旋镖出场了！……飞回来时记得躲开？
+after   嘿嘿，头大就是显眼。 / 害得敌人老盯着我打。
+skip    不看啊，真酷。 / 我觉得这种有阴影的感觉很不错。
+rail    哇，头要被风刮走了！ / 按住按住，我的头！
+bye     我在龙穴融入影子里。 / 寂寞了，就对着脚下说话吧！
+[zh-Hant]
+find    喔，影子變長了。 / 影子在告訴我，下面有東西。
+get     幹得不錯嘛，城市小孩！ / 在叢林裡也能混口飯吃！
+encount 來了啊！ / 輪到迴力鏢出場了！……飛回來時記得躲開？
+after   嘿嘿，頭大就是顯眼。 / 害得敵人老盯著我打。
+skip    不看啊，真酷。 / 我覺得這種有陰影的感覺很不錯。
+rail    哇，頭要被風吹走了！ / 按住按住，我的頭！
+bye     我在龍穴融入影子裡。 / 寂寞了，就對著腳下說話吧！
+
+== 70 ザントマン (Sandman) ==
+[ja]
+find    むむ、この砂……ワシの砂ではないのう / しかし、中に何か隠れておるぞい
+get     ほっほ、よう見つけた！ / ワシが砂を撒く前でよかったわい
+encount 悪い子が来おったわい！ / まとめて、おねんねさせてやるのぢゃ！
+after   ふあぁ……いかん、自分の砂を吸うてもうた / ワシが寝る所ぢゃったわい……
+skip    見んのか？　さては眠いんぢゃな！ / ほれ、砂をひとつまみ……いらん？
+rail    風で砂が飛んでいく～！ / いかん、魔界じゅうが昼寝してしまうぞい！
+bye     そろそろ寝る時間ぢゃ！ / ワシは龍穴で、枕を並べて待っとるぞい
+[en]
+find    Hrm, this sand... isn't any of mine. / But something's hiding inside it.
+get     Ho ho, well found! / Good thing I hadn't scattered my sand yet.
+encount Here come some naughty children! / I'll put them all to beddy-bye!
+after   *Yawn*... Drat, I breathed in my own sand. / I nearly nodded off myself...
+skip    Not looking? You must be sleepy! / Here, a pinch of sand... No?
+rail    My sand's blowing away~! / Oh no, the whole netherworld will nap!
+bye     It's nearly bedtime! / I'll have the pillows ready at the fount.
+[ko]
+find    으음, 이 모래…… 내 모래가 아니구먼 / 하지만 안에 뭔가 숨어 있네
+get     허허, 잘 찾았구먼! / 내가 모래를 뿌리기 전이라 다행이야
+encount 나쁜 아이가 왔구먼! / 한꺼번에 코 재워 주겠네!
+after   하암…… 이런, 내 모래를 들이마셨네 / 내가 잠들 뻔했구먼……
+skip    안 보는 겐가? 옳거니, 졸린 게로군! / 자, 모래 한 꼬집…… 필요 없다고?
+rail    바람에 모래가 날아간다네~! / 이런, 온 마계가 낮잠을 자겠구먼!
+bye     슬슬 잘 시간이구먼! / 나는 용혈에서 베개를 늘어놓고 기다리겠네
+[zh-Hans]
+find    唔唔，这沙子……不是老夫的沙子。 / 不过，里面藏着东西呢。
+get     呵呵，找得好！ / 幸好老夫还没撒沙子。
+encount 坏孩子来了！ / 老夫让你们统统去睡觉觉！
+after   哈啊……糟糕，吸到自己的沙子了。 / 老夫差点就睡着了……
+skip    不看吗？看来是困了！ / 来，撒一小撮沙子……不要？
+rail    沙子被风吹走了～！ / 糟了，整个魔界都要睡午觉了！
+bye     差不多该睡觉了！ / 老夫在龙穴摆好枕头等你。
+[zh-Hant]
+find    唔唔，這沙子……不是老夫的沙子。 / 不過，裡面藏著東西呢。
+get     呵呵，找得好！ / 幸好老夫還沒撒沙子。
+encount 壞孩子來了！ / 老夫讓你們統統去睡覺覺！
+after   哈啊……糟糕，吸到自己的沙子了。 / 老夫差點就睡著了……
+skip    不看嗎？看來是睏了！ / 來，撒一小撮沙子……不要？
+rail    沙子被風吹走了～！ / 糟了，整個魔界都要睡午覺了！
+bye     差不多該睡覺了！ / 老夫在龍穴擺好枕頭等你。
+
+== 72 ジャアクフロスト (Black Frost) ==
+[ja]
+find    ジャアクなニオイがするホ！ / だれにも見つからないうちに、ほるんだホ！
+get     ヒホホホ！　オタカラいただきだホー！ / ワルよのう、キミもホ！
+encount 出たなホ、セイギのミカタめ！ / ……ちがったホ？　どっちでもやっつけるホ！
+after   フッ、これもケイサンのうちだホ…… / ホントだホ！　うたがうなホ！
+skip    見のがすとは、アマいホ！ / オイラなら、こっそり２回ほるホ！
+rail    ホー！　ジャアク特急、発車だホ！ / ふみきりだって、ムシするホー！
+bye     日なたはアツいから、龍穴でひえてるホ / ワルだくみのときは、よぶんだホ！
+[en]
+find    Hee-ho, I smell evil here! / Dig it up before anyone sees, ho!
+get     Hee-ho-ho-ho! The loot's all ours, ho! / You're a bad one too, ho!
+encount There you are, heroes of justice! / ...Not heroes, ho? I'll beat you anyway!
+after   Heh, all part of my evil plan, ho... / It's true! Don't you doubt me, ho!
+skip    Letting it go? You're too soft, ho! / I'd sneak back and dig it twice!
+rail    Hee-ho! The Evil Express is leaving! / We don't stop for crossings, ho!
+bye     It's too sunny. I'll chill at the fount, ho. / Call me when you're up to no good!
+[ko]
+find    사악한 냄새가 난다호! / 아무도 못 보게 얼른 파는 거야호!
+get     히호호호! 보물은 우리가 챙겼다호~! / 너도 참 못됐구나호!
+encount 나왔구나호, 정의의 편! / ……아니라고호? 어쨌든 해치운다호!
+after   훗, 이것도 계산대로야호…… / 진짜라니까호! 의심하지 마호!
+skip    놓아주다니 무르구나호! / 나라면 몰래 두 번 판다호!
+rail    호~! 사악 특급 열차 출발한다호! / 건널목도 무시한다호~!
+bye     양지는 더우니까 용혈에서 식힐래호 / 나쁜 짓 꾸밀 땐 부르라호!
+[zh-Hans]
+find    有邪恶的气味吼！ / 趁没人发现，快挖出来吼！
+get     嘻吼吼吼！宝物到手啦吼～！ / 你也真坏吼！
+encount 出现了吼，正义的伙伴！ / ……不是吗吼？反正都要打倒吼！
+after   呵，这也在咱的计算之中吼…… / 是真的吼！别怀疑咱吼！
+skip    居然放过它，你太天真了吼！ / 换作咱，会偷偷挖两次吼！
+rail    吼～！邪恶特快列车出发吼！ / 连道口都不停吼～！
+bye     太阳底下太热，咱去龙穴凉快一下吼。 / 要干坏事的时候，记得叫咱吼！
+[zh-Hant]
+find    有邪惡的氣味吼！ / 趁沒人發現，快挖出來吼！
+get     嘻吼吼吼！寶物到手啦吼～！ / 你也真壞吼！
+encount 出現了吼，正義的夥伴！ / ……不是嗎吼？反正都要打倒吼！
+after   呵，這也在我的計算之中吼…… / 是真的吼！別懷疑我吼！
+skip    竟然放過它，你太天真了吼！ / 換作我，會偷偷挖兩次吼！
+rail    吼～！邪惡特快車出發吼！ / 連平交道都不停吼～！
+bye     太陽底下太熱，我去龍穴涼快一下吼。 / 要幹壞事的時候，記得叫我吼！

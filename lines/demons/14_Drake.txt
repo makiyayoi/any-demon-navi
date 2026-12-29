@@ -1,0 +1,298 @@
+# 邪龍 (Drake) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 111 ヴァスキ (Vasuki) ==
+[ja]
+find    我を案内役に使うとは、贅沢な奴め / ……そこだ。掘ってみるがいい
+get     アムリタではなかったか、クックックッ / まあ、貴様には似合いの品よ
+encount 来たぞ！ / 日頃の鬱憤、毒にして吐いてくれる！
+after   やれやれ、また余計な仕事が増えた…… / これでは毒も煮詰まるというものよ
+skip    放っておくのか？ / 働かずに済むなら、我は大歓迎だがな
+rail    おお、引っ張られずに進むとは！ / 縄の身には、夢のような乗り物よ……
+bye     ようやく休みか…… / 龍穴でとぐろを巻くゆえ、当分起こすなよ
+[en]
+find    Using me as a guide? How extravagant. / ...There. Go on and dig.
+get     Not amrita, then? Kuh kuh kuh. / Well, it suits the likes of you.
+encount Here they come! / I'll spit out all my pent-up venom!
+after   Good grief, yet more extra work... / It's enough to make one spit poison.
+skip    Leaving it? / I'm all for anything that spares me work.
+rail    Oh, to move without being pulled! / A dream of a ride, for one used as rope...
+bye     A day off, at last... / I'll be coiled at the fount. Don't wake me.
+[ko]
+find    나를 안내역으로 쓰다니 사치스러운 놈 / ……거기다. 파 보거라
+get     암리타는 아니었나, 크크크 / 뭐, 네놈에게는 어울리는 물건이다
+encount 왔다! / 평소의 울분을 독으로 뿜어 주마!
+after   나 원, 또 쓸데없는 일이 늘었군…… / 독이라도 뿜고 싶어진다
+skip    내버려 두는 거냐? / 일하지 않아도 된다면 나는 대환영이다만
+rail    오오, 당겨지지 않고 나아가다니! / 밧줄 신세에게는 꿈같은 탈것이군……
+bye     드디어 휴가인가…… / 용혈에서 똬리를 틀 테니 당분간 깨우지 마라
+[zh-Hans]
+find    竟拿我当向导，真是奢侈的家伙。 / ……就在那里，挖挖看吧。
+get     原来不是甘露啊，呵呵呵。 / 也罢，倒是和你很相称。
+encount 来了！ / 我要把平日的怨气化作毒液喷出来！
+after   唉，又多了份额外的工作…… / 真想喷点毒液。
+skip    放着不管吗？ / 能不干活，我倒是非常欢迎。
+rail    哦哦，居然不用被拉扯就能前进！ / 对当过绳子的我来说，简直像做梦……
+bye     总算能休息了…… / 我要在龙穴盘着，暂时别叫醒我。
+[zh-Hant]
+find    竟拿吾當嚮導，真是奢侈的傢伙。 / ……就在那裡，挖挖看吧。
+get     原來不是甘露啊，呵呵呵。 / 也罷，倒是和你很相稱。
+encount 來了！ / 吾要把平日的怨氣化作毒液噴出來！
+after   唉，又多了份額外的工作…… / 真想噴點毒液。
+skip    放著不管嗎？ / 能不幹活，吾倒是非常歡迎。
+rail    喔喔，竟然不用被拉扯就能前進！ / 對當過繩子的吾來說，簡直像做夢……
+bye     總算能休息了…… / 吾要在龍穴盤著，暫時別叫醒吾。
+
+== 112 セト (Seth) ==
+[ja]
+find    影ノ中ニ、何カアル…… / オレサマ、暗イトコロ得意！
+get     オマエ、見ツケタノカ！ / ムウ！　マタ他ノヤツノ手柄！　オレサマモ褒メロ！
+encount 敵！　謀殺……スルマデモナイ！ / 正面カラ、ブッ飛バス！
+after   ムウ……シカケタノ、オレサマジャナイゾ！ / ナンデモ、オレサマノセイニスルナ！
+skip    見ナイノカ…… / アヤシイト思ッタカ？　……正解カモナ
+rail    空ダ！　ほるすノナワバリ！ / ムウ！　コッソリ通ルゾ！
+bye     オレサマ、龍穴ノ影デ待ツ…… / ほるすニ会ッテモ、仲良クスルナヨ！
+[en]
+find    SOMETHING IS IN THE SHADOWS... / I AM GOOD WITH DARK PLACES!
+get     SO YOU FOUND IT! / HRM! ANOTHER GETS THE CREDIT! PRAISE ME TOO!
+encount AN ENEMY! NO NEED FOR... ASSASSINATION! / I WILL SMASH IT HEAD ON!
+after   HRM... IT WAS NOT ME WHO SET THAT UP! / STOP BLAMING ME FOR EVERYTHING!
+skip    YOU WILL NOT LOOK... / SUSPICIOUS? ...MAYBE YOU ARE RIGHT.
+rail    THE SKY! HORUS'S TERRITORY! / HRM! LET US SNEAK THROUGH!
+bye     I WILL WAIT IN THE FOUNT'S SHADOW... / IF YOU MEET HORUS, DO NOT MAKE FRIENDS!
+[ko]
+find    그림자 속에 뭔가 있다…… / 이 몸, 어두운 곳 잘 안다!
+get     네가 찾은 거냐! / 흠! 또 남의 공이다! 이 몸도 칭찬해라!
+encount 적이다! 모살…… 할 것까지도 없다! / 정면에서 날려 버린다!
+after   흠…… 꾸민 건 이 몸이 아니다! / 뭐든 이 몸 탓으로 하지 마라!
+skip    안 보는 거냐…… / 수상하다고 생각했나? ……정답일지도
+rail    하늘이다! 호루스의 영역! / 흠! 몰래 지나간다!
+bye     이 몸, 용혈의 그림자에서 기다린다…… / 호루스 만나도 친하게 지내지 마라!
+[zh-Hans]
+find    影子里，有东西…… / 老子，擅长，待在暗处！
+get     是你，找到的！ / 唔！又是，别人的，功劳！也夸夸，老子！
+encount 敌人！用不着……谋杀！ / 从正面，揍飞它！
+after   唔……不是，老子，设的圈套！ / 别什么，都怪，老子！
+skip    不看吗…… / 觉得，可疑？……也许，你猜对了。
+rail    是天空！荷鲁斯的，地盘！ / 唔！偷偷，溜过去！
+bye     老子，在龙穴的，影子里，等你…… / 遇到，荷鲁斯，也别跟他，要好！
+[zh-Hant]
+find    影子裡有東西…… / 老子擅長待在暗處！
+get     是你找到的！ / 唔！又是別人的功勞！也誇誇老子！
+encount 敵人！用不著……謀殺！ / 從正面揍飛牠！
+after   唔……不是老子設的圈套！ / 別什麼都怪老子！
+skip    不看嗎…… / 覺得可疑？……也許你猜對了。
+rail    是天空！荷魯斯的地盤！ / 唔！偷偷溜過去！
+bye     老子在龍穴的影子裡等你…… / 遇到荷魯斯也別跟他要好！
+
+== 113 バジリスク (Basilisk) ==
+[ja]
+find    王サマのメイレイだぞー！ / ここをほってみろー！
+get     うむ、くるしゅうない！ / ……っていうんだよな、王サマって？
+encount ブレイモノー！　オイラと目をあわせたな！ / どうなってもしらないぞー！
+after   えへん、王サマのしょうりだ！ / いま、ニワトリっていったヤツ、だれだー！？
+skip    いらないのかー？ / 王サマは、心がひろいからゆるしてやるぞ！
+rail    おー、とんでるぞ！ / ハネがあるのにとべないとか、いうなよー！
+bye     王サマは、龍穴でおやすみだ！ / イタチがでたら、すぐしらせろよ！　ゼッタイだぞ！
+[en]
+find    By order of the king! / Dig right here!
+get     Very good, we are pleased! / ...That's how kings talk, right?
+encount How rude! You looked me in the eye! / Don't blame me for what happens next!
+after   Ahem, the king wins again! / Hey, who just called me a chicken!?
+skip    You don't want it? / The king is generous, so I'll allow it!
+rail    Ooh, we're flying! / No jokes about having wings and not flying!
+bye     The king shall rest at the leyline fount! / If a weasel shows up, tell me! PROMISE!
+[ko]
+find    왕의 명령이다! / 여기를 파 봐라!
+get     음, 아주 좋도다! / ……라고 하는 거 맞지, 왕은?
+encount 무례한 놈! 나랑 눈을 마주쳤겠다! / 어떻게 돼도 난 몰라!
+after   에헴, 왕의 승리다! / 방금 닭이라고 한 녀석 누구야!?
+skip    필요 없어? / 왕은 마음이 넓으니까 용서해 줄게!
+rail    오, 날고 있다! / 날개가 있는데 못 나냐는 말은 하지 마!
+bye     왕은 용혈에서 쉬겠다! / 족제비가 나오면 바로 알려 줘! 꼭이야!
+[zh-Hans]
+find    这是国王的命令！ / 把这里挖开看看！
+get     嗯，甚好！ / ……国王是这么说话的吧？
+encount 放肆！竟敢跟咱对上眼！ / 会怎么样咱可不管！
+after   哼哼，国王大胜利！ / 刚才是谁说咱是鸡的！？
+skip    不要吗？ / 国王心胸宽广，就原谅你吧！
+rail    哦～飞起来了！ / 不许说咱有翅膀却不会飞！
+bye     国王要在龙穴休息了！ / 有黄鼠狼出现，马上通知咱！一定哦！
+[zh-Hant]
+find    這是國王的命令！ / 把這裡挖開看看！
+get     嗯，甚好！ / ……國王是這麼說話的吧？
+encount 放肆！竟敢跟我對上眼！ / 會怎麼樣我可不管！
+after   哼哼，國王大勝利！ / 剛才是誰說我是雞的！？
+skip    不要嗎？ / 國王心胸寬廣，就原諒你吧！
+rail    喔～飛起來了！ / 不許說我有翅膀卻不會飛！
+bye     國王要在龍穴休息了！ / 有黃鼠狼出現，馬上通知我！一定喔！
+
+== 115 ヒュドラ (Hydra) ==
+[ja]
+find    我が首のひとつが、匂いを捉えた…… / 沼に沈みしものの匂いよ
+get     毒は塗られておらぬ / ……我が触れる前に、早く取るがよい
+encount 首を刈りに来たか、愚か者め！ / 刈れば刈るほど、増えるだけよ！
+after   首がひとつ落ちたか？ / 案ずるな、もう二本生えておる
+skip    見送るもよし / 難事とは、選んで挑むものだ
+rail    このような道も、難事に数えるか？ / 奴なら、数えたであろうな……
+bye     我は龍穴の沼に身を沈めよう / 松明を持って近付くでないぞ。決してな
+[en]
+find    One of my heads has caught a scent... / Something sunk within the swamp.
+get     It is not coated in poison. / ...Take it quickly, before I touch it.
+encount You come for my heads, fool! / The more you reap, the more shall grow!
+after   Did a head fall off? / Do not worry. Two more have grown back.
+skip    You may let it pass. / One should choose which labors to face.
+rail    Would this road count as a labor? / HE would have counted it, no doubt...
+bye     I shall sink into the swamp of the fount. / Never come near me with a torch. Never.
+[ko]
+find    내 머리 하나가 냄새를 포착했다…… / 늪에 가라앉은 것의 냄새다
+get     독은 발라져 있지 않다 / ……내가 만지기 전에 어서 가져가라
+encount 머리를 베러 왔느냐, 어리석은 놈! / 벨수록 늘어날 뿐이다!
+after   머리가 하나 떨어졌는가? / 걱정 마라, 벌써 두 개 돋아났다
+skip    지나쳐도 좋다 / 난제란 골라서 도전하는 것이다
+rail    이런 길도 난제로 치는가? / 그놈이라면 쳤을 테지……
+bye     나는 용혈의 늪에 몸을 담그겠다 / 횃불을 들고 다가오지 마라. 절대로
+[zh-Hans]
+find    吾之一首，捕捉到了气味…… / 是沉于沼泽之物的气味。
+get     没有涂毒。 / ……趁吾还没碰到，快拿走。
+encount 来砍吾的头颅吗，愚蠢！ / 越砍只会越多！
+after   掉了一颗头吗？ / 不必担心，已经又长出两颗了。
+skip    放过也罢。 / 难题应当择其而战。
+rail    这样的道路，也算是难题吗？ / 那家伙的话，肯定会算进去……
+bye     吾将沉入龙穴的沼泽。 / 切勿拿着火把靠近，绝对不可。
+[zh-Hant]
+find    吾之一首，捕捉到了氣味…… / 是沉於沼澤之物的氣味。
+get     沒有塗毒。 / ……趁吾還沒碰到，快拿走。
+encount 來砍吾的頭顱嗎，愚蠢！ / 越砍只會越多！
+after   掉了一顆頭嗎？ / 不必擔心，已經又長出兩顆了。
+skip    放過也罷。 / 難題應當擇其而戰。
+rail    這樣的道路，也算是難題嗎？ / 那傢伙的話，肯定會算進去……
+bye     吾將沉入龍穴的沼澤。 / 切勿拿著火把靠近，絕對不可。
+
+== 116 ファフニール (Fafnir) ==
+[ja]
+find    待て、これは……黄金の匂い！ / ……いや、私は冷静だぞ？　冷静だとも
+get     おお、輝いているではないか！ / き、君のものだ。私は、羨ましくなどないぞ
+encount 宝に近付く者は許さん！ / ……つい、昔の癖が出てしまったな！
+after   下から突かれなかっただろうな！？ / ……よし、腹は無事だ
+skip    正しい判断だ / 宝とは、時に持ち主を竜に変えてしまう
+rail    素晴らしい速さだ！ / だが、落とした金貨は拾えそうにないな……
+bye     私は龍穴で、少々……見張りをしている / 何を、だと？　それは秘密だ、クククッ
+[en]
+find    Wait, is that... the scent of gold!? / ...No, I am calm. Perfectly calm.
+get     Ohh, how it glitters! / I-It is yours. I am NOT envious.
+encount None may approach my treasure! / ...Pardon, old habits die hard!
+after   Nothing stabbed us from below, did it!? / ...Good, my belly is intact.
+skip    A sound decision. / Treasure can turn its owner into a dragon.
+rail    Marvelous speed! / Though we'd never recover a dropped coin...
+bye     I shall be at the fount... keeping watch. / Over what? A secret. Heh heh heh.
+[ko]
+find    기다려라, 이건…… 황금 냄새! / ……아니, 나는 냉정하다? 냉정하고말고
+get     오오, 반짝이고 있지 않은가! / 네, 네 것이다. 나는 부럽지 않다
+encount 보물에 다가오는 자는 용서치 않는다! / ……그만 옛 버릇이 나와 버렸군!
+after   밑에서 찔리진 않았겠지!? / ……좋아, 배는 무사하다
+skip    올바른 판단이다 / 보물이란 때로 주인을 용으로 바꿔 버리지
+rail    훌륭한 속도다! / 하지만 떨어뜨린 금화는 못 줍겠군……
+bye     나는 용혈에서 잠시…… 망을 보고 있겠다 / 무엇을 말이냐고? 그건 비밀이다, 크크큭
+[zh-Hans]
+find    等等，这是……黄金的气味！ / ……不，我很冷静哦？非常冷静。
+get     哦哦，这不是闪闪发光吗！ / 是、是你的，我才不羡慕呢。
+encount 谁也休想靠近宝物！ / ……一不小心，老毛病又犯了！
+after   没有从下面被刺中吧！？ / ……很好，肚子没事。
+skip    正确的判断。 / 宝物有时会把主人变成龙。
+rail    速度真棒！ / 但要是掉了金币，恐怕捡不回来……
+bye     我会在龙穴稍微……看守一下。 / 看守什么？那是秘密，呵呵呵。
+[zh-Hant]
+find    等等，這是……黃金的氣味！ / ……不，我很冷靜喔？非常冷靜。
+get     喔喔，這不是閃閃發光嗎！ / 是、是你的，我才不羨慕呢。
+encount 誰也休想靠近寶物！ / ……一不小心，老毛病又犯了！
+after   沒有從下面被刺中吧！？ / ……很好，肚子沒事。
+skip    正確的判斷。 / 寶物有時會把主人變成龍。
+rail    速度真棒！ / 但要是掉了金幣，恐怕撿不回來……
+bye     我會在龍穴稍微……看守一下。 / 看守什麼？那是秘密，呵呵呵。
+
+== 117 チョトンダ (Zhu Tun She) ==
+[ja]
+find    ブヒ！　鼻ニ来タ！ / タケノコカ！？　掘レ、掘レ！
+get     タケノコ、チガッタ…… / デモ、オマエ嬉シイナラ、オレサマモ嬉シイ
+encount 敵！　チョトツモウシン！ / ドイテロ！　……ア、止マレナイ！
+after   勝ッタ！ / ダガ、アタマクラクラスル……ブツカリスギタ
+skip    見ナイノカ / ナンダカワカラナイモノ、オレサマトオナジ！
+rail    スゴイ！　竹ヤブヨリ、マッスグ！ / オレサマ、一度モブツカラナイ！
+bye     オレサマ、龍穴デ食ウ、寝ル！ / オレサマガナニカ、ワカッタラ教エロ！
+[en]
+find    OINK! MY NOSE CAUGHT SOMETHING! / BAMBOO SHOOTS!? DIG, DIG!
+get     NOT BAMBOO SHOOTS... / BUT IF YOU ARE HAPPY, I AM HAPPY.
+encount ENEMY! HEADLONG CHARGE! / MOVE! ...AH, I CANNOT STOP!
+after   WE WON! / BUT MY HEAD SPINS... I CRASHED TOO MUCH.
+skip    YOU WILL NOT LOOK? / NO ONE KNOWS WHAT IT IS. JUST LIKE ME!
+rail    WOW! STRAIGHTER THAN A BAMBOO GROVE! / I HAVE NOT CRASHED ONCE!
+bye     I WILL EAT AND SLEEP AT THE FOUNT! / IF YOU LEARN WHAT I AM, TELL ME!
+[ko]
+find    꿀꿀! 코에 왔다! / 죽순이냐!? 파라, 파라!
+get     죽순 아니었다…… / 하지만 너 기쁘면 이 몸도 기쁘다
+encount 적이다! 저돌맹진! / 비켜라! ……앗, 못 멈춘다!
+after   이겼다! / 하지만 머리 어지럽다…… 너무 많이 부딪혔다
+skip    안 보는 거냐 / 뭔지 모르는 것, 이 몸과 똑같다!
+rail    굉장하다! 대나무 숲보다 곧다! / 이 몸, 한 번도 안 부딪힌다!
+bye     이 몸, 용혈에서 먹고 잔다! / 이 몸이 뭔지 알게 되면 알려 줘라!
+[zh-Hans]
+find    哼哼！鼻子，有反应！ / 是竹笋吗！？快挖，快挖！
+get     不是，竹笋…… / 但是你，开心，老子，也开心。
+encount 敌人！横冲直撞！ / 让开！……啊，停不下来！
+after   赢了！ / 但是，头好晕……撞太多次了。
+skip    不看吗。 / 不知道，是什么，跟老子，一样！
+rail    厉害！比竹林，还直！ / 老子，一次，也没撞到！
+bye     老子，在龙穴，吃了睡！ / 知道，老子是什么，就告诉我！
+[zh-Hant]
+find    哼哼！鼻子有反應！ / 是竹筍嗎！？快挖，快挖！
+get     不是竹筍…… / 但是你開心，老子也開心。
+encount 敵人！橫衝直撞！ / 讓開！……啊，停不下來！
+after   贏了！ / 但是頭好暈……撞太多次了。
+skip    不看嗎。 / 不知道是什麼，跟老子一樣！
+rail    厲害！比竹林還直！ / 老子一次也沒撞到！
+bye     老子在龍穴吃了睡！ / 知道老子是什麼的話，就告訴老子！
+
+== 118 サマエル (Samael) ==
+[ja]
+find    汝よ、目を開け / ここに、隠された果実がある
+get     禁じられしものほど、甘美であろう？ / 知恵と同じよ
+encount 地を這う者どもか / 我が毒の深さ、測ってみるがよい
+after   見えぬものを疑え / 汝は今、ひとつ賢くなった
+skip    手を伸ばさぬのもまた、知恵 / 誰に教わったかは、問わずにおこう
+rail    地を這えと呪われし蛇が、空を行く…… / これほど愉快なことがあろうか
+bye     我は龍穴に潜み、汝の選択を待つ / 毒となるか、光となるか……楽しみよ
+[en]
+find    Open your eyes. / Here hides a forbidden fruit.
+get     All that is forbidden is sweet, no? / Wisdom is much the same.
+encount Crawlers of the earth? / Come, fathom the depths of my venom.
+after   Doubt what you cannot see. / You are now a little wiser.
+skip    Not to reach out is wisdom as well. / I shall not ask who taught you so.
+rail    A serpent cursed to crawl now rides the sky. / Could anything be more amusing?
+bye     I lurk at the fount, awaiting your choice. / Venom or light... I look forward to it.
+[ko]
+find    그대여, 눈을 떠라 / 이곳에 감춰진 열매가 있다
+get     금지된 것일수록 감미롭지 않은가? / 지혜와 마찬가지다
+encount 땅을 기는 자들인가 / 내 독의 깊이를 재어 보도록 하라
+after   보이지 않는 것을 의심하라 / 그대는 지금 한층 현명해졌다
+skip    손을 뻗지 않는 것 또한 지혜 / 누구에게 배웠는지는 묻지 않겠다
+rail    땅을 기도록 저주받은 뱀이 하늘을 간다…… / 이보다 유쾌한 일이 있겠는가
+bye     나는 용혈에 숨어 그대의 선택을 기다리겠다 / 독이 될지 빛이 될지…… 기대되는군
+[zh-Hans]
+find    睁开眼睛。 / 这里有隐藏的果实。
+get     越是被禁止之物，越是甘美吧？ / 正如智慧一般。
+encount 爬行于地的家伙们吗。 / 来测测我的毒有多深吧。
+after   怀疑看不见之物。 / 你此刻又聪明了一分。
+skip    不伸手亦是智慧。 / 是谁教你的，我就不过问了。
+rail    被诅咒爬行于地的蛇，如今行于空中…… / 还有比这更愉快的事吗。
+bye     我将潜伏于龙穴，等待你的选择。 / 是毒还是光……令人期待。
+[zh-Hant]
+find    睜開眼睛。 / 這裡有隱藏的果實。
+get     越是被禁止之物，越是甘美吧？ / 正如智慧一般。
+encount 爬行於地的傢伙們嗎。 / 來測測吾的毒有多深吧。
+after   懷疑看不見之物。 / 汝此刻又聰明了一分。
+skip    不伸手亦是智慧。 / 是誰教汝的，吾就不過問了。
+rail    被詛咒爬行於地的蛇，如今行於空中…… / 還有比這更愉快的事嗎。
+bye     吾將潛伏於龍穴，等待汝的選擇。 / 是毒還是光……令人期待。

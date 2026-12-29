@@ -1,0 +1,256 @@
+# 国津神 (Kunitsu) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 32 コノハナサクヤ (Konohana Sakuya) ==
+[ja]
+find    この荒れ野に、蕾がひとつ…… / おヌシよ、咲かせてみぬか？
+get     うむ、見事に花開いたな！ / 見つけたおヌシの目も、見事である！
+encount 花を踏み荒らす不届き者め！ / 散らせてくれようぞ！
+after   花は散れども、志は散らぬ！ / おヌシも、そうであろう？
+skip    咲かせずに行くか / ならば、次の春を待つとしよう
+rail    花吹雪に乗るが如き心地よ！ / 都の春を思い出すのう……
+bye     花の命は短いが、縁の根は深い / 龍穴にて、また咲き誇ろうぞ！
+[en]
+find    A single bud in this wasteland... / Will you not help it bloom?
+get     Yes, it has blossomed beautifully! / And fine eyes you have, to have found it!
+encount Knave, trampling on the flowers! / We shall scatter you to the winds!
+after   Petals may fall, but never my resolve! / Surely you are the same?
+skip    You leave it unopened? / Then let us await the next spring.
+rail    Like riding a storm of petals! / It recalls spring in the capital...
+bye     A blossom's life is short, its roots deep. / I shall bloom again at the leyline fount!
+[ko]
+find    이 황야에 꽃봉오리가 하나…… / 그대여, 피워 보지 않겠는가?
+get     음, 훌륭하게 꽃피었구나! / 찾아낸 그대의 눈도 훌륭하다!
+encount 꽃을 짓밟는 괘씸한 녀석! / 흩날리게 해 주마!
+after   꽃은 져도 뜻은 지지 않는다! / 그대도 그렇지 않은가?
+skip    피우지 않고 가는가 / 그렇다면 다음 봄을 기다리도록 하지
+rail    꽃보라에 올라탄 듯한 기분이군! / 도읍의 봄이 떠오르는구나……
+bye     꽃의 목숨은 짧아도 인연의 뿌리는 깊다 / 용혈에서 다시 활짝 피어나리라!
+[zh-Hans]
+find    这片荒野上，有一朵花蕾…… / 你不想让它绽放吗？
+get     嗯，开得真美！ / 能找到它的你，眼力也很出色！
+encount 践踏花朵的无礼之徒！ / 我来让你凋零！
+after   花会凋谢，志向却不会！ / 你也是如此吧？
+skip    不让它绽放就走吗。 / 那就等待下一个春天吧。
+rail    宛如乘着漫天花雨！ / 令我想起了都城的春天……
+bye     花期虽短，缘分之根却深。 / 我会在龙穴再度盛开的！
+[zh-Hant]
+find    這片荒野上，有一朵花蕾…… / 你不想讓它綻放嗎？
+get     嗯，開得真美！ / 能找到它的你，眼力也很出色！
+encount 踐踏花朵的無禮之徒！ / 我來讓你凋零！
+after   花會凋謝，志向卻不會！ / 你也是如此吧？
+skip    不讓它綻放就走嗎。 / 那就等待下一個春天吧。
+rail    宛如乘著漫天花雨！ / 令我想起了都城的春天……
+bye     花期雖短，緣分之根卻深。 / 我會在龍穴再度盛開的！
+
+== 211 アラハバキ (Arahabaki) ==
+[ja]
+find    反応ありッ！ / この地層、縄文の匂いがするぞ！　掘ってみてくれ！
+get     見事な出土品だ！ / 割れ物かもしれん、丁寧に扱ってくれよ！
+encount 敵影、確認！ / 遮光器、全開ッ！　……まぶしくはないぞ！
+after   この程度の傷、一万年の時に比べれば / どうということはないッ！
+skip    埋め戻しておくのだな / 後世の者に残すのも、立派な保存だ
+rail    おお、この滑らかな動き！ / 私も負けじと、可動域を広げねばならんなッ！
+bye     私は龍穴で、土に還……いや、休むだけだ！ / 必要な時は、丁寧に掘り出してくれ！
+[en]
+find    Contact! / This layer smells like the Jomon era! Dig!
+get     A magnificent artifact! / It may be fragile, so handle with care!
+encount Enemies confirmed! / Goggles, wide open! ...No, it isn't bright!
+after   Such scratches are nothing / next to ten thousand years!
+skip    You will rebury it, then. / Leaving it to posterity is preservation, too.
+rail    Ooh, such smooth motion! / I must work on my own range of movement!
+bye     I'll return to the earth... I mean, rest! / When you need me, dig me up gently!
+[ko]
+find    반응 있음! / 이 지층, 조몬의 냄새가 난다! 파 봐라!
+get     훌륭한 출토품이다! / 깨지는 물건일지 모르니 조심히 다뤄라!
+encount 적 그림자 확인! / 차광기, 전개! ……눈부신 건 아니다!
+after   이 정도 흠집은 만 년의 세월에 비하면 / 아무것도 아니다!
+skip    다시 묻어 두는 거군 / 후세에 남기는 것도 훌륭한 보존이다
+rail    오오, 이 매끄러운 움직임! / 나도 질 수 없지, 가동 범위를 넓혀야겠군!
+bye     나는 용혈에서 흙으로 돌아…… 아니, 쉴 뿐이다! / 필요할 땐 조심히 파내 다오!
+[zh-Hans]
+find    有反应！ / 这地层有绳文时代的气味！快挖挖看！
+get     出色的出土文物！ / 说不定易碎，请小心轻放！
+encount 确认敌影！ / 遮光器，全开！……我可不是觉得刺眼！
+after   这点划痕，比起一万年的岁月， / 根本不算什么！
+skip    要埋回去吗。 / 留给后世之人，也是出色的保存。
+rail    哦哦，这流畅的动作！ / 我也不能输，得扩大可动范围！
+bye     我要在龙穴归于尘土……不，只是休息！ / 需要我时，请小心地挖出来！
+[zh-Hant]
+find    有反應！ / 這地層有繩文時代的氣味！快挖挖看！
+get     出色的出土文物！ / 說不定易碎，請小心輕放！
+encount 確認敵影！ / 遮光器，全開！……我可不是覺得刺眼！
+after   這點劃痕，比起一萬年的歲月， / 根本不算什麼！
+skip    要埋回去嗎。 / 留給後世之人，也是出色的保存。
+rail    喔喔，這流暢的動作！ / 我也不能輸，得擴大可動範圍！
+bye     我要在龍穴歸於塵土……不，只是休息！ / 需要我時，請小心地挖出來！
+
+== 212 オオヤマツミ (Oyamatsumi) ==
+[ja]
+find    ワシの足の裏に、何か当たっとるのう / ほれ、どいてやるから見てみるのぢゃ
+get     うむ、山の恵みぢゃ！ / 取りすぎず、感謝して頂くのぢゃぞ
+encount 山を荒らす不届き者め！ / ドッシリ構えて、迎え撃つのぢゃ！
+after   ふむ、小石がぶつかった程度ぢゃな / オヌシは大事ないか？
+skip    山は逃げぬ。また来ればよい / 無理をせんのが、山歩きの鉄則ぢゃ
+rail    おお、山より高く昇っとるのう…… / ちと、足がすくむわい
+bye     ワシは龍穴に腰を据えるぞい / 腹が減ったら、米の飯を食うのぢゃぞ！
+[en]
+find    Something's under the sole of my foot. / Here, I'll move over. Have a look.
+get     Aye, a gift of the mountain! / Take no more than you need, and give thanks.
+encount Knaves, despoiling the mountain! / Stand firm and meet them head on!
+after   Hmm, it was no more than a pebble. / Are you all right?
+skip    Mountains don't run off. Come again later. / No overexertion! It's the hiker's rule.
+rail    Oh my, we're higher than the mountains... / It makes these old knees wobble.
+bye     I'll settle myself down at the fount. / If you're hungry, eat a good bowl of rice!
+[ko]
+find    내 발바닥에 뭔가 닿는구먼 / 자, 비켜 줄 테니 보게나
+get     음, 산의 은혜로구먼! / 너무 많이 캐지 말고 감사히 받게나
+encount 산을 어지럽히는 괘씸한 놈들! / 듬직하게 버티고 맞받아치게!
+after   흠, 조약돌이 부딪힌 정도로구먼 / 자네는 괜찮은가?
+skip    산은 도망가지 않네. 또 오면 되지 / 무리하지 않는 게 등산의 철칙이라네
+rail    오오, 산보다 높이 올라왔구먼…… / 조금 다리가 떨리는구먼
+bye     나는 용혈에 자리를 잡겠네 / 배가 고프면 쌀밥을 먹게나!
+[zh-Hans]
+find    老夫脚底下好像踩到了什么。 / 来，老夫让开，你看看吧。
+get     嗯，这是山的恩惠！ / 别取太多，要心怀感激地收下。
+encount 糟蹋山林的无礼之徒！ / 稳稳站住，迎头痛击！
+after   嗯，不过像是被小石子碰了一下。 / 你没事吧？
+skip    山不会跑，下次再来就好。 / 不勉强自己，是登山的铁则。
+rail    哦哦，升得比山还高啊…… / 老夫有点腿软了。
+bye     老夫就在龙穴坐镇。 / 肚子饿了，要好好吃米饭哦！
+[zh-Hant]
+find    老夫腳底下好像踩到了什麼。 / 來，老夫讓開，你看看吧。
+get     嗯，這是山的恩惠！ / 別取太多，要心懷感激地收下。
+encount 糟蹋山林的無禮之徒！ / 穩穩站住，迎頭痛擊！
+after   嗯，不過像是被小石子碰了一下。 / 你沒事吧？
+skip    山不會跑，下次再來就好。 / 不勉強自己，是登山的鐵則。
+rail    喔喔，升得比山還高啊…… / 老夫有點腿軟了。
+bye     老夫就在龍穴坐鎮。 / 肚子餓了，要好好吃米飯喔！
+
+== 213 クシナダヒメ (Kushinada-Hime) ==
+[ja]
+find    櫛の歯に、何か引っかかったようじゃ / そなた、解いてみてはくれぬか？
+get     ほほ、するりと取れたのう！ / 美しき髪には、福も絡みつくものじゃ
+encount 曲者じゃ！　髪に触れるでない！ / 今のわらわは、櫛に隠れたりはせぬぞ！
+after   おお、髪が乱れておるではないか / どれ、じっとしておれ。梳いてやろう
+skip    よいのか？ / 絡まりを放っておくと、後が大変なのじゃがのう
+rail    風で、髪がなびくのう！ / そなたの髪も、流れる川のように美しいのじゃ
+bye     わらわは龍穴におるぞ / 八つ頭の蛇を見かけたら、すぐに知らせるのじゃぞ？
+[en]
+find    Something has caught in my comb's teeth. / Would you untangle it for me?
+get     Ho ho, it slipped right out! / Fortune clings to beautiful hair, you see.
+encount A knave! Do not touch my hair! / This time, I shall not hide as a comb!
+after   Oh my, your hair is all disheveled. / Hold still now, and I shall comb it.
+skip    Are you certain? / Tangles only grow worse when neglected.
+rail    How our hair streams in the wind! / Yours flows as beautifully as a river.
+bye     I shall be at the leyline fount. / If you see an eight-headed snake, tell me!
+[ko]
+find    빗살에 뭔가 걸린 모양이구나 / 그대여, 풀어 주지 않겠느냐?
+get     호호, 스르륵 빠졌구나! / 아름다운 머리카락에는 복도 엉겨 붙는 법이지
+encount 웬 놈이냐! 머리카락에 손대지 마라! / 지금의 나는 빗으로 숨거나 하지 않는다!
+after   오오, 머리가 헝클어지지 않았느냐 / 어디, 가만히 있거라. 빗어 주마
+skip    괜찮겠느냐? / 엉킨 것을 내버려 두면 나중이 큰일인데
+rail    바람에 머리카락이 나부끼는구나! / 그대의 머리도 흐르는 강처럼 아름답다
+bye     나는 용혈에 있겠노라 / 머리 여덟 달린 뱀을 보면 바로 알려 다오?
+[zh-Hans]
+find    梳齿好像钩住了什么。 / 你能帮妾身解开吗？
+get     呵呵，一下子就取下来了！ / 美丽的秀发，也会缠住福气呢。
+encount 歹徒！休想碰妾身的头发！ / 如今的妾身，可不会躲进梳子里了！
+after   哎呀，你的头发都乱了。 / 来，别动，妾身帮你梳一梳。
+skip    这样好吗？ / 打结放着不管，之后可就麻烦了。
+rail    秀发随风飘扬呢！ / 你的头发也像流淌的河水一样美。
+bye     妾身就在龙穴。 / 看到八个头的蛇，要马上通知妾身哦？
+[zh-Hant]
+find    梳齒好像鉤住了什麼。 / 你能幫我解開嗎？
+get     呵呵，一下子就取下來了！ / 美麗的秀髮，也會纏住福氣呢。
+encount 歹徒！休想碰我的頭髮！ / 如今的我，可不會躲進梳子裡了！
+after   哎呀，你的頭髮都亂了。 / 來，別動，我幫你梳一梳。
+skip    這樣好嗎？ / 打結放著不管，之後可就麻煩了。
+rail    秀髮隨風飄揚呢！ / 你的頭髮也像流淌的河水一樣美。
+bye     我就在龍穴。 / 看到八個頭的蛇，要馬上通知我喔？
+
+== 215 オオクニヌシ (Okuninushi) ==
+[ja]
+find    ふむ、この土の様子……何か埋まっておるな / 国造りも、まずは足元からだ
+get     おお、良いものだ！ / 国も身体も、蓄えが肝心であるぞ
+encount 敵か！　そなた、無茶はするな！ / ケガをしたら、拙者がすぐに診てやろう！
+after   どれ、傷を見せてみよ / 蒲の穂があれば、たちどころに治るのだがな
+skip    焦らず行くのも良かろう / 休むこともまた、治療のうちだ
+rail    これは良い道だ！ / 国の隅々まで、薬を届けられるではないか！
+bye     拙者は龍穴で、薬を煎じておる / 健康診断を、怠るでないぞ！
+[en]
+find    Hm, from the soil, something lies below. / Nation-building starts at one's feet.
+get     Ah, this is good! / Nations and bodies alike need reserves.
+encount A foe! Do nothing reckless! / If you are hurt, I shall treat you at once!
+after   Come, show me your wounds. / Some cattail would cure you on the spot.
+skip    No need to rush. / Rest is a part of treatment, too.
+rail    What a fine road! / It could bring medicine to every village!
+bye     I shall brew medicine at the leyline fount. / Do not neglect your health checkups!
+[ko]
+find    흠, 이 흙을 보니…… 무언가 묻혀 있군 / 나라 만들기도 우선은 발밑부터다
+get     오오, 좋은 물건이오! / 나라도 몸도 비축이 중요한 법이오
+encount 적인가! 그대, 무리하지 마시오! / 다치면 소인이 바로 봐 주겠소!
+after   어디, 상처를 보여 주시오 / 부들 이삭이 있으면 금세 나을 텐데
+skip    서두르지 않고 가는 것도 좋소 / 쉬는 것 또한 치료의 일부요
+rail    이거 좋은 길이오! / 나라 구석구석까지 약을 전할 수 있겠소!
+bye     소인은 용혈에서 약을 달이고 있겠소 / 건강 검진을 게을리하지 마시오!
+[zh-Hans]
+find    唔，看这泥土……下面埋着东西。 / 建国也要先从脚下做起。
+get     哦哦，好东西！ / 国家与身体，都要注重储备。
+encount 是敌人吗！你别乱来！ / 要是受伤，我马上为你诊治！
+after   来，让我看看伤口。 / 要是有香蒲花粉，立刻就能治好。
+skip    不急着走也好。 / 休息也是治疗的一部分。
+rail    真是条好路！ / 这样就能把药送到全国各地了！
+bye     我会在龙穴煎药。 / 别忘了定期检查身体！
+[zh-Hant]
+find    唔，看這泥土……下面埋著東西。 / 建國也要先從腳下做起。
+get     喔喔，好東西！ / 國家與身體，都要注重儲備。
+encount 是敵人嗎！閣下別亂來！ / 要是受傷，在下馬上為閣下診治！
+after   來，讓在下看看傷口。 / 要是有香蒲花粉，立刻就能治好。
+skip    不急著走也好。 / 休息也是治療的一部分。
+rail    真是條好路！ / 這樣就能把藥送到全國各地了！
+bye     在下會在龍穴煎藥。 / 別忘了定期檢查身體！
+
+== 216 タケミナカタ (Take-Minakata) ==
+[ja]
+find    足の裏に、ただならぬ気配を感じ申す！ / 拙者には腕がない。そなたが確かめてくれ
+get     お見事！ / そなたの両腕、拙者の分まで働いておるな！
+encount 来たか！　いざ、力比べと参ろう！ / 腕などなくとも、この足がござる！
+after   踏ん張りが足りなんだか…… / だが、二度と膝はつかぬと決めておる！
+skip    退くか / 引き際を知るは、敗者より学んだ教えなり
+rail    おお、なんという追い風よ！ / 諏訪より出て、このような景色が見られるとは！
+bye     拙者は龍穴にて、四股を踏んでおる / 天下御免の身、呼ばれればどこへでも！
+[en]
+find    My soles sense something out of the ordinary! / I have no arms. Pray, check it for me.
+get     Magnificent! / Your arms do the work of mine as well!
+encount Come, let us test our strength! / Who needs arms, when I have these legs!
+after   Did I not stand firm enough...? / Yet I have sworn never to kneel again!
+skip    You withdraw? / Knowing when to is what defeat taught me.
+rail    Oh, what a splendid tailwind! / To leave Suwa and behold such a sight!
+bye     I shall practice my sumo stomps at the fount. / I am free to roam, so call me anywhere!
+[ko]
+find    발바닥에 심상치 않은 기척이 느껴지오! / 소인은 팔이 없으니 그대가 확인해 주시오
+get     훌륭하오! / 그대의 두 팔이 소인 몫까지 일하고 있구려!
+encount 왔는가! 자, 힘을 겨루어 보자! / 팔이 없어도 이 다리가 있다!
+after   버티는 힘이 모자랐나…… / 허나 두 번 다시 무릎 꿇지 않기로 정했소!
+skip    물러나는 것이오? / 물러날 때를 아는 것은 패배에서 배운 가르침이오
+rail    오오, 이 얼마나 좋은 순풍인가! / 스와를 나와 이런 경치를 보게 되다니!
+bye     소인은 용혈에서 발 구르기를 하고 있겠소 / 천하를 누비는 몸, 부르면 어디든 가겠소!
+[zh-Hans]
+find    在下的脚底感到了非凡的气息！ / 在下没有手臂，请你去确认。
+get     漂亮！ / 你的双臂，把在下的份也做完了！
+encount 来了吗！来比比力气吧！ / 没有手臂，在下还有双脚！
+after   是在下站得不够稳吗…… / 但在下已决意，绝不再屈膝！
+skip    要撤退吗。 / 懂得何时收手，是败北教会在下的。
+rail    哦哦，好一阵顺风！ / 离开诹访，竟能见到如此景色！
+bye     在下会在龙穴练习踏脚。 / 在下已是自由之身，随传随到！
+[zh-Hant]
+find    在下的腳底感到了非凡的氣息！ / 在下沒有手臂，請閣下去確認。
+get     漂亮！ / 閣下的雙臂，把在下的份也做完了！
+encount 來了嗎！來比比力氣吧！ / 沒有手臂，在下還有雙腳！
+after   是在下站得不夠穩嗎…… / 但在下已決意，絕不再屈膝！
+skip    要撤退嗎。 / 懂得何時收手，是敗北教會在下的。
+rail    喔喔，好一陣順風！ / 離開諏訪，竟能見到如此景色！
+bye     在下會在龍穴練習踏腳。 / 在下已是自由之身，隨傳隨到！

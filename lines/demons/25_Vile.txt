@@ -1,0 +1,340 @@
+# 邪神 (Vile) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 231 マダ (Mada) ==
+[ja]
+find    うい～、地面が揺れてるぞぉ～？ / ……んん？　揺れてねぇ、何か埋まってんだぁ
+get     おぉ～、宝が二つに見えるぜぇ～！ / ……あれ、一個かぁ？　ヒック……
+encount てめぇら、三人がかりとは卑怯だぞぉ～！ / ……一人？　知るかぁ、やっちまえ～！
+after   う～、頭いてぇ…… / 殴られたのか、二日酔いなのか分かんねぇ
+skip    おう、賢いなぁオマエ～ / オレにも、やめ時を教えてくれよぉ……
+rail    うわわ、世界が回ってるぅ～！ / ……オェ、ちょ、ちょっと止めてくれぇ……
+bye     じゃあオレは、龍穴で寝るわぁ～ / オマエは、水だけにしとけよぉ～？　ヒック！
+[en]
+find    Urrp, is the ground movin'...? / ...Huh? Nah, there's somethin' buried here.
+get     Ohh, I see two treasures~! / ...Wait, just one? *Hic*...
+encount Three on one? No fair, ya jerks~! / ...There's one? Who cares, get 'em~!
+after   Ughh, my head... / Did I get hit, or is it a hangover?
+skip    Heyyy, you're a smart one~ / Teach me when to quit, too, will ya...?
+rail    Whoaaa, the world's spinnin'~! / ...Urgh, s-stop, stop for a sec...
+bye     Welp, I'm gonna go sleep at the fount~ / You stick to water, okay~? *Hic*!
+[ko]
+find    우이~ 땅이 흔들리는데~? / ……응? 안 흔들리네, 뭐가 묻혀 있는 거구나
+get     오오~ 보물이 두 개로 보인다~! / ……어라, 하나인가? 히끅……
+encount 네놈들, 셋이서 덤비다니 비겁하다~! / ……하나라고? 몰라, 해치워 버려~!
+after   으으, 머리 아파…… / 맞은 건지 숙취인 건지 모르겠네
+skip    오, 똑똑하구나 너~ / 나한테도 그만둘 때를 좀 가르쳐 줘……
+rail    으아아, 세상이 돈다~! / ……우웩, 자, 잠깐 멈춰 줘……
+bye     그럼 난 용혈에서 잘게~ / 너는 물만 마셔라~? 히끅!
+[zh-Hans]
+find    嗝～地面在摇晃哦～？ / ……嗯？没晃，是下面埋了东西～
+get     哦哦～我看见两个宝物～！ / ……咦，只有一个？嗝……
+encount 你们三个打一个，太卑鄙了～！ / ……只有一个？管他的，揍它～！
+after   呜～头好痛…… / 不知道是挨打了，还是宿醉。
+skip    哦，你真聪明啊～ / 也教教我什么时候该停吧……
+rail    呜哇哇，世界在转～！ / ……呕，等、等等，停一下……
+bye     那我去龙穴睡觉啦～ / 你只能喝水哦～？嗝！
+[zh-Hant]
+find    嗝～地面在搖晃喔～？ / ……嗯？沒晃，是下面埋了東西～
+get     喔喔～我看見兩個寶物～！ / ……咦，只有一個？嗝……
+encount 你們三個打一個，太卑鄙了～！ / ……只有一個？管他的，揍牠～！
+after   嗚～頭好痛…… / 不知道是挨打了，還是宿醉。
+skip    喔，你真聰明啊～ / 也教教我什麼時候該停吧……
+rail    嗚哇哇，世界在轉～！ / ……嘔，等、等等，停一下……
+bye     那我去龍穴睡覺囉～ / 你只能喝水喔～？嗝！
+
+== 232 ギリメカラ (Girimekhala) ==
+[ja]
+find    ワシの目に狂いはないぞい！ / ほれ、ここぢゃ！　……ワシの目は見るなよ？
+get     どうぢゃ、大当たりぢゃ！ / 嬉しくて、つい目を見開いてしまうわい！
+encount むっ、ガンをつけよったな！ / 目には目を！　邪眼には邪眼ぢゃ！
+after   目を開けたまま寝とったかのう…… / オヌシ、ワシと目は合わせとらんな？
+skip    目こぼしするのぢゃな / なーに、ワシも見なかったことにしよう
+rail    目が回るぞい……！ / ひとつ目でも、回るものは回るんぢゃ！
+bye     ワシは龍穴で、目を休ませとるぞい / 夜更かしは目に悪いぞ。早く寝るのぢゃ！
+[en]
+find    There's nothing wrong with my eye! / Right here! ...Don't look INTO it, mind.
+get     See that? Jackpot! / I'm so happy my eye's popping wide open!
+encount Hm, giving me the stink eye! / An eye for an eye, evil eye for evil eye!
+after   Was I asleep with my eye open...? / You didn't meet my gaze, did you?
+skip    Turning a blind eye, eh? / Fine, I didn't see a thing either.
+rail    My eye's spinning...! / Having only one doesn't stop the dizziness!
+bye     I'll rest my eye at the leyline fount. / Late nights hurt your eyes. Off to bed!
+[ko]
+find    내 눈은 틀림이 없다네! / 자, 여기야! ……내 눈은 보지 말게나?
+get     어떤가, 대박이구먼! / 기뻐서 그만 눈이 번쩍 뜨이는구먼!
+encount 음, 나를 노려봤겠다! / 눈에는 눈! 사안에는 사안이라네!
+after   눈을 뜬 채로 자고 있었나…… / 자네, 나랑 눈은 안 마주쳤지?
+skip    눈감아 주는 겐가 / 뭐, 나도 못 본 걸로 하겠네
+rail    눈이 핑핑 도는구먼……! / 외눈이라도 도는 건 도는 거라네!
+bye     나는 용혈에서 눈을 쉬게 하겠네 / 밤샘은 눈에 나빠. 일찍 자게나!
+[zh-Hans]
+find    老夫的眼睛不会看错！ / 来，就是这里！……别看老夫的眼睛哦？
+get     怎么样，中大奖了！ / 老夫高兴得眼睛都瞪大了！
+encount 唔，竟敢瞪老夫！ / 以眼还眼！以邪眼还邪眼！
+after   难道老夫睁着眼睡着了…… / 你没跟老夫对上眼吧？
+skip    睁一只眼闭一只眼吗。 / 没事，老夫也当作没看见。
+rail    头晕眼花啊……！ / 就算只有一只眼，该晕还是会晕！
+bye     老夫在龙穴让眼睛休息一下。 / 熬夜伤眼，早点睡吧！
+[zh-Hant]
+find    老夫的眼睛不會看錯！ / 來，就是這裡！……別看老夫的眼睛喔？
+get     怎麼樣，中大獎了！ / 老夫高興得眼睛都瞪大了！
+encount 唔，竟敢瞪老夫！ / 以眼還眼！以邪眼還邪眼！
+after   難道老夫睜著眼睡著了…… / 你沒跟老夫對上眼吧？
+skip    睜一隻眼閉一隻眼嗎。 / 沒事，老夫也當作沒看見。
+rail    頭暈眼花啊……！ / 就算只有一隻眼，該暈還是會暈！
+bye     老夫在龍穴讓眼睛休息一下。 / 熬夜傷眼，早點睡吧！
+
+== 233 パズス (Pazuzu) ==
+[ja]
+find    我が熱風が、砂を巻き上げた…… / 見よ、埋もれしものが顔を出したぞ
+get     持ってゆけ / 魔除けにはなろう。我が顔ほどではないがな
+encount 魔どもよ、我を知らぬか！ / 病の王が、直々に相手をしてくれよう！
+after   熱に浮かされたか？ / 案ずるな、我が病はまだ汝には移らぬ
+skip    吹かれるままに行くか / 風らしくて良い
+rail    風が風に乗る…… / クハハ、これはまた愉快なことよ！
+bye     我は龍穴にて、風を収めておこう / ……咳が出たら、我のせいではないぞ
+[en]
+find    My scorching wind has stirred the sand... / Behold, what was buried shows its face.
+get     Take it with you. / A fair ward, if not so good as my own face.
+encount Demons, do you not know me!? / The king of plagues shall see to you himself!
+after   Feeling feverish? / Fear not. You have caught nothing from me.
+skip    You go where you are blown? / How like the wind. I approve.
+rail    The wind, riding upon the wind... / Kuhaha, how delightful!
+bye     I shall still my winds at the leyline fount. / ...If you start coughing, it was not me.
+[ko]
+find    내 열풍이 모래를 말아 올렸다…… / 보라, 파묻힌 것이 얼굴을 내밀었다
+get     가져가라 / 액막이는 되겠지. 내 얼굴만은 못하지만
+encount 마물들이여, 나를 모르느냐! / 병의 왕이 직접 상대해 주마!
+after   열에 들떴는가? / 걱정 마라, 내 병은 아직 그대에게 옮지 않았다
+skip    부는 대로 가는가 / 바람 같아서 좋군
+rail    바람이 바람을 탄다…… / 크하하, 이 또한 유쾌하구나!
+bye     나는 용혈에서 바람을 거두어 두겠다 / ……기침이 나도 내 탓은 아니다
+[zh-Hans]
+find    吾之热风卷起了沙尘…… / 看，被掩埋之物露出来了。
+get     拿去吧。 / 能用来辟邪，虽不及吾这张脸。
+encount 妖魔们，不认得吾吗！ / 病魔之王亲自来会会你们！
+after   是发热了吗？ / 不必担心，吾之疫病还没传染给汝。
+skip    要随风而去吗。 / 很有风的样子，不错。
+rail    风乘着风…… / 库哈哈，这可真是愉快！
+bye     吾在龙穴将风收起。 / ……若是咳嗽，可不是吾的错。
+[zh-Hant]
+find    吾之熱風捲起了沙塵…… / 看，被掩埋之物露出來了。
+get     拿去吧。 / 能用來辟邪，雖不及吾這張臉。
+encount 妖魔們，不認得吾嗎！ / 病魔之王親自來會會你們！
+after   是發熱了嗎？ / 不必擔心，吾之疫病還沒傳染給汝。
+skip    要隨風而去嗎。 / 很有風的樣子，不錯。
+rail    風乘著風…… / 哇哈哈，這可真是愉快！
+bye     吾在龍穴將風收起。 / ……若是咳嗽，可不是吾的錯。
+
+== 234 ミシャグジさま (Mishaguji) ==
+[ja]
+find    石の声が聞こえるぞい / 「ここに何かある」と言うておるわ
+get     ほれ見い！ / 大地の神を敬うと、良いことがあるのぢゃ
+encount よそ者め、ワシの土地を荒らすか！ / 石つぶてを喰らうがよいわ！
+after   よそ者は、いつの世も突然来るのう…… / ぢゃが、ワシは動かんぞ。根付いとるからな！
+skip    そうか、石は逃げんからのう / 千年くらいは、そこで待っておるぞい
+rail    ひえっ、地に足が付いとらん！ / こ、これだから天の神は信用できんのぢゃ……！
+bye     ワシは龍穴に根を下ろすとするわい / タケミナカタより、ワシを先に呼ぶのぢゃぞ！
+[en]
+find    I hear the stones speaking. / They say there's something here.
+get     See there! / Respect the earth gods, and good things come.
+encount Outsider, you'd trample my land!? / Have a taste of my stones!
+after   Outsiders always do barge in suddenly... / But I won't budge. I've put down roots!
+skip    Well, stones won't run off. / They'll wait there a good thousand years.
+rail    Eeek, my feet aren't on the ground! / Th-This is why I don't trust sky gods...!
+bye     I'll put down roots at the leyline fount. / Call me BEFORE Take-Minakata, understand?
+[ko]
+find    돌의 목소리가 들리는구먼 / 「여기에 뭔가 있다」고 하는군
+get     거보게나! / 대지의 신을 공경하면 좋은 일이 있다네
+encount 외지인 녀석, 내 땅을 어지럽히느냐! / 돌팔매 맛 좀 보거라!
+after   외지인은 언제나 갑자기 오는구먼…… / 하지만 나는 안 움직이네. 뿌리내렸으니까!
+skip    그런가, 돌은 도망 안 가니까 / 천 년쯤은 거기서 기다리고 있을 걸세
+rail    히익, 발이 땅에 안 닿는구먼! / 이, 이래서 하늘의 신은 못 믿는다니까……!
+bye     나는 용혈에 뿌리를 내리겠네 / 타케미나카타보다 나를 먼저 부르게나!
+[zh-Hans]
+find    老夫听到了石头的声音。 / 它们说「这里有东西」。
+get     你看吧！ / 尊敬大地之神，就会有好事发生。
+encount 外来者，竟敢践踏老夫的土地！ / 尝尝老夫的石子！
+after   外来者总是突然出现…… / 但老夫不会动摇，因为扎了根！
+skip    这样啊，反正石头不会逃。 / 它会在那里等上个千年吧。
+rail    哇，脚碰不到地面！ / 所、所以老夫才信不过天上的神……！
+bye     老夫要在龙穴扎根了。 / 叫建御名方之前，要先叫老夫哦！
+[zh-Hant]
+find    老夫聽到了石頭的聲音。 / 它們說「這裡有東西」。
+get     你看吧！ / 尊敬大地之神，就會有好事發生。
+encount 外來者，竟敢踐踏老夫的土地！ / 嚐嚐老夫的石子！
+after   外來者總是突然出現…… / 但老夫不會動搖，因為扎了根！
+skip    這樣啊，反正石頭不會逃。 / 它會在那裡等上個千年吧。
+rail    哇，腳碰不到地面！ / 所、所以老夫才信不過天上的神……！
+bye     老夫要在龍穴扎根了。 / 叫建御名方之前，要先叫老夫喔！
+
+== 235 バフォメット (Baphomet) ==
+[ja]
+find    上なるものは、下なるものの如し…… / 天を仰ぐ前に、足元を見よ
+get     隠された知は、求めし者の手に渡る / これも、ひとつの叛逆なり
+encount 我らの集いに、招かれざる客か / 丁重に、闇へ葬ってやろう
+after   濡れ衣を着せられるのは慣れておる / ……今の罠は、我ではないぞ
+skip    知らぬままでいるのもよかろう / 知は、時に人を裁きの場へ送る
+rail    溶かし、また固める…… / 景色とは、流れる錬金の業よ
+bye     我は龍穴にて、蝋燭を灯して待とう / 次の集いには、汝の席も設けておくぞ
+[en]
+find    As above, so below... / Before you gaze skyward, mind your feet.
+get     Hidden lore falls to the hands that seek it. / This, too, is a rebellion.
+encount Uninvited guests at our gathering? / Let us politely bury them in the dark.
+after   I am used to being falsely accused. / ...That trap was not my doing.
+skip    It may be well not to know. / Knowledge has sent many to their trial.
+rail    Dissolve, and coagulate... / The passing scenery is alchemy in motion.
+bye     I shall light candles at the leyline fount. / A seat awaits you at our next gathering.
+[ko]
+find    위에 있는 것은 아래에 있는 것과 같으니…… / 하늘을 우러르기 전에 발밑을 보아라
+get     감춰진 지식은 구하는 자의 손에 넘어간다 / 이 또한 하나의 반역이다
+encount 우리의 모임에 불청객인가 / 정중히 어둠에 묻어 주마
+after   누명을 쓰는 데는 익숙하다 / ……방금 함정은 내가 한 게 아니다
+skip    모르는 채로 있는 것도 좋겠지 / 지식은 때로 사람을 심판대로 보낸다
+rail    녹이고 다시 굳힌다…… / 풍경이란 흘러가는 연금술이로다
+bye     나는 용혈에서 촛불을 켜고 기다리겠다 / 다음 모임에는 그대의 자리도 마련해 두마
+[zh-Hans]
+find    上界如此，下界亦然…… / 仰望天空之前，先看看脚下。
+get     隐秘的知识，会落入求索者手中。 / 这也是一种反叛。
+encount 吾等的集会，来了不速之客吗。 / 恭敬地将其葬入黑暗吧。
+after   吾早已习惯蒙受不白之冤。 / ……刚才的陷阱，可不是吾设的。
+skip    不知道也未尝不可。 / 知识有时会将人送上审判台。
+rail    溶解，而后凝固…… / 风景便是流动的炼金术。
+bye     吾将在龙穴点燃蜡烛等候。 / 下次集会，也会为汝备好席位。
+[zh-Hant]
+find    上界如此，下界亦然…… / 仰望天空之前，先看看腳下。
+get     隱秘的知識，會落入求索者手中。 / 這也是一種反叛。
+encount 吾等的集會，來了不速之客嗎。 / 恭敬地將其葬入黑暗吧。
+after   吾早已習慣蒙受不白之冤。 / ……剛才的陷阱，可不是吾設的。
+skip    不知道也未嘗不可。 / 知識有時會將人送上審判台。
+rail    溶解，而後凝固…… / 風景便是流動的煉金術。
+bye     吾將在龍穴點燃蠟燭等候。 / 下次集會，也會為汝備好席位。
+
+== 236 ラフム（第三形態） (Lahmu) ==
+[ja]
+find    泥の底に、何かが沈んでおるわ / ウヌの手を汚して掬い上げてみよ
+get     ククク……余に跪いて礼を言え / ナホビノよ
+encount 余の前に這い出るとは愚かな！ / ウヌよ、泥へ還してやれ！
+after   他愛もない / 所詮、すべては泥より出で泥に還るのだ
+skip    怖じ気づいたか？ / ウヌの心の弱さが、余には美味であるぞ
+rail    フン、泥の海を渡るほうが余の性に合うわ……
+bye     余は龍穴の水底に沈むとしよう / ……余を侮るなよ、ナホビノ
+[en]
+find    Something has sunk beneath the mud. / Soil your hands and scoop it out.
+get     Kuh kuh kuh... Kneel and thank me, / Nahobino.
+encount Fool, to crawl out before me! / Return it to the mud!
+after   Hardly worth the trouble. / All comes from mud, and to mud returns.
+skip    Losing your nerve? / How delicious, the frailty of your heart.
+rail    Hmph. I would sooner / cross a sea of mud...
+bye     I shall sink beneath the leyline fount. / ...Do not take me lightly, Nahobino.
+[ko]
+find    진흙 바닥에 무언가 가라앉아 있군 / 네 손을 더럽혀 건져 올려 봐라
+get     크크크…… 무릎 꿇고 감사해라 / 나호비노여
+encount 내 앞에 기어 나오다니 어리석은 것! / 진흙으로 돌려보내라!
+after   시시하군 / 결국 모든 것은 진흙에서 나와 진흙으로 돌아간다
+skip    겁먹었느냐? / 네 마음의 나약함은 참으로 맛있구나
+rail    흥, 진흙 바다를 건너는 편이 / 내 성미에 맞는데……
+bye     나는 용혈의 물밑에 가라앉아 있겠다 / ……나를 얕보지 마라, 나호비노
+[zh-Hans]
+find    泥底沉着什么东西。 / 弄脏汝的手，把它捞上来吧。
+get     呵呵呵……跪下来感谢余吧。 / 创毘啊。
+encount 竟敢爬到余的面前，愚蠢！ / 让它回归泥土！
+after   不值一提。 / 说到底，一切皆出于泥，归于泥。
+skip    害怕了吗？ / 汝内心的软弱，对余来说甚是美味。
+rail    哼，余更适合 / 横渡泥海……
+bye     余就沉入龙穴的水底吧。 / ……别小看余，创毘。
+[zh-Hant]
+find    泥底沉著什麼東西。 / 弄髒汝的手，把它撈上來吧。
+get     呵呵呵……跪下來感謝余吧。 / 創毘啊。
+encount 竟敢爬到余的面前，愚蠢！ / 讓牠回歸泥土！
+after   不值一提。 / 說到底，一切皆出於泥，歸於泥。
+skip    害怕了嗎？ / 汝內心的軟弱，對余來說甚是美味。
+rail    哼，余更適合 / 橫渡泥海……
+bye     余就沉入龍穴的水底吧。 / ……別小看余，創毘。
+
+== 237 サトゥルヌス (Saturnus) ==
+[ja]
+find    冬の大地にも、種は眠っています…… / 貴方、起こしてみませんか？
+get     実りの時です / 祝祭の贈り物と思って、お受け取りください
+encount 黒き太陽の下、刈り取りの時だ！ / 我が鎌から、逃れられはしない！
+after   すべては土へ還り、次の種となる…… / 季節とは、そういうものです
+skip    蒔いた種は、いつか芽吹きます / 今は、寝かせておきましょう
+rail    季節をひとつ、飛び越えたようだ…… / 冬が短くなるのは、歓迎ですな
+bye     私は龍穴にて、次の祭りの支度をします / ……子供を食べたりはしませんよ。本当に
+[en]
+find    Seeds slumber even in winter soil... / Would you care to wake one?
+get     It is time for harvest. / Think of it as a festival gift.
+encount Reaping time, beneath the black sun! / None escape my scythe!
+after   All returns to the soil, to seed anew... / Such is the way of seasons.
+skip    A seed once sown will someday sprout. / Let us leave it to sleep for now.
+rail    As if we leapt over a whole season... / A shorter winter is most welcome.
+bye     I shall prepare the next feast at the fount. / ...I do not eat children. Truly.
+[ko]
+find    겨울 대지에도 씨앗은 잠들어 있습니다…… / 당신, 깨워 보지 않겠습니까?
+get     결실의 때입니다 / 축제의 선물이라 여기고 받아 주십시오
+encount 검은 태양 아래, 수확의 때다! / 내 낫에서 벗어날 수는 없다!
+after   모든 것은 흙으로 돌아가 다음 씨앗이 됩니다…… / 계절이란 그런 것이지요
+skip    뿌린 씨앗은 언젠가 싹틉니다 / 지금은 재워 두도록 하지요
+rail    계절을 하나 뛰어넘은 것 같군요…… / 겨울이 짧아지는 것은 환영입니다
+bye     저는 용혈에서 다음 축제를 준비하겠습니다 / ……아이를 먹지는 않습니다. 정말입니다
+[zh-Hans]
+find    冬天的大地里也沉睡着种子…… / 你不想唤醒它吗？
+get     收获的时刻到了。 / 请当作祭典的礼物收下吧。
+encount 黑色太阳之下，收割的时刻到了！ / 休想逃过我的镰刀！
+after   一切归于泥土，化作下一颗种子…… / 季节便是如此。
+skip    播下的种子终会发芽。 / 现在就让它继续沉睡吧。
+rail    仿佛跨越了一整个季节…… / 冬天变短，我很欢迎。
+bye     我会在龙穴准备下一场祭典。 / ……我不会吃小孩的，真的。
+[zh-Hant]
+find    冬天的大地裡也沉睡著種子…… / 您不想喚醒它嗎？
+get     收穫的時刻到了。 / 請當作祭典的禮物收下吧。
+encount 黑色太陽之下，收割的時刻到了！ / 休想逃過我的鐮刀！
+after   一切歸於泥土，化作下一顆種子…… / 季節便是如此。
+skip    播下的種子終會發芽。 / 現在就讓它繼續沉睡吧。
+rail    彷彿跨越了一整個季節…… / 冬天變短，我很歡迎。
+bye     我會在龍穴準備下一場祭典。 / ……我不會吃小孩的，真的。
+
+== 238 ツィツィミトル (Tzitzimitl) ==
+[ja]
+find    暗がりに、何か光っているわ / 星のかけらかしら。……少し、妬ましいわね
+get     キラキラして、綺麗ね…… / でも、見とれるのはほどほどにしてね？
+encount 来たわね / 昼間のうちに、夜を見せてあげる……
+after   もう、驚かせるなんてひどいわ / 五十二年ほど、恨んであげようかしら
+skip    見なかったの？ / フフ、あなたが光るものに釣られなくて安心したわ
+rail    太陽に近付いているのね…… / 今度こそ、噛みついてやろうかしら
+bye     私は龍穴で、夜を待っているわ / 他の星ばかり眺めていたら、分かるわよ……？
+[en]
+find    Something gleams there in the dark. / A star shard? ...I'm a bit envious.
+get     How prettily it sparkles... / But don't go gazing at it too long, hmm?
+encount So they come. / I shall show them night in the daytime...
+after   How cruel to startle me so. / I may hold a grudge for fifty-two years.
+skip    You didn't look? / Heh, good. Shiny things don't tempt you.
+rail    We're drawing closer to the sun... / Perhaps this time I'll take a bite.
+bye     I'll wait for nightfall at the fount. / Gaze only at other stars, and I will know...
+[ko]
+find    어둠 속에서 뭔가 빛나고 있어 / 별 조각일까. ……조금 샘나네
+get     반짝반짝 예쁘네…… / 하지만 너무 넋 놓고 보진 말아 줘?
+encount 왔구나 / 대낮에 밤을 보여 줄게……
+after   정말, 놀라게 하다니 너무해 / 쉰두 해쯤 원망해 줄까
+skip    안 본 거야? / 후후, 네가 빛나는 것에 낚이지 않아서 안심했어
+rail    태양에 가까워지고 있네…… / 이번에야말로 물어뜯어 줄까
+bye     나는 용혈에서 밤을 기다리고 있을게 / 다른 별만 바라보고 있으면 다 알아……?
+[zh-Hans]
+find    暗处有东西在发光。 / 是星星的碎片吗……有点让人嫉妒。
+get     亮晶晶的，真漂亮…… / 不过，可别看得太入迷哦？
+encount 来了呢。 / 我就让你们在白天见识夜晚……
+after   真是的，竟然吓我，太过分了。 / 要不要记恨个五十二年呢。
+skip    没有看吗？ / 呵呵，你没被发光的东西吸引，我就放心了。
+rail    离太阳越来越近了…… / 这次要不要咬它一口呢。
+bye     我在龙穴等待夜晚。 / 要是你只顾着看别的星星，我会知道的……？
+[zh-Hant]
+find    暗處有東西在發光。 / 是星星的碎片嗎……有點讓人嫉妒。
+get     亮晶晶的，真漂亮…… / 不過，可別看得太入迷喔？
+encount 來了呢。 / 我就讓你們在白天見識夜晚……
+after   真是的，竟然嚇我，太過分了。 / 要不要記恨個五十二年呢。
+skip    沒有看嗎？ / 呵呵，你沒被發光的東西吸引，我就放心了。
+rail    離太陽越來越近了…… / 這次要不要咬它一口呢。
+bye     我在龍穴等待夜晚。 / 要是你只顧著看別的星星，我會知道的……？

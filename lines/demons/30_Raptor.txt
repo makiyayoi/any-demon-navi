@@ -1,0 +1,172 @@
+# 凶鳥 (Raptor) のセリフ
+# 書き方は docs/WRITING.md。「 / 」で改行。1行は全角24文字 (半角48文字) まで、1セリフ2行まで。
+# find 発見 / get 入手 / encount 敵の出現 / after 戦闘後 / skip 調べない / rail マガツロ / bye 別れ
+
+
+== 287 アンズー (Anzu) ==
+[ja]
+find    神ノ持チ物、アルカモ…… / たぶれっとカ！？　タシカメロ！
+get     たぶれっとジャナイ…… / イラナイ。オマエニヤル。……ホントニイラナイ
+encount ザコアクマ、来タ！ / オレサマ、ザコジャナイトコ見セル！
+after   勝ッタ…… / コレデ、スコシハ神サマラシイカ？
+skip    オマエ、取ラナイノカ？ / オレサマナラ、コッソリ盗ム……
+rail    天ニ、近イ…… / 神々ノ家、鍵カカッテルカナ……
+bye     オレサマ、龍穴デミハル…… / オマエノ宝、盗マナイ。……タブン
+[en]
+find    MAYBE SOMETHING OF THE GODS IS HERE... / THE TABLET!? CHECK IT!
+get     NOT THE TABLET... / I DO NOT WANT IT. TAKE IT. ...REALLY.
+encount LOWLY DEMONS ARE HERE! / I WILL SHOW THEM I AM NOT ONE OF THEM!
+after   WE WON... / DO I LOOK A LITTLE MORE LIKE A GOD NOW?
+skip    YOU WILL NOT TAKE IT? / I WOULD SECRETLY STEAL IT...
+rail    WE ARE NEAR THE HEAVENS... / I WONDER IF THE GODS LOCK THEIR DOORS...
+bye     I WILL STAND GUARD AT THE FOUNT... / I WILL NOT STEAL YOUR TREASURE. ...PROBABLY.
+[ko]
+find    신의 물건, 있을지도…… / 태블릿인가!? 확인해라!
+get     태블릿 아니다…… / 필요 없다. 너 준다. ……정말 필요 없다
+encount 잔챙이 악마 왔다! / 이 몸, 잔챙이 아닌 걸 보여 준다!
+after   이겼다…… / 이걸로 조금은 신 같아졌나?
+skip    너, 안 가져가나? / 이 몸이라면 몰래 훔친다……
+rail    하늘에 가깝다…… / 신들의 집, 문 잠겨 있을까……
+bye     이 몸, 용혈에서 망본다…… / 네 보물 안 훔친다. ……아마도
+[zh-Hans]
+find    也许，有神的，东西…… / 是，石板吗！？快确认！
+get     不是，石板…… / 不要，给你。……真的，不要。
+encount 杂鱼恶魔，来了！ / 老子，要证明，不是杂鱼！
+after   赢了…… / 这样，有没有，一点，像神？
+skip    你，不拿吗？ / 换作老子，会偷偷，偷走……
+rail    离天，很近…… / 众神的家，有没有，上锁呢……
+bye     老子，在龙穴，看守…… / 不会，偷你的宝物……大概。
+[zh-Hant]
+find    也許有神的東西…… / 是泥板嗎！？快確認！
+get     不是泥板…… / 不要，給你。……真的不要。
+encount 雜碎惡魔來了！ / 老子要證明自己不是雜碎！
+after   贏了…… / 這樣有沒有一點像神？
+skip    你不拿嗎？ / 換作老子，會偷偷偷走……
+rail    離天很近…… / 眾神的家有沒有上鎖呢……
+bye     老子在龍穴看守…… / 不會偷你的寶物……大概。
+
+== 288 チン (Zhen) ==
+[ja]
+find    ねえねえ、ここになにかあるよ！ / わたしはさわれないの。溶けちゃうから！
+get     わーい、よかったね！ / ちゃんと手をあらってね？　わたし、近くにいたから
+encount わあ、いっぱいきた！ / ふふ、ちょっとだけ羽根、まいちゃおっと！
+after   あーあ、みんなフラフラだね / わたしのせいかな？　えへへ！
+skip    さわらないの？　えらーい！ / しらないものは、さわっちゃダメなんだよ
+rail    お空なら、だれも枯れないね！ / おもいっきり羽ばたいちゃお！　……あ、風下注意！
+bye     わたし、龍穴でヘビさんとあそんでるね！ / お水はのまないでね。わたし、浸かるから！
+[en]
+find    Hey, hey, there's something here! / I can't touch it. It'd melt!
+get     Yay, good for you! / Wash your hands, okay? I was standing close!
+encount Wow, there's lots of them! / Hehe, I'll scatter just a few feathers!
+after   Aww, they're all wobbly. / Is that my fault? Teehee!
+skip    You're not touching it? So smart! / You should never touch strange things!
+rail    Nothing will wither up in the sky! / I'm gonna flap hard! ...Watch out, downwind!
+bye     I'll play with the snakes at the fount! / Don't drink the water. I'll be bathing in it!
+[ko]
+find    있잖아, 여기 뭔가 있어! / 난 못 만져. 녹아 버리니까!
+get     와아, 잘됐다! / 손 꼭 씻어야 해? 내가 가까이 있었으니까
+encount 와, 잔뜩 왔다! / 후후, 깃털을 조금만 뿌려야지!
+after   아아, 다들 비틀비틀하네 / 나 때문일까? 에헤헤!
+skip    안 만지는 거야? 똑똑하다! / 모르는 건 만지면 안 되는 거야
+rail    하늘이라면 아무것도 안 시들겠네! / 힘껏 날갯짓해야지! ……아, 바람 밑 조심!
+bye     나 용혈에서 뱀이랑 놀고 있을게! / 물은 마시지 마. 내가 들어가 있을 거니까!
+[zh-Hans]
+find    喂喂，这里有东西哦！ / 我不能碰，会融化的！
+get     太好了呢！ / 要好好洗手哦？因为我就在旁边。
+encount 哇，来了好多！ / 呵呵，稍微撒一点羽毛吧！
+after   哎呀，大家都摇摇晃晃的。 / 是我的错吗？嘿嘿！
+skip    你不碰吗？真聪明！ / 不认识的东西不可以碰哦。
+rail    在天上就不会有东西枯萎了！ / 尽情拍翅膀吧！……啊，下风处要小心！
+bye     我在龙穴和蛇蛇玩哦！ / 别喝那里的水，我要泡在里面！
+[zh-Hant]
+find    喂喂，這裡有東西喔！ / 人家不能碰，會融化的！
+get     太好了呢！ / 要好好洗手喔？因為人家就在旁邊。
+encount 哇，來了好多！ / 呵呵，稍微撒一點羽毛吧！
+after   哎呀，大家都搖搖晃晃的。 / 是人家的錯嗎？嘿嘿！
+skip    你不碰嗎？真聰明！ / 不認識的東西不可以碰喔。
+rail    在天上就不會有東西枯萎了！ / 盡情拍翅膀吧！……啊，下風處要小心！
+bye     人家在龍穴和蛇蛇玩喔！ / 別喝那裡的水，人家要泡在裡面！
+
+== 290 オンモラキ (Onmoraki) ==
+[ja]
+find    ナムナム……ここ、なんかあるぞ！ / シカバネじゃなさそうだ。よかったな！
+get     ありがたや、ありがたやー！ / お礼に、手をあわせておくんだぞ！
+encount アクマめ、オイラのおきょうをきけー！ / ……きかないなら、火をふくぞ！
+after   やれやれ、ちゃんとクヨウしてやろうな / ナムナムナム……よし、おわり！
+skip    よくばらないのは、えらいぞ！ / おしょうさんも、ほめてくれるぞ
+rail    テラのカネの音、きこえないかなー / ……おっ、オイラの腹の音だったぞ！
+bye     オイラ、龍穴でおつとめしてくるぞ！ / キミも、シュクダイをサボるなよなー！
+[en]
+find    Namu, namu... Hey, something's here! / Doesn't look like a corpse. Lucky you!
+get     How blessed, how blessed! / Put your hands together and say thanks!
+encount Bad demon, listen to my sutra! / ...If you won't, I'll breathe fire!
+after   Phew, let's hold a proper service. / Namu, namu, namu... Okay, done!
+skip    Not being greedy is really great! / Even the head priest would praise you.
+rail    I wonder if I can hear a temple bell... / ...Oh, that was my tummy!
+bye     I'm off to do my prayers at the fount! / Don't you skip your homework, either!
+[ko]
+find    나무나무…… 여기 뭔가 있다! / 시체는 아닌 것 같네. 다행이다!
+get     고마워라, 고마워라~! / 감사의 뜻으로 두 손 모으는 거야!
+encount 악마 녀석, 내 불경을 들어라~! / ……안 들으면 불을 뿜을 거야!
+after   에휴, 제대로 공양해 주자 / 나무나무나무…… 좋아, 끝!
+skip    욕심부리지 않는 건 훌륭해! / 큰스님도 칭찬해 주실 거야
+rail    절의 종소리 안 들리려나~ / ……앗, 내 배 소리였어!
+bye     나는 용혈에서 예불 드리고 올게! / 너도 숙제 빼먹지 마라~!
+[zh-Hans]
+find    南无南无……这里有东西！ / 看来不是尸体，太好了！
+get     善哉，善哉——！ / 要双手合十表示感谢哦！
+encount 恶魔，听咱念经——！ / ……不听的话，咱就喷火！
+after   唉，还是好好供养它吧。 / 南无南无南无……好，念完了！
+skip    不贪心很了不起！ / 老和尚也会夸奖你的。
+rail    能不能听见寺庙的钟声呢—— / ……啊，原来是咱肚子在叫！
+bye     咱去龙穴做功课了！ / 你也别偷懒不写作业哦——！
+[zh-Hant]
+find    南無南無……這裡有東西！ / 看來不是屍體，太好了！
+get     善哉，善哉～！ / 要雙手合十表示感謝喔！
+encount 惡魔，聽我唸經～！ / ……不聽的話，我就噴火！
+after   唉，還是好好供養牠吧。 / 南無南無南無……好，唸完了！
+skip    不貪心很了不起！ / 老和尚也會誇獎你的。
+rail    能不能聽見寺廟的鐘聲呢～ / ……啊，原來是我肚子在叫！
+bye     我去龍穴做功課了！ / 你也別偷懶不寫作業喔～！
+
+== 291 グルル (Gurulu) ==
+[ja]
+find    待ちたまえ！　風が私に囁いている…… / 「ここを見ろ」とな。カッコイイだろう！
+get     フッ、ヒーローにはご褒美が付きものだ！ / ……悪鬼にもな！
+encount 現れたな！　名乗りを上げるぞ！ / 貶められし翼、悪鬼・グルル！　参上！
+after   この傷も、伝説の一頁となる…… / フッ、我ながら渋いセリフだ！
+skip    背中で語るか、君ッ！ / 去り際の美学を、分かっているな！
+rail    見よ、この翼を！ / 堕ちてなお、空は私を拒まぬのだッ！
+bye     さらばだ、友よ！ / 振り返らずに行け……あ、龍穴はあっちだった！
+[en]
+find    Hold it! The wind whispers to me... / "Look here," it says. Cool, isn't it!
+get     Heh, a hero must have his reward! / ...And so must an ogre!
+encount There you are! Time for my introduction! / The Disgraced Wing, Fiend Gurulu! I am here!
+after   This scar shall be a page in my legend... / Heh, what a cool line, if I say so myself!
+skip    You let your back do the talking! / You understand the art of the exit!
+rail    Behold these wings! / Though I have fallen, the sky rejects me not!
+bye     Farewell, friend! / Don't look back... Oh, the fount's that way!
+[ko]
+find    멈춰라! 바람이 나에게 속삭이고 있다…… / 「여기를 봐라」라고. 멋지지 않은가!
+get     훗, 히어로에겐 포상이 따르는 법! / ……악귀에게도!
+encount 나타났군! 이름을 대겠다! / 폄하된 날개, 악귀 히어로! 등장!
+after   이 상처도 전설의 한 페이지가 된다…… / 훗, 내가 말했지만 멋진 대사군!
+skip    등으로 말하는 건가, 너! / 떠날 때의 미학을 아는군!
+rail    보아라, 이 날개를! / 떨어졌어도 하늘은 나를 거부하지 않는다!
+bye     잘 있어라, 친구여! / 돌아보지 말고 가라…… 앗, 용혈은 저쪽이었군!
+[zh-Hans]
+find    且慢！风正在对我低语…… / 「看看这里」，很帅气吧！
+get     哼，英雄总会得到奖赏！ / ……恶鬼也一样！
+encount 现身了！我要报上名号！ / 遭贬之翼，恶鬼英雄！参上！
+after   这道伤疤，也将成为传说的一页…… / 哼，这台词连我都觉得帅！
+skip    用背影说话吗，你！ / 很懂离场的美学嘛！
+rail    看啊，这双翅膀！ / 纵使堕落，天空也不曾拒绝我！
+bye     再会了，朋友！ / 别回头，走吧……啊，龙穴在那边！
+[zh-Hant]
+find    且慢！風正在對我低語…… / 「看看這裡」，很帥氣吧！
+get     哼，英雄總會得到獎賞！ / ……惡鬼也一樣！
+encount 現身了！我要報上名號！ / 遭貶之翼，惡鬼英雄！參上！
+after   這道傷疤，也將成為傳說的一頁…… / 哼，這台詞連我都覺得帥！
+skip    用背影說話嗎，你！ / 很懂離場的美學嘛！
+rail    看啊，這雙翅膀！ / 縱使墮落，天空也不曾拒絕我！
+bye     再會了，朋友！ / 別回頭，走吧……啊，龍穴在那邊！

@@ -1,0 +1,5 @@
+{ "smtvv.devil_data": [
+    { "name": "adn_test_frost", "from": 58,
+      "title": { "ja": "テストフロスト", "default": "Test Frost" }, "set": { "level": 11 } },
+    { "name": "adn_test_alice", "from": 355,
+      "title": { "ja": "テストアリス", "default": "Test Alice" } } ] }
